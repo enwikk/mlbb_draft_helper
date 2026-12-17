@@ -233,7 +233,8 @@ async function pasteScreenshotFromClipboard(){
   }catch(error){console.info("Clipboard image read unavailable; opening file picker.",error.message);}
   return false;
 }
-$("importScreenshotBtn").onclick=async()=>{if(!(await pasteScreenshotFromClipboard()))$("screenshotInput").click();};
+$("importScreenshotBtn").onclick=()=>$("screenshotInput").click();
+$("pasteScreenshotBtn").onclick=async()=>{if(!(await pasteScreenshotFromClipboard()))showToast("No image found in the clipboard. Use Upload image instead.");};
 $("screenshotInput").onchange=e=>{importScreenshot(e.target.files?.[0]);e.target.value="";};
 document.addEventListener("paste",e=>{
   const item=[...(e.clipboardData?.items||[])].find(entry=>entry.type.startsWith("image/"));
