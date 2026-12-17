@@ -201,6 +201,12 @@ async function importScreenshot(file){
 }
 $("importScreenshotBtn").onclick=()=>$("screenshotInput").click();
 $("screenshotInput").onchange=e=>{importScreenshot(e.target.files?.[0]);e.target.value="";};
+document.addEventListener("paste",e=>{
+  const item=[...(e.clipboardData?.items||[])].find(entry=>entry.type.startsWith("image/"));
+  if(!item)return;
+  const file=item.getAsFile();
+  if(file){e.preventDefault();importScreenshot(new File([file],"clipboard-draft.png",{type:file.type||"image/png"}));}
+});
 $("applyScreenshotBtn").onclick=e=>{
   e.preventDefault();pushHistory();
   document.querySelectorAll("[data-import-index]").forEach(select=>{const [side,index]=select.value.split("-");const match=screenshotMatches[Number(select.dataset.importIndex)];const i=Number(index);if(match&&side&&Number.isInteger(i)&&i>=0){draft[side][i]=match.hero.id;}});
