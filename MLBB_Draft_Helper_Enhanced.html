@@ -15,6 +15,8 @@
       <p>Ranked draft assistant <span class="dot">·</span> <span id="metaStatus">Loading hero data…</span></p>
     </div>
     <div class="header-actions">
+      <button id="importScreenshotBtn" type="button">Import screenshot</button>
+      <input id="screenshotInput" type="file" accept="image/*" hidden>
       <button id="undoBtn" title="Undo (Ctrl+Z)" type="button" disabled>↶ Undo</button>
       <button id="redoBtn" title="Redo (Ctrl+Y)" type="button" disabled>↷ Redo</button>
       <button id="resetBtn" type="button" class="quiet-danger">Reset draft</button>
@@ -45,6 +47,16 @@
     </label>
   </section>
   <div id="dataNotice" class="data-notice" role="status" hidden></div>
+  <dialog id="screenshotDialog" class="screenshot-dialog">
+    <form method="dialog" class="screenshot-panel">
+      <div class="screenshot-heading"><div><h2>Import draft screenshot</h2><p id="screenshotStatus">Review detected heroes before applying.</p></div><button value="cancel" class="dialog-close" type="submit">Close</button></div>
+      <div class="screenshot-content">
+        <div class="screenshot-preview-wrap"><img id="screenshotPreview" alt="Draft screenshot preview"></div>
+        <div class="screenshot-results" id="screenshotResults"></div>
+      </div>
+      <div class="screenshot-actions"><button id="applyScreenshotBtn" value="default" type="submit" disabled>Apply detected heroes</button></div>
+    </form>
+  </dialog>
   <section class="draft-arena" aria-label="Draft board">
     <div class="arena-top-bar">
       <div class="arena-ban-wing allies-ban-wing">

@@ -170,6 +170,42 @@ function setLane(index,lane){
   if(draft.settings.lane!=="all")draft.settings.lane=draft.allyLanes[draft.youIndex];
 }
 const heroAt=id=>HERO_BY_ID.get(id);
+let screenshotMatches = [];
+async function loadScreenshotOCR(){
+  if(window.Tesseract)return window.Tesseract;
+  await new Promise((resolve,reject)=>{const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js";s.onload=resolve;s.onerror=reject;document.head.appendChild(s);});
+  return window.Tesseract;
+}
+function matchHeroNames(text){
+  const source=normName(text), found=[];
+  for(const hero of HEROES){
+    const key=normName(hero.name);
+    if(key.length>=4&&source.includes(key))found.push(hero);
+  }
+  return [...new Map(found.map(h=>[h.id,h])).values()];
+}
+function renderScreenshotResults(){
+  const box=$("screenshotResults");
+  if(!screenshotMatches.length){box.innerHTML='<div class="import-empty"><strong>No hero names detected.</strong><p>This screenshot shows hero portraits without readable names. You can still use the preview while entering the picks manually.</p></div>';$("applyScreenshotBtn").disabled=true;return;}
+  box.innerHTML='<p class="import-help">Detected names are matched against the hero catalogue. Choose a destination for each match.</p>'+screenshotMatches.map((m,i)=>`<label class="import-match"><span>${esc(m.hero.name)} <small>${esc(m.hero.role)} · ${esc(m.hero.lane)}</small></span><select data-import-index="${i}"><option value="skip">Skip</option><option value="ally-${draft.allies.findIndex(x=>x==null)}">Ally next open slot</option><option value="enemy-${draft.enemies.findIndex(x=>x==null)}">Enemy next open slot</option></select></label>`).join('');
+  $("applyScreenshotBtn").disabled=false;
+}
+async function importScreenshot(file){
+  if(!file||loadState!=="ready")return;
+  const dialog=$("screenshotDialog"), preview=$("screenshotPreview"), status=$("screenshotStatus");
+  preview.src=URL.createObjectURL(file);screenshotMatches=[];renderScreenshotResults();dialog.showModal();status.textContent="Reading visible text…";
+  try{
+    const T=await loadScreenshotOCR(), result=await T.recognize(file,"eng",{logger:m=>{if(m.status&&m.progress)status.textContent=`Reading screenshot… ${Math.round(m.progress*100)}%`;}});
+    screenshotMatches=matchHeroNames(result.data.text).map(hero=>({hero}));renderScreenshotResults();status.textContent=screenshotMatches.length?"Review the detected heroes before applying.":"No hero names were readable.";
+  }catch(error){console.warn(error);status.textContent="Screenshot reading failed. You can close this and enter picks manually.";renderScreenshotResults();}
+}
+$("importScreenshotBtn").onclick=()=>$("screenshotInput").click();
+$("screenshotInput").onchange=e=>{importScreenshot(e.target.files?.[0]);e.target.value="";};
+$("applyScreenshotBtn").onclick=e=>{
+  e.preventDefault();pushHistory();
+  document.querySelectorAll("[data-import-index]").forEach(select=>{const [side,index]=select.value.split("-");const match=screenshotMatches[Number(select.dataset.importIndex)];const i=Number(index);if(match&&side&&Number.isInteger(i)&&i>=0){draft[side][i]=match.hero.id;}});
+  renderAll();$("screenshotDialog").close();showToast("Detected heroes applied. Review the draft board.");
+};
 const teamHeroes=side=>draft[side].map(heroAt).filter(Boolean);
 const allBanned=()=>new Set([...draft.allyBans,...draft.enemyBans].filter(id=>id!=null));
 function unavailableReason(hero,step){
