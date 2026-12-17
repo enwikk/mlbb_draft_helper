@@ -199,7 +199,18 @@ async function importScreenshot(file){
     screenshotMatches=matchHeroNames(result.data.text).map(hero=>({hero}));renderScreenshotResults();status.textContent=screenshotMatches.length?"Review the detected heroes before applying.":"No hero names were readable.";
   }catch(error){console.warn(error);status.textContent="Screenshot reading failed. You can close this and enter picks manually.";renderScreenshotResults();}
 }
-$("importScreenshotBtn").onclick=()=>$("screenshotInput").click();
+async function pasteScreenshotFromClipboard(){
+  try{
+    if(!navigator.clipboard?.read)throw new Error("Clipboard image read is unavailable");
+    const items=await navigator.clipboard.read();
+    for(const item of items){
+      const type=item.types.find(t=>t.startsWith("image/"));
+      if(type){const blob=await item.getType(type);await importScreenshot(new File([blob],"clipboard-draft.png",{type}));return true;}
+    }
+  }catch(error){console.info("Clipboard image read unavailable; opening file picker.",error.message);}
+  return false;
+}
+$("importScreenshotBtn").onclick=async()=>{if(!(await pasteScreenshotFromClipboard()))$("screenshotInput").click();};
 $("screenshotInput").onchange=e=>{importScreenshot(e.target.files?.[0]);e.target.value="";};
 document.addEventListener("paste",e=>{
   const item=[...(e.clipboardData?.items||[])].find(entry=>entry.type.startsWith("image/"));
