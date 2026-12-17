@@ -172,6 +172,22 @@ function setLane(index,lane){
 }
 const heroAt=id=>HERO_BY_ID.get(id);
 let screenshotMatches = [];
+let importedImage = null;
+const IMPORT_CROPS = {
+  allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
+  enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
+  allies: Array.from({length:5},(_,i)=>({x:.025,y:.105+i*.145,w:.12,h:.12})),
+  enemies: Array.from({length:5},(_,i)=>({x:.855,y:.105+i*.145,w:.12,h:.12}))
+};
+function renderManualCrops(){
+  if(!importedImage?.naturalWidth)return;
+  const canvas=document.createElement("canvas"),ctx=canvas.getContext("2d");
+  document.querySelectorAll("[data-crop-side]").forEach(img=>{
+    const spec=IMPORT_CROPS[img.dataset.cropSide]?.[Number(img.dataset.cropIndex)];if(!spec)return;
+    const sx=Math.round(spec.x*importedImage.naturalWidth),sy=Math.round(spec.y*importedImage.naturalHeight),sw=Math.round(spec.w*importedImage.naturalWidth),sh=Math.round(spec.h*importedImage.naturalHeight);
+    canvas.width=Math.max(1,sw);canvas.height=Math.max(1,sh);ctx.clearRect(0,0,sw,sh);ctx.drawImage(importedImage,sx,sy,sw,sh,0,0,sw,sh);img.src=canvas.toDataURL("image/jpeg",.8);
+  });
+}
 async function loadScreenshotOCR(){
   if(window.Tesseract)return window.Tesseract;
   await new Promise((resolve,reject)=>{const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js";s.onload=resolve;s.onerror=reject;document.head.appendChild(s);});
@@ -190,7 +206,8 @@ function renderScreenshotResults(){
   if(!screenshotMatches.length){
     const groups=[['allyBans','Ally bans',5],['enemyBans','Enemy bans',5],['allies','Ally picks',5],['enemies','Enemy picks',5]];
     const options='<option value="">— Empty / skip —</option>'+[...HEROES].sort((a,b)=>a.name.localeCompare(b.name)).map(h=>`<option value="${esc(h.id)}">${esc(h.name)} · ${esc(h.role)} · ${esc(h.lane)}</option>`).join('');
-    box.innerHTML='<div class="import-empty"><strong>No hero names detected.</strong><p>Assign any visible portraits below, then apply the reviewed draft. This manual step helps us collect training examples for automatic recognition.</p></div>'+groups.map(([key,label,count])=>`<fieldset class="manual-import-group"><legend>${label}</legend>${Array.from({length:count},(_,i)=>`<label>${label} ${i+1}<select data-manual-side="${key}" data-manual-index="${i}">${options}</select></label>`).join('')}</fieldset>`).join('');
+    box.innerHTML='<div class="import-empty"><strong>No hero names detected.</strong><p>Review the cropped portrait beside each slot, then choose the matching hero. This free workflow avoids sending screenshots to a paid service.</p></div>'+groups.map(([key,label,count])=>`<fieldset class="manual-import-group"><legend>${label}</legend>${Array.from({length:count},(_,i)=>`<label><span class="manual-slot-label"><img data-crop-side="${key}" data-crop-index="${i}" alt="${label} ${i+1} portrait">${label} ${i+1}</span><select data-manual-side="${key}" data-manual-index="${i}">${options}</select></label>`).join('')}</fieldset>`).join('');
+    renderManualCrops();
     $("applyScreenshotBtn").disabled=false;return;
   }
   box.innerHTML='<p class="import-help">Detected names are matched against the hero catalogue. Choose a destination for each match.</p>'+screenshotMatches.map((m,i)=>`<label class="import-match"><span>${esc(m.hero.name)} <small>${esc(m.hero.role)} · ${esc(m.hero.lane)}</small></span><select data-import-index="${i}"><option value="skip">Skip</option><option value="ally-${draft.allies.findIndex(x=>x==null)}">Ally next open slot</option><option value="enemy-${draft.enemies.findIndex(x=>x==null)}">Enemy next open slot</option></select></label>`).join('');
@@ -199,7 +216,7 @@ function renderScreenshotResults(){
 async function importScreenshot(file){
   if(!file||loadState!=="ready")return;
   const dialog=$("screenshotDialog"), preview=$("screenshotPreview"), status=$("screenshotStatus");
-  preview.src=URL.createObjectURL(file);screenshotMatches=[];renderScreenshotResults();dialog.showModal();status.textContent="Reading visible text…";
+  importedImage=new Image();importedImage.onload=renderManualCrops;importedImage.src=URL.createObjectURL(file);preview.src=importedImage.src;screenshotMatches=[];renderScreenshotResults();dialog.showModal();status.textContent="Reading visible text…";
   try{
     const T=await loadScreenshotOCR(), result=await T.recognize(file,"eng",{logger:m=>{if(m.status&&m.progress)status.textContent=`Reading screenshot… ${Math.round(m.progress*100)}%`;}});
     screenshotMatches=matchHeroNames(result.data.text).map(hero=>({hero}));renderScreenshotResults();status.textContent=screenshotMatches.length?"Review the detected heroes before applying.":"No hero names were readable.";
