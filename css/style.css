@@ -1107,6 +1107,46 @@ footer {
   }
 }
 
+@media(max-width:600px) {
+  body { font-size:13px; }
+  .wrap { padding:8px 8px 18px; }
+  .top-bar { gap:8px; margin-bottom:8px; }
+  .brand h1 { font-size:21px; }
+  .header-actions { width:100%; }
+  .header-actions button { flex:1; min-height:42px; }
+  .setup-bar { grid-template-columns:1fr 1fr; gap:7px; padding:8px; margin-bottom:8px; }
+  .setup-item select { min-height:42px; padding:7px 8px; }
+  .draft-arena { border-radius:9px; }
+  .arena-top-bar { grid-template-columns:1fr; gap:8px; padding:8px; }
+  .phase-banner { grid-column:1; grid-row:1; }
+  .allies-ban-wing { grid-column:1; grid-row:2; }
+  .enemies-ban-wing { grid-column:1; grid-row:3; }
+  .enemies-ban-wing .ban-slots { justify-content:flex-start; }
+  .redesigned-draft { grid-template-columns:1fr; gap:8px; padding:8px; }
+  .allies, .enemies, .draft-center { grid-column:1; grid-row:auto; }
+  .team-card { padding:9px; border-radius:8px; }
+  .pick-box { min-height:72px; grid-template-columns:42px minmax(0,1fr); padding:8px; }
+  .pick-box .avatar-wrap { width:42px; height:42px; }
+  .slot-lane-select { min-height:34px; font-size:12px; padding:4px 5px; }
+  .slot-actions button { min-height:34px; padding:4px 8px; }
+  .advisor-tabs { grid-template-columns:1fr 1fr; }
+  .advisor-tabs button { min-height:44px; font-size:12px; }
+  .advisor-panel { padding:10px; }
+  .rec-card { grid-template-columns:38px minmax(0,1fr); padding:8px; }
+  .rec-action { grid-column:2; align-items:stretch; flex-direction:row; justify-content:space-between; }
+  .rec-action button { min-height:36px; }
+  .composition-strip { padding:10px; }
+  .hero-selection-section { padding:10px; }
+  .search-row > * { width:100%; }
+  .search-wrap { min-width:0; min-height:42px; }
+  .sort-label, .check-label { min-height:36px; }
+  .sort-label select { flex:1; min-height:40px; }
+  .compact-grid { grid-template-columns:repeat(auto-fill,minmax(78px,1fr)); gap:6px; }
+  .hero-mini { min-height:126px; padding:5px; }
+  .hero-mini .avatar-wrap { width:42px; height:42px; }
+  .post-draft-summary { padding:10px; }
+}
+
 @media(max-width:380px) {
   .pick-box {
     grid-template-columns:30px minmax(0,1fr);
