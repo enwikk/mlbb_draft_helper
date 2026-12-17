@@ -1,0 +1,6568 @@
+{
+  "updated": "2026-12-17T08:59:28.454Z",
+  "source": "MLBBDex API; hero and skin text data sourced from Mobile Legends Wiki (CC BY-SA)",
+  "attribution": "Skin artwork © Moonton and respective collaboration rights holders; images are referenced, not bundled.",
+  "skins": [
+    {
+      "hero": "Aamon",
+      "heroSlug": "aamon",
+      "id": "1091",
+      "name": "Duke of Shards",
+      "rarity": null,
+      "release": "2021-10-25",
+      "image": "https://mlbbdex.com/visuels/heros/aamon/skins/1091-duke-of-shards.webp"
+    },
+    {
+      "hero": "Aamon",
+      "heroSlug": "aamon",
+      "id": "1092",
+      "name": "Night's Edge",
+      "rarity": "Common",
+      "release": "2021-10-25",
+      "image": "https://mlbbdex.com/visuels/heros/aamon/skins/1092-night-s-edge.webp"
+    },
+    {
+      "hero": "Aamon",
+      "heroSlug": "aamon",
+      "id": "1093",
+      "name": "Noble Crest",
+      "rarity": "Common",
+      "release": "2022-07-12",
+      "image": "https://mlbbdex.com/visuels/heros/aamon/skins/1093-noble-crest.webp"
+    },
+    {
+      "hero": "Aamon",
+      "heroSlug": "aamon",
+      "id": "1094",
+      "name": "Cyber Assassin",
+      "rarity": "Exceptional",
+      "release": "2023-01-01",
+      "image": "https://mlbbdex.com/visuels/heros/aamon/skins/1094-cyber-assassin.webp"
+    },
+    {
+      "hero": "Aamon",
+      "heroSlug": "aamon",
+      "id": "1095",
+      "name": "Vessel of Deceit",
+      "rarity": "Grand",
+      "release": "2023-12-03",
+      "image": "https://mlbbdex.com/visuels/heros/aamon/skins/1095-vessel-of-deceit.webp"
+    },
+    {
+      "hero": "Aamon",
+      "heroSlug": "aamon",
+      "id": "1097",
+      "name": "Soul Reaver",
+      "rarity": "Exquisite",
+      "release": "2025-10-06",
+      "image": "https://mlbbdex.com/visuels/heros/aamon/skins/1097-soul-reaver.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "091",
+      "name": "Panda Warrior",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/091-panda-warrior.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "092",
+      "name": "Summer Party",
+      "rarity": "Exceptional",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/092-summer-party.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "093",
+      "name": "Monk",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/093-monk.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "094",
+      "name": "Akazonae Samurai",
+      "rarity": "Exceptional",
+      "release": "2018-06-01",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/094-akazonae-samurai.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "095",
+      "name": "Imperial Assassin",
+      "rarity": "Exquisite",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/095-imperial-assassin.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "096",
+      "name": "Stream Recluse",
+      "rarity": "Common",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/096-stream-recluse.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "097",
+      "name": "Street Enforcer",
+      "rarity": "Common",
+      "release": "2021",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/097-street-enforcer.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "098",
+      "name": "Kung Fu Panda",
+      "rarity": "Grand",
+      "release": "2022",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/098-kung-fu-panda.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "099",
+      "name": "Pumpkin Brawler",
+      "rarity": "Exceptional",
+      "release": "2023",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/099-pumpkin-brawler.webp"
+    },
+    {
+      "hero": "Akai",
+      "heroSlug": "akai",
+      "id": "100910",
+      "name": "Marvelous Maestro",
+      "rarity": "Deluxe",
+      "release": "2024-09-27",
+      "image": "https://mlbbdex.com/visuels/heros/akai/skins/100910-marvelous-maestro.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "106410",
+      "name": "Fathom Terror",
+      "rarity": "Exceptional",
+      "release": "2025-08-15",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/106410-fathom-terror.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "641",
+      "name": "Contractor",
+      "rarity": null,
+      "release": "2018-07-24",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/641-contractor.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "642",
+      "name": "Red Mantle",
+      "rarity": "Common",
+      "release": "2018-07-24",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/642-red-mantle.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "643",
+      "name": "Death",
+      "rarity": "Common",
+      "release": "2019-01-08",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/643-death.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "644",
+      "name": "The Insentient",
+      "rarity": "Exceptional",
+      "release": "2019-07-01",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/644-the-insentient.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "645",
+      "name": "King of Supremacy",
+      "rarity": "Deluxe",
+      "release": "2019-10-15",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/645-king-of-supremacy.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "646",
+      "name": "Blazing Force",
+      "rarity": "Deluxe",
+      "release": "2020-11-12",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/646-blazing-force.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "647",
+      "name": "Realm Watcher",
+      "rarity": "Exquisite",
+      "release": "2021-09-03",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/647-realm-watcher.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "648",
+      "name": "Starscream",
+      "rarity": "Grand",
+      "release": "2022-05-24",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/648-starscream.webp"
+    },
+    {
+      "hero": "Aldous",
+      "heroSlug": "aldous",
+      "id": "649",
+      "name": "Mistbender Aldous",
+      "rarity": "Grand",
+      "release": "2023-12-09",
+      "image": "https://mlbbdex.com/visuels/heros/aldous/skins/649-mistbender-aldous.webp"
+    },
+    {
+      "hero": "Alice",
+      "heroSlug": "alice",
+      "id": "041",
+      "name": "Queen of Blood",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/alice/skins/041-queen-of-blood.webp"
+    },
+    {
+      "hero": "Alice",
+      "heroSlug": "alice",
+      "id": "042",
+      "name": "Spirit Woman",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/alice/skins/042-spirit-woman.webp"
+    },
+    {
+      "hero": "Alice",
+      "heroSlug": "alice",
+      "id": "043",
+      "name": "Wizardry Teacher",
+      "rarity": "Exquisite",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/alice/skins/043-wizardry-teacher.webp"
+    },
+    {
+      "hero": "Alice",
+      "heroSlug": "alice",
+      "id": "044",
+      "name": "Divine Owl",
+      "rarity": "Exceptional",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/alice/skins/044-divine-owl.webp"
+    },
+    {
+      "hero": "Alice",
+      "heroSlug": "alice",
+      "id": "045",
+      "name": "Steam Glider",
+      "rarity": "Exceptional",
+      "release": "2019-02-01",
+      "image": "https://mlbbdex.com/visuels/heros/alice/skins/045-steam-glider.webp"
+    },
+    {
+      "hero": "Alice",
+      "heroSlug": "alice",
+      "id": "046",
+      "name": "Jade Empress",
+      "rarity": "Common",
+      "release": "2023-06-23",
+      "image": "https://mlbbdex.com/visuels/heros/alice/skins/046-jade-empress.webp"
+    },
+    {
+      "hero": "Alice",
+      "heroSlug": "alice",
+      "id": "047",
+      "name": "Darknet Temptress",
+      "rarity": "Deluxe",
+      "release": "2024-08-02",
+      "image": "https://mlbbdex.com/visuels/heros/alice/skins/047-darknet-temptress.webp"
+    },
+    {
+      "hero": "Alice",
+      "heroSlug": "alice",
+      "id": "048",
+      "name": "Dreaming Monarch",
+      "rarity": null,
+      "release": "2026-05",
+      "image": "https://mlbbdex.com/visuels/heros/alice/skins/048-dreaming-monarch.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "102810",
+      "name": "Edict of the Sands",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/102810-edict-of-the-sands.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "281",
+      "name": "Blade of Enmity",
+      "rarity": null,
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/281-blade-of-enmity.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "282",
+      "name": "Onimusha Commander",
+      "rarity": "Exquisite",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/282-onimusha-commander.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "283",
+      "name": "Fierce Dragon",
+      "rarity": "Common",
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/283-fierce-dragon.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "284",
+      "name": "Sea Gladiator",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/284-sea-gladiator.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "285",
+      "name": "Crimson Warrior",
+      "rarity": "Exceptional",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/285-crimson-warrior.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "286",
+      "name": "General Void",
+      "rarity": "Grand",
+      "release": "2023-10-07",
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/286-general-void.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "287",
+      "name": "Star Enforcer",
+      "rarity": "Exceptional",
+      "release": "2023-09-01",
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/287-star-enforcer.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "288",
+      "name": "Mecha-King Perseus",
+      "rarity": "Exquisite",
+      "release": "2024-05",
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/288-mecha-king-perseus.webp"
+    },
+    {
+      "hero": "Alpha",
+      "heroSlug": "alpha",
+      "id": "289",
+      "name": "Revenant of Roses",
+      "rarity": "Supreme",
+      "release": "2025-03-22",
+      "image": "https://mlbbdex.com/visuels/heros/alpha/skins/289-revenant-of-roses.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "071",
+      "name": "Demon Hunter",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/071-demon-hunter.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "072",
+      "name": "Lone Hero",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/072-lone-hero.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "073",
+      "name": "Fiery Inferno",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/073-fiery-inferno.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "074",
+      "name": "Child of the Fall",
+      "rarity": "Exquisite",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/074-child-of-the-fall.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "075",
+      "name": "Viscount",
+      "rarity": "Exceptional",
+      "release": "2017-12-01",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/075-viscount.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "076",
+      "name": "Romantic Fantasy",
+      "rarity": "Exceptional",
+      "release": "2018-02-13",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/076-romantic-fantasy.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "077",
+      "name": "Obsidian Blade",
+      "rarity": "Supreme",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/077-obsidian-blade.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "078",
+      "name": "Empire Agent",
+      "rarity": "Common",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/078-empire-agent.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "079",
+      "name": "Lightborn - Striker",
+      "rarity": "Deluxe",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/079-lightborn-striker.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "100710",
+      "name": "Obi-Wan Kenobi",
+      "rarity": "Grand",
+      "release": "2021",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/100710-obi-wan-kenobi.webp"
+    },
+    {
+      "hero": "Alucard",
+      "heroSlug": "alucard",
+      "id": "100711",
+      "name": "Demon's Bane",
+      "rarity": "Exceptional",
+      "release": "2025-03-19",
+      "image": "https://mlbbdex.com/visuels/heros/alucard/skins/100711-demon-s-bane.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "105510",
+      "name": "Avatar of Time",
+      "rarity": "Exquisite",
+      "release": "2023-04-16",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/105510-avatar-of-time.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "105511",
+      "name": "Strings of Fate",
+      "rarity": "Grand",
+      "release": "2025-02-07",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/105511-strings-of-fate.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "105512",
+      "name": "Wind-up Courier",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/105512-wind-up-courier.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "551",
+      "name": "Bunnylove",
+      "rarity": null,
+      "release": "2018-02-06",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/551-bunnylove.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "552",
+      "name": "Dove&Love",
+      "rarity": "Common",
+      "release": "2018-02-06",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/552-dove-love.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "553",
+      "name": "Shanghai Maiden",
+      "rarity": "Exceptional",
+      "release": "2018-07-01",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/553-shanghai-maiden.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "554",
+      "name": "V.E.N.O.M. Vespid",
+      "rarity": "Deluxe",
+      "release": "2019-07-27",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/554-v-e-n-o-m-vespid.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "555",
+      "name": "Scream Doll",
+      "rarity": "Exceptional",
+      "release": "2019-10",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/555-scream-doll.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "556",
+      "name": "Summer Vibes",
+      "rarity": "Exceptional",
+      "release": "2019-02",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/556-summer-vibes.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "557",
+      "name": "Floral Elf",
+      "rarity": "Exquisite",
+      "release": "2021-04",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/557-floral-elf.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "558",
+      "name": "Heartstring",
+      "rarity": "Grand",
+      "release": "2022-03-05",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/558-heartstring.webp"
+    },
+    {
+      "hero": "Angela",
+      "heroSlug": "angela",
+      "id": "559",
+      "name": "Cyber Cherubin",
+      "rarity": "Grand",
+      "release": "2020-01-03",
+      "image": "https://mlbbdex.com/visuels/heros/angela/skins/559-cyber-cherubin.webp"
+    },
+    {
+      "hero": "Argus",
+      "heroSlug": "argus",
+      "id": "451",
+      "name": "Dark Angel",
+      "rarity": null,
+      "release": "2017-09-29",
+      "image": "https://mlbbdex.com/visuels/heros/argus/skins/451-dark-angel.webp"
+    },
+    {
+      "hero": "Argus",
+      "heroSlug": "argus",
+      "id": "452",
+      "name": "Light of Dawn",
+      "rarity": "Common",
+      "release": "2017-09-29",
+      "image": "https://mlbbdex.com/visuels/heros/argus/skins/452-light-of-dawn.webp"
+    },
+    {
+      "hero": "Argus",
+      "heroSlug": "argus",
+      "id": "453",
+      "name": "Dark Draconic",
+      "rarity": "Exceptional",
+      "release": "2017-11-01",
+      "image": "https://mlbbdex.com/visuels/heros/argus/skins/453-dark-draconic.webp"
+    },
+    {
+      "hero": "Argus",
+      "heroSlug": "argus",
+      "id": "454",
+      "name": "Catastrophe",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/argus/skins/454-catastrophe.webp"
+    },
+    {
+      "hero": "Argus",
+      "heroSlug": "argus",
+      "id": "456",
+      "name": "Darth Vader",
+      "rarity": "Grand",
+      "release": "2021-07-10",
+      "image": "https://mlbbdex.com/visuels/heros/argus/skins/456-darth-vader.webp"
+    },
+    {
+      "hero": "Argus",
+      "heroSlug": "argus",
+      "id": "457",
+      "name": "Winged Nightmare",
+      "rarity": "Common",
+      "release": "2019-11-02",
+      "image": "https://mlbbdex.com/visuels/heros/argus/skins/457-winged-nightmare.webp"
+    },
+    {
+      "hero": "Argus",
+      "heroSlug": "argus",
+      "id": "459",
+      "name": "Raiden Maru",
+      "rarity": "Exquisite",
+      "release": "2026-09-01",
+      "image": "https://mlbbdex.com/visuels/heros/argus/skins/459-raiden-maru.webp"
+    },
+    {
+      "hero": "Arlott",
+      "heroSlug": "arlott",
+      "id": "1201",
+      "name": "Lone Lancer",
+      "rarity": null,
+      "release": "2023-02-14",
+      "image": "https://mlbbdex.com/visuels/heros/arlott/skins/1201-lone-lancer.webp"
+    },
+    {
+      "hero": "Arlott",
+      "heroSlug": "arlott",
+      "id": "1202",
+      "name": "Wandering Spear",
+      "rarity": "Common",
+      "release": "2023-02-14",
+      "image": "https://mlbbdex.com/visuels/heros/arlott/skins/1202-wandering-spear.webp"
+    },
+    {
+      "hero": "Arlott",
+      "heroSlug": "arlott",
+      "id": "1203",
+      "name": "Fury of the Deep",
+      "rarity": "Exceptional",
+      "release": "2023-12",
+      "image": "https://mlbbdex.com/visuels/heros/arlott/skins/1203-fury-of-the-deep.webp"
+    },
+    {
+      "hero": "Arlott",
+      "heroSlug": "arlott",
+      "id": "1204",
+      "name": "Aeon of Twilight",
+      "rarity": "Exquisite",
+      "release": "2025-08",
+      "image": "https://mlbbdex.com/visuels/heros/arlott/skins/1204-aeon-of-twilight.webp"
+    },
+    {
+      "hero": "Atlas",
+      "heroSlug": "atlas",
+      "id": "931",
+      "name": "Ocean Gladiator",
+      "rarity": null,
+      "release": "2020-03-20",
+      "image": "https://mlbbdex.com/visuels/heros/atlas/skins/931-ocean-gladiator.webp"
+    },
+    {
+      "hero": "Atlas",
+      "heroSlug": "atlas",
+      "id": "932",
+      "name": "Reactor Core",
+      "rarity": "Common",
+      "release": "2020-03-20",
+      "image": "https://mlbbdex.com/visuels/heros/atlas/skins/932-reactor-core.webp"
+    },
+    {
+      "hero": "Atlas",
+      "heroSlug": "atlas",
+      "id": "933",
+      "name": "Fuel Turbine",
+      "rarity": "Common",
+      "release": "2020-09-07",
+      "image": "https://mlbbdex.com/visuels/heros/atlas/skins/933-fuel-turbine.webp"
+    },
+    {
+      "hero": "Atlas",
+      "heroSlug": "atlas",
+      "id": "934",
+      "name": "Space Mech",
+      "rarity": "Exceptional",
+      "release": "2022-09-01",
+      "image": "https://mlbbdex.com/visuels/heros/atlas/skins/934-space-mech.webp"
+    },
+    {
+      "hero": "Atlas",
+      "heroSlug": "atlas",
+      "id": "935",
+      "name": "Rune of Sentinel",
+      "rarity": "Deluxe",
+      "release": "2023-06-05",
+      "image": "https://mlbbdex.com/visuels/heros/atlas/skins/935-rune-of-sentinel.webp"
+    },
+    {
+      "hero": "Atlas",
+      "heroSlug": "atlas",
+      "id": "936",
+      "name": "Mecha Infernus",
+      "rarity": "Exquisite",
+      "release": "2024-09",
+      "image": "https://mlbbdex.com/visuels/heros/atlas/skins/936-mecha-infernus.webp"
+    },
+    {
+      "hero": "Atlas",
+      "heroSlug": "atlas",
+      "id": "937",
+      "name": "Sunken Curse",
+      "rarity": "Deluxe",
+      "release": "2026-02-09",
+      "image": "https://mlbbdex.com/visuels/heros/atlas/skins/937-sunken-curse.webp"
+    },
+    {
+      "hero": "Atlas",
+      "heroSlug": "atlas",
+      "id": "938",
+      "name": "Maelstrom Lurker",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/atlas/skins/938-maelstrom-lurker.webp"
+    },
+    {
+      "hero": "Aulus",
+      "heroSlug": "aulus",
+      "id": "1081",
+      "name": "Warrior of Ferocity",
+      "rarity": null,
+      "release": "2021-08-31",
+      "image": "https://mlbbdex.com/visuels/heros/aulus/skins/1081-warrior-of-ferocity.webp"
+    },
+    {
+      "hero": "Aulus",
+      "heroSlug": "aulus",
+      "id": "1082",
+      "name": "Berserker",
+      "rarity": "Common",
+      "release": "2021-08-31",
+      "image": "https://mlbbdex.com/visuels/heros/aulus/skins/1082-berserker.webp"
+    },
+    {
+      "hero": "Aulus",
+      "heroSlug": "aulus",
+      "id": "1083",
+      "name": "Barren Pioneer",
+      "rarity": "Common",
+      "release": "2022-09-12",
+      "image": "https://mlbbdex.com/visuels/heros/aulus/skins/1083-barren-pioneer.webp"
+    },
+    {
+      "hero": "Aulus",
+      "heroSlug": "aulus",
+      "id": "1084",
+      "name": "War Lion",
+      "rarity": "Exceptional",
+      "release": "2023-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/aulus/skins/1084-war-lion.webp"
+    },
+    {
+      "hero": "Aulus",
+      "heroSlug": "aulus",
+      "id": "1085",
+      "name": "Ironmane Reaver",
+      "rarity": "Common",
+      "release": "2024-09-10",
+      "image": "https://mlbbdex.com/visuels/heros/aulus/skins/1085-ironmane-reaver.webp"
+    },
+    {
+      "hero": "Aurora",
+      "heroSlug": "aurora",
+      "id": "361",
+      "name": "Maiden of the Glacier",
+      "rarity": null,
+      "release": "2017-05-05",
+      "image": "https://mlbbdex.com/visuels/heros/aurora/skins/361-maiden-of-the-glacier.webp"
+    },
+    {
+      "hero": "Aurora",
+      "heroSlug": "aurora",
+      "id": "362",
+      "name": "Nature's Throne",
+      "rarity": "Common",
+      "release": "2017-05-05",
+      "image": "https://mlbbdex.com/visuels/heros/aurora/skins/362-nature-s-throne.webp"
+    },
+    {
+      "hero": "Aurora",
+      "heroSlug": "aurora",
+      "id": "363",
+      "name": "Heartbreak Empress",
+      "rarity": "Exceptional",
+      "release": "2017-10-01",
+      "image": "https://mlbbdex.com/visuels/heros/aurora/skins/363-heartbreak-empress.webp"
+    },
+    {
+      "hero": "Aurora",
+      "heroSlug": "aurora",
+      "id": "364",
+      "name": "Foxy Lady",
+      "rarity": "Exceptional",
+      "release": "2018-02-16",
+      "image": "https://mlbbdex.com/visuels/heros/aurora/skins/364-foxy-lady.webp"
+    },
+    {
+      "hero": "Aurora",
+      "heroSlug": "aurora",
+      "id": "365",
+      "name": "Aquarius",
+      "rarity": "Deluxe",
+      "release": "2019-01-20",
+      "image": "https://mlbbdex.com/visuels/heros/aurora/skins/365-aquarius.webp"
+    },
+    {
+      "hero": "Aurora",
+      "heroSlug": "aurora",
+      "id": "366",
+      "name": "Kula Diamond",
+      "rarity": "Grand",
+      "release": "2019-08-20",
+      "image": "https://mlbbdex.com/visuels/heros/aurora/skins/366-kula-diamond.webp"
+    },
+    {
+      "hero": "Aurora",
+      "heroSlug": "aurora",
+      "id": "367",
+      "name": "Veil of the Celestials",
+      "rarity": "Exquisite",
+      "release": "2025-01-03",
+      "image": "https://mlbbdex.com/visuels/heros/aurora/skins/367-veil-of-the-celestials.webp"
+    },
+    {
+      "hero": "Aurora",
+      "heroSlug": "aurora",
+      "id": "368",
+      "name": "Candle's Vigil",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/aurora/skins/368-candle-s-vigil.webp"
+    },
+    {
+      "hero": "Badang",
+      "heroSlug": "badang",
+      "id": "771",
+      "name": "Tribal Warrior",
+      "rarity": null,
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/badang/skins/771-tribal-warrior.webp"
+    },
+    {
+      "hero": "Badang",
+      "heroSlug": "badang",
+      "id": "772",
+      "name": "Ironfists",
+      "rarity": "Common",
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/badang/skins/772-ironfists.webp"
+    },
+    {
+      "hero": "Badang",
+      "heroSlug": "badang",
+      "id": "773",
+      "name": "Susanoo",
+      "rarity": "Exceptional",
+      "release": "2018-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/badang/skins/773-susanoo.webp"
+    },
+    {
+      "hero": "Badang",
+      "heroSlug": "badang",
+      "id": "774",
+      "name": "Leo",
+      "rarity": "Deluxe",
+      "release": "2019-07-23",
+      "image": "https://mlbbdex.com/visuels/heros/badang/skins/774-leo.webp"
+    },
+    {
+      "hero": "Badang",
+      "heroSlug": "badang",
+      "id": "775",
+      "name": "Steel Arms",
+      "rarity": "Exceptional",
+      "release": "2025-12-12",
+      "image": "https://mlbbdex.com/visuels/heros/badang/skins/775-steel-arms.webp"
+    },
+    {
+      "hero": "Badang",
+      "heroSlug": "badang",
+      "id": "776",
+      "name": "Fist of Zen",
+      "rarity": "Exquisite",
+      "release": "2020-07",
+      "image": "https://mlbbdex.com/visuels/heros/badang/skins/776-fist-of-zen.webp"
+    },
+    {
+      "hero": "Badang",
+      "heroSlug": "badang",
+      "id": "777",
+      "name": "Pegasus Seiya",
+      "rarity": "Deluxe",
+      "release": "2022-10-24",
+      "image": "https://mlbbdex.com/visuels/heros/badang/skins/777-pegasus-seiya.webp"
+    },
+    {
+      "hero": "Badang",
+      "heroSlug": "badang",
+      "id": "778",
+      "name": "Sagittarius Seiya",
+      "rarity": "Grand",
+      "release": "2022-10-24",
+      "image": "https://mlbbdex.com/visuels/heros/badang/skins/778-sagittarius-seiya.webp"
+    },
+    {
+      "hero": "Badang",
+      "heroSlug": "badang",
+      "id": "779",
+      "name": "Quantum Commando",
+      "rarity": "Exceptional",
+      "release": "2026-09-06",
+      "image": "https://mlbbdex.com/visuels/heros/badang/skins/779-quantum-commando.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "021",
+      "name": "Bloody Beast",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/021-bloody-beast.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "022",
+      "name": "Power Source",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/022-power-source.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "023",
+      "name": "Ghoul's Fury",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/023-ghoul-s-fury.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "024",
+      "name": "Savage Hunter",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/024-savage-hunter.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "025",
+      "name": "God of Mountains",
+      "rarity": "Exquisite",
+      "release": "2021-08",
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/025-god-of-mountains.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "026",
+      "name": "Savage Pointguard",
+      "rarity": "Exceptional",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/026-savage-pointguard.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "027",
+      "name": "Bioroid",
+      "rarity": "Exceptional",
+      "release": "2022-04-01",
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/027-bioroid.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "028",
+      "name": "Infernal Warlord",
+      "rarity": "Deluxe",
+      "release": "2023",
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/028-infernal-warlord.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "029",
+      "name": "Razor Edge",
+      "rarity": "Exceptional",
+      "release": "2025-01-06",
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/029-razor-edge.webp"
+    },
+    {
+      "hero": "Balmond",
+      "heroSlug": "balmond",
+      "id": "100210",
+      "name": "Ironhide Berserker",
+      "rarity": "Common",
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/balmond/skins/100210-ironhide-berserker.webp"
+    },
+    {
+      "hero": "Bane",
+      "heroSlug": "bane",
+      "id": "111",
+      "name": "Frozen King",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/bane/skins/111-frozen-king.webp"
+    },
+    {
+      "hero": "Bane",
+      "heroSlug": "bane",
+      "id": "112",
+      "name": "Castle Master",
+      "rarity": "Deluxe",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/bane/skins/112-castle-master.webp"
+    },
+    {
+      "hero": "Bane",
+      "heroSlug": "bane",
+      "id": "113",
+      "name": "Deep Sea Monster",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/bane/skins/113-deep-sea-monster.webp"
+    },
+    {
+      "hero": "Bane",
+      "heroSlug": "bane",
+      "id": "114",
+      "name": "Warlord",
+      "rarity": "Common",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/bane/skins/114-warlord.webp"
+    },
+    {
+      "hero": "Bane",
+      "heroSlug": "bane",
+      "id": "115",
+      "name": "Underworld Outlaw",
+      "rarity": "Common",
+      "release": "2022",
+      "image": "https://mlbbdex.com/visuels/heros/bane/skins/115-underworld-outlaw.webp"
+    },
+    {
+      "hero": "Bane",
+      "heroSlug": "bane",
+      "id": "116",
+      "name": "Soul Defiler",
+      "rarity": "Deluxe",
+      "release": "2023-04-19",
+      "image": "https://mlbbdex.com/visuels/heros/bane/skins/116-soul-defiler.webp"
+    },
+    {
+      "hero": "Bane",
+      "heroSlug": "bane",
+      "id": "117",
+      "name": "Lord of Scalding Seas",
+      "rarity": "Exceptional",
+      "release": "2025-11-01",
+      "image": "https://mlbbdex.com/visuels/heros/bane/skins/117-lord-of-scalding-seas.webp"
+    },
+    {
+      "hero": "Barats",
+      "heroSlug": "barats",
+      "id": "991",
+      "name": "Dino Rider",
+      "rarity": null,
+      "release": "2020-09-18",
+      "image": "https://mlbbdex.com/visuels/heros/barats/skins/991-dino-rider.webp"
+    },
+    {
+      "hero": "Barats",
+      "heroSlug": "barats",
+      "id": "992",
+      "name": "Armored Lizard",
+      "rarity": "Common",
+      "release": "2020-09-18",
+      "image": "https://mlbbdex.com/visuels/heros/barats/skins/992-armored-lizard.webp"
+    },
+    {
+      "hero": "Barats",
+      "heroSlug": "barats",
+      "id": "993",
+      "name": "Toy Rex",
+      "rarity": "Common",
+      "release": "2021-04-10",
+      "image": "https://mlbbdex.com/visuels/heros/barats/skins/993-toy-rex.webp"
+    },
+    {
+      "hero": "Barats",
+      "heroSlug": "barats",
+      "id": "994",
+      "name": "Baratstein",
+      "rarity": "Exceptional",
+      "release": "2021-10-30",
+      "image": "https://mlbbdex.com/visuels/heros/barats/skins/994-baratstein.webp"
+    },
+    {
+      "hero": "Barats",
+      "heroSlug": "barats",
+      "id": "995",
+      "name": "War Chief",
+      "rarity": "Common",
+      "release": "2022-12-31",
+      "image": "https://mlbbdex.com/visuels/heros/barats/skins/995-war-chief.webp"
+    },
+    {
+      "hero": "Barats",
+      "heroSlug": "barats",
+      "id": "996",
+      "name": "Sunken Predator",
+      "rarity": "Deluxe",
+      "release": "2025-02-10",
+      "image": "https://mlbbdex.com/visuels/heros/barats/skins/996-sunken-predator.webp"
+    },
+    {
+      "hero": "Baxia",
+      "heroSlug": "baxia",
+      "id": "871",
+      "name": "Mystic Tortoise",
+      "rarity": null,
+      "release": "2019-10-08",
+      "image": "https://mlbbdex.com/visuels/heros/baxia/skins/871-mystic-tortoise.webp"
+    },
+    {
+      "hero": "Baxia",
+      "heroSlug": "baxia",
+      "id": "872",
+      "name": "Wild Totem",
+      "rarity": "Common",
+      "release": "2019-10-08",
+      "image": "https://mlbbdex.com/visuels/heros/baxia/skins/872-wild-totem.webp"
+    },
+    {
+      "hero": "Baxia",
+      "heroSlug": "baxia",
+      "id": "873",
+      "name": "Badass Roller",
+      "rarity": "Common",
+      "release": "2020-07",
+      "image": "https://mlbbdex.com/visuels/heros/baxia/skins/873-badass-roller.webp"
+    },
+    {
+      "hero": "Baxia",
+      "heroSlug": "baxia",
+      "id": "874",
+      "name": "Ba-tender",
+      "rarity": "Exceptional",
+      "release": "2021-05-24",
+      "image": "https://mlbbdex.com/visuels/heros/baxia/skins/874-ba-tender.webp"
+    },
+    {
+      "hero": "Baxia",
+      "heroSlug": "baxia",
+      "id": "875",
+      "name": "Black Tortoise",
+      "rarity": "Common",
+      "release": "2023-09-23",
+      "image": "https://mlbbdex.com/visuels/heros/baxia/skins/875-black-tortoise.webp"
+    },
+    {
+      "hero": "Baxia",
+      "heroSlug": "baxia",
+      "id": "876",
+      "name": "Dauntless Shield",
+      "rarity": "Exceptional",
+      "release": "2024-11-18",
+      "image": "https://mlbbdex.com/visuels/heros/baxia/skins/876-dauntless-shield.webp"
+    },
+    {
+      "hero": "Baxia",
+      "heroSlug": "baxia",
+      "id": "877",
+      "name": "Aegis of Honor",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/baxia/skins/877-aegis-of-honor.webp"
+    },
+    {
+      "hero": "Beatrix",
+      "heroSlug": "beatrix",
+      "id": "1010510",
+      "name": "Sky Force Maverick",
+      "rarity": "Deluxe",
+      "release": "2025-09-20",
+      "image": "https://mlbbdex.com/visuels/heros/beatrix/skins/1010510-sky-force-maverick.webp"
+    },
+    {
+      "hero": "Beatrix",
+      "heroSlug": "beatrix",
+      "id": "1051",
+      "name": "Dawnbreak Soldier",
+      "rarity": null,
+      "release": "2021-03-19",
+      "image": "https://mlbbdex.com/visuels/heros/beatrix/skins/1051-dawnbreak-soldier.webp"
+    },
+    {
+      "hero": "Beatrix",
+      "heroSlug": "beatrix",
+      "id": "1052",
+      "name": "X Factor",
+      "rarity": "Common",
+      "release": "2021-03-19",
+      "image": "https://mlbbdex.com/visuels/heros/beatrix/skins/1052-x-factor.webp"
+    },
+    {
+      "hero": "Beatrix",
+      "heroSlug": "beatrix",
+      "id": "1053",
+      "name": "Blitz Attack",
+      "rarity": "Common",
+      "release": "2021-09-09",
+      "image": "https://mlbbdex.com/visuels/heros/beatrix/skins/1053-blitz-attack.webp"
+    },
+    {
+      "hero": "Beatrix",
+      "heroSlug": "beatrix",
+      "id": "1054",
+      "name": "Space Agent",
+      "rarity": "Exceptional",
+      "release": "2022-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/beatrix/skins/1054-space-agent.webp"
+    },
+    {
+      "hero": "Beatrix",
+      "heroSlug": "beatrix",
+      "id": "1055",
+      "name": "Light Chaser",
+      "rarity": "Deluxe",
+      "release": "2022-06-20",
+      "image": "https://mlbbdex.com/visuels/heros/beatrix/skins/1055-light-chaser.webp"
+    },
+    {
+      "hero": "Beatrix",
+      "heroSlug": "beatrix",
+      "id": "1056",
+      "name": "Stellar Briliance",
+      "rarity": "Grand",
+      "release": "2022-12-20",
+      "image": "https://mlbbdex.com/visuels/heros/beatrix/skins/1056-stellar-briliance.webp"
+    },
+    {
+      "hero": "Beatrix",
+      "heroSlug": "beatrix",
+      "id": "1057",
+      "name": "Vibrant Fiesta",
+      "rarity": "Exceptional",
+      "release": "2023-09-07",
+      "image": "https://mlbbdex.com/visuels/heros/beatrix/skins/1057-vibrant-fiesta.webp"
+    },
+    {
+      "hero": "Belerick",
+      "heroSlug": "belerick",
+      "id": "701",
+      "name": "Guard of Nature",
+      "rarity": null,
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/belerick/skins/701-guard-of-nature.webp"
+    },
+    {
+      "hero": "Belerick",
+      "heroSlug": "belerick",
+      "id": "702",
+      "name": "Tiger's Claw",
+      "rarity": "Common",
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/belerick/skins/702-tiger-s-claw.webp"
+    },
+    {
+      "hero": "Belerick",
+      "heroSlug": "belerick",
+      "id": "703",
+      "name": "Torch Guardian",
+      "rarity": "Common",
+      "release": "2019-08-01",
+      "image": "https://mlbbdex.com/visuels/heros/belerick/skins/703-torch-guardian.webp"
+    },
+    {
+      "hero": "Belerick",
+      "heroSlug": "belerick",
+      "id": "704",
+      "name": "The Deep One",
+      "rarity": "Exceptional",
+      "release": "2018-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/belerick/skins/704-the-deep-one.webp"
+    },
+    {
+      "hero": "Belerick",
+      "heroSlug": "belerick",
+      "id": "705",
+      "name": "Emerald Guardian",
+      "rarity": "Exceptional",
+      "release": "2018-11-22",
+      "image": "https://mlbbdex.com/visuels/heros/belerick/skins/705-emerald-guardian.webp"
+    },
+    {
+      "hero": "Belerick",
+      "heroSlug": "belerick",
+      "id": "706",
+      "name": "Arbiter of Stars",
+      "rarity": "Deluxe",
+      "release": "2025-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/belerick/skins/706-arbiter-of-stars.webp"
+    },
+    {
+      "hero": "Belerick",
+      "heroSlug": "belerick",
+      "id": "707",
+      "name": "Smouldering Fortress",
+      "rarity": "Exceptional",
+      "release": "2026-07-01",
+      "image": "https://mlbbdex.com/visuels/heros/belerick/skins/707-smouldering-fortress.webp"
+    },
+    {
+      "hero": "Benedetta",
+      "heroSlug": "benedetta",
+      "id": "971",
+      "name": "Shadow Ranger",
+      "rarity": null,
+      "release": "2020-11-07",
+      "image": "https://mlbbdex.com/visuels/heros/benedetta/skins/971-shadow-ranger.webp"
+    },
+    {
+      "hero": "Benedetta",
+      "heroSlug": "benedetta",
+      "id": "972",
+      "name": "Honor Blade",
+      "rarity": "Common",
+      "release": "2020-11-07",
+      "image": "https://mlbbdex.com/visuels/heros/benedetta/skins/972-honor-blade.webp"
+    },
+    {
+      "hero": "Benedetta",
+      "heroSlug": "benedetta",
+      "id": "973",
+      "name": "Street Thrasher",
+      "rarity": "Exceptional",
+      "release": "2021-01-01",
+      "image": "https://mlbbdex.com/visuels/heros/benedetta/skins/973-street-thrasher.webp"
+    },
+    {
+      "hero": "Benedetta",
+      "heroSlug": "benedetta",
+      "id": "974",
+      "name": "Death Oath",
+      "rarity": "Exquisite",
+      "release": "2021-07-05",
+      "image": "https://mlbbdex.com/visuels/heros/benedetta/skins/974-death-oath.webp"
+    },
+    {
+      "hero": "Benedetta",
+      "heroSlug": "benedetta",
+      "id": "975",
+      "name": "Moonblade",
+      "rarity": "Exceptional",
+      "release": "2022-05-04",
+      "image": "https://mlbbdex.com/visuels/heros/benedetta/skins/975-moonblade.webp"
+    },
+    {
+      "hero": "Benedetta",
+      "heroSlug": "benedetta",
+      "id": "976",
+      "name": "Panigale V4S Rider",
+      "rarity": "Grand",
+      "release": "2023-10-07",
+      "image": "https://mlbbdex.com/visuels/heros/benedetta/skins/976-panigale-v4s-rider.webp"
+    },
+    {
+      "hero": "Benedetta",
+      "heroSlug": "benedetta",
+      "id": "977",
+      "name": "Quantum Edge",
+      "rarity": "Exceptional",
+      "release": "2024-03-13",
+      "image": "https://mlbbdex.com/visuels/heros/benedetta/skins/977-quantum-edge.webp"
+    },
+    {
+      "hero": "Benedetta",
+      "heroSlug": "benedetta",
+      "id": "978",
+      "name": "Phantom Mirage",
+      "rarity": "Deluxe",
+      "release": "2025-03-19",
+      "image": "https://mlbbdex.com/visuels/heros/benedetta/skins/978-phantom-mirage.webp"
+    },
+    {
+      "hero": "Brody",
+      "heroSlug": "brody",
+      "id": "1001",
+      "name": "The Lone Star",
+      "rarity": null,
+      "release": "2020-10-16",
+      "image": "https://mlbbdex.com/visuels/heros/brody/skins/1001-the-lone-star.webp"
+    },
+    {
+      "hero": "Brody",
+      "heroSlug": "brody",
+      "id": "1002",
+      "name": "Nameless Stray",
+      "rarity": "Common",
+      "release": "2020-10-16",
+      "image": "https://mlbbdex.com/visuels/heros/brody/skins/1002-nameless-stray.webp"
+    },
+    {
+      "hero": "Brody",
+      "heroSlug": "brody",
+      "id": "1003",
+      "name": "S.T.U.N. Brody",
+      "rarity": "Deluxe",
+      "release": "2021-05-08",
+      "image": "https://mlbbdex.com/visuels/heros/brody/skins/1003-s-t-u-n-brody.webp"
+    },
+    {
+      "hero": "Brody",
+      "heroSlug": "brody",
+      "id": "1004",
+      "name": "Lethal Fang",
+      "rarity": "Exceptional",
+      "release": "2021-12-01",
+      "image": "https://mlbbdex.com/visuels/heros/brody/skins/1004-lethal-fang.webp"
+    },
+    {
+      "hero": "Brody",
+      "heroSlug": "brody",
+      "id": "1005",
+      "name": "Ore-chemist",
+      "rarity": "Exquisite",
+      "release": "2022-04-07",
+      "image": "https://mlbbdex.com/visuels/heros/brody/skins/1005-ore-chemist.webp"
+    },
+    {
+      "hero": "Brody",
+      "heroSlug": "brody",
+      "id": "1006",
+      "name": "Quantum Grip",
+      "rarity": "Exceptional",
+      "release": "2023-02-23",
+      "image": "https://mlbbdex.com/visuels/heros/brody/skins/1006-quantum-grip.webp"
+    },
+    {
+      "hero": "Brody",
+      "heroSlug": "brody",
+      "id": "1007",
+      "name": "APBren",
+      "rarity": "Deluxe",
+      "release": "2024-09-19",
+      "image": "https://mlbbdex.com/visuels/heros/brody/skins/1007-apbren.webp"
+    },
+    {
+      "hero": "Brody",
+      "heroSlug": "brody",
+      "id": "1008",
+      "name": "Neobeast Brody",
+      "rarity": "Grand",
+      "release": "2025-04-12",
+      "image": "https://mlbbdex.com/visuels/heros/brody/skins/1008-neobeast-brody.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "101210",
+      "name": "The Purifier",
+      "rarity": "Exquisite",
+      "release": "2026-11",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/101210-the-purifier.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "121",
+      "name": "The Protector",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/121-the-protector.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "122",
+      "name": "Vanguard Elite",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/122-vanguard-elite.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "123",
+      "name": "Best DJ",
+      "rarity": "Exceptional",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/123-best-dj.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "124",
+      "name": "Street Football",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/124-street-football.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "125",
+      "name": "The Falcon",
+      "rarity": "Exceptional",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/125-the-falcon.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "126",
+      "name": "Firebolt",
+      "rarity": "Grand",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/126-firebolt.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "127",
+      "name": "Street Hype",
+      "rarity": "Exceptional",
+      "release": "2024-01-01",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/127-street-hype.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "128",
+      "name": "Halo Striker",
+      "rarity": "Deluxe",
+      "release": "2022",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/128-halo-striker.webp"
+    },
+    {
+      "hero": "Bruno",
+      "heroSlug": "bruno",
+      "id": "129",
+      "name": "Neymar Jr",
+      "rarity": "Exceptional",
+      "release": "2022",
+      "image": "https://mlbbdex.com/visuels/heros/bruno/skins/129-neymar-jr.webp"
+    },
+    {
+      "hero": "Carmilla",
+      "heroSlug": "carmilla",
+      "id": "921",
+      "name": "Shadow of Twilight",
+      "rarity": null,
+      "release": "2020-01-17",
+      "image": "https://mlbbdex.com/visuels/heros/carmilla/skins/921-shadow-of-twilight.webp"
+    },
+    {
+      "hero": "Carmilla",
+      "heroSlug": "carmilla",
+      "id": "922",
+      "name": "Wisteria Countess",
+      "rarity": "Common",
+      "release": "2020-01-17",
+      "image": "https://mlbbdex.com/visuels/heros/carmilla/skins/922-wisteria-countess.webp"
+    },
+    {
+      "hero": "Carmilla",
+      "heroSlug": "carmilla",
+      "id": "923",
+      "name": "Magician Girl",
+      "rarity": "Common",
+      "release": "2020-08-23",
+      "image": "https://mlbbdex.com/visuels/heros/carmilla/skins/923-magician-girl.webp"
+    },
+    {
+      "hero": "Carmilla",
+      "heroSlug": "carmilla",
+      "id": "924",
+      "name": "Phantom Countess",
+      "rarity": "Exceptional",
+      "release": "2021-02-14",
+      "image": "https://mlbbdex.com/visuels/heros/carmilla/skins/924-phantom-countess.webp"
+    },
+    {
+      "hero": "Carmilla",
+      "heroSlug": "carmilla",
+      "id": "925",
+      "name": "Astral Arcana",
+      "rarity": "Deluxe",
+      "release": "2024-07-26",
+      "image": "https://mlbbdex.com/visuels/heros/carmilla/skins/925-astral-arcana.webp"
+    },
+    {
+      "hero": "Cecilion",
+      "heroSlug": "cecilion",
+      "id": "911",
+      "name": "Embrace of Night",
+      "rarity": null,
+      "release": "2020-02-12",
+      "image": "https://mlbbdex.com/visuels/heros/cecilion/skins/911-embrace-of-night.webp"
+    },
+    {
+      "hero": "Cecilion",
+      "heroSlug": "cecilion",
+      "id": "912",
+      "name": "Wisteria Count",
+      "rarity": "Common",
+      "release": "2020-02-12",
+      "image": "https://mlbbdex.com/visuels/heros/cecilion/skins/912-wisteria-count.webp"
+    },
+    {
+      "hero": "Cecilion",
+      "heroSlug": "cecilion",
+      "id": "913",
+      "name": "The Illusionist",
+      "rarity": "Common",
+      "release": "2020-08",
+      "image": "https://mlbbdex.com/visuels/heros/cecilion/skins/913-the-illusionist.webp"
+    },
+    {
+      "hero": "Cecilion",
+      "heroSlug": "cecilion",
+      "id": "914",
+      "name": "Phantom Count",
+      "rarity": "Exceptional",
+      "release": "2021-02-14",
+      "image": "https://mlbbdex.com/visuels/heros/cecilion/skins/914-phantom-count.webp"
+    },
+    {
+      "hero": "Cecilion",
+      "heroSlug": "cecilion",
+      "id": "915",
+      "name": "Stargazer",
+      "rarity": "Exceptional",
+      "release": "2022-02-01",
+      "image": "https://mlbbdex.com/visuels/heros/cecilion/skins/915-stargazer.webp"
+    },
+    {
+      "hero": "Cecilion",
+      "heroSlug": "cecilion",
+      "id": "916",
+      "name": "Crimson Wings",
+      "rarity": "Exquisite",
+      "release": "2022-11-07",
+      "image": "https://mlbbdex.com/visuels/heros/cecilion/skins/916-crimson-wings.webp"
+    },
+    {
+      "hero": "Cecilion",
+      "heroSlug": "cecilion",
+      "id": "917",
+      "name": "Hisoka",
+      "rarity": "Grand",
+      "release": "2025-01-14",
+      "image": "https://mlbbdex.com/visuels/heros/cecilion/skins/917-hisoka.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "106110",
+      "name": "Tech Tensai",
+      "rarity": "Grand",
+      "release": "2024-03-05",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/106110-tech-tensai.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "106111",
+      "name": "Moonglow Troupe",
+      "rarity": "Exceptional",
+      "release": "2025-06-18",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/106111-moonglow-troupe.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "106112",
+      "name": "Golden Osmanthus",
+      "rarity": "Common",
+      "release": "2026-09-25",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/106112-golden-osmanthus.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "611",
+      "name": "Moon Palace Immortal",
+      "rarity": null,
+      "release": "2018-07-24",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/611-moon-palace-immortal.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "612",
+      "name": "Moonstruck",
+      "rarity": "Common",
+      "release": "2018-07-24",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/612-moonstruck.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "613",
+      "name": "Crimson Moon",
+      "rarity": "Common",
+      "release": "2019-08-14",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/613-crimson-moon.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "614",
+      "name": "Floral Elfo",
+      "rarity": "Exceptional",
+      "release": "2019-10-17",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/614-floral-elfo.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "615",
+      "name": "Lunar Magic",
+      "rarity": "Exquisite",
+      "release": "2020-06-05",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/615-lunar-magic.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "616",
+      "name": "Strawberry Parfait",
+      "rarity": "Exceptional",
+      "release": "2020-11-01",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/616-strawberry-parfait.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "617",
+      "name": "Vine Cradle",
+      "rarity": "Deluxe",
+      "release": "2021-04-04",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/617-vine-cradle.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "618",
+      "name": "Moon Artist",
+      "rarity": "Grand",
+      "release": "2022-03-05",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/618-moon-artist.webp"
+    },
+    {
+      "hero": "Chang'e",
+      "heroSlug": "chang-e",
+      "id": "619",
+      "name": "New Moon",
+      "rarity": "Deluxe",
+      "release": "2023-01-18",
+      "image": "https://mlbbdex.com/visuels/heros/chang-e/skins/619-new-moon.webp"
+    },
+    {
+      "hero": "Chip",
+      "heroSlug": "chip",
+      "id": "1241",
+      "name": "Phase Technician",
+      "rarity": null,
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/chip/skins/1241-phase-technician.webp"
+    },
+    {
+      "hero": "Chip",
+      "heroSlug": "chip",
+      "id": "1242",
+      "name": "Nexus Engineer",
+      "rarity": "Common",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/chip/skins/1242-nexus-engineer.webp"
+    },
+    {
+      "hero": "Chip",
+      "heroSlug": "chip",
+      "id": "1243",
+      "name": "Badlands Hiatus",
+      "rarity": "Common",
+      "release": "2024",
+      "image": "https://mlbbdex.com/visuels/heros/chip/skins/1243-badlands-hiatus.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "102610",
+      "name": "Dragon Shiryu",
+      "rarity": "Deluxe",
+      "release": "2022-10-27",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/102610-dragon-shiryu.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "102611",
+      "name": "Libra Shiryu",
+      "rarity": "Grand",
+      "release": "2022-10-24",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/102611-libra-shiryu.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "102612",
+      "name": "ECHO",
+      "rarity": "Deluxe",
+      "release": "2023-08-14",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/102612-echo.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "261",
+      "name": "Kung Fu Boy",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/261-kung-fu-boy.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "262",
+      "name": "Hip-hop Boy",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/262-hip-hop-boy.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "263",
+      "name": "Dragon Boy",
+      "rarity": "Exquisite",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/263-dragon-boy.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "264",
+      "name": "King of Muay Thai",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/264-king-of-muay-thai.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "265",
+      "name": "Furious Tiger",
+      "rarity": "Exceptional",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/265-furious-tiger.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "266",
+      "name": "Iori Yagami",
+      "rarity": "Grand",
+      "release": "2019-03",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/266-iori-yagami.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "267",
+      "name": "Go Ballistic",
+      "rarity": "Exceptional",
+      "release": "2019-08-01",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/267-go-ballistic.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "268",
+      "name": "Thunderfist",
+      "rarity": "Grand",
+      "release": "2021",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/268-thunderfist.webp"
+    },
+    {
+      "hero": "Chou",
+      "heroSlug": "chou",
+      "id": "269",
+      "name": "S.T.U.N. Chou",
+      "rarity": "Deluxe",
+      "release": "2021-04",
+      "image": "https://mlbbdex.com/visuels/heros/chou/skins/269-s-t-u-n-chou.webp"
+    },
+    {
+      "hero": "Cici",
+      "heroSlug": "cici",
+      "id": "1231",
+      "name": "Buoyant Performer",
+      "rarity": null,
+      "release": "2023-12-27",
+      "image": "https://mlbbdex.com/visuels/heros/cici/skins/1231-buoyant-performer.webp"
+    },
+    {
+      "hero": "Cici",
+      "heroSlug": "cici",
+      "id": "1232",
+      "name": "Whimsical Carnival",
+      "rarity": "Common",
+      "release": "2023-12-27",
+      "image": "https://mlbbdex.com/visuels/heros/cici/skins/1232-whimsical-carnival.webp"
+    },
+    {
+      "hero": "Cici",
+      "heroSlug": "cici",
+      "id": "1233",
+      "name": "Circus Reverie",
+      "rarity": "Exceptional",
+      "release": "2025-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/cici/skins/1233-circus-reverie.webp"
+    },
+    {
+      "hero": "Cici",
+      "heroSlug": "cici",
+      "id": "1234",
+      "name": "P.ACE Cici",
+      "rarity": "Deluxe",
+      "release": "2025-10-16",
+      "image": "https://mlbbdex.com/visuels/heros/cici/skins/1234-p-ace-cici.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "106510",
+      "name": "Heart Aflame",
+      "rarity": "Deluxe",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/106510-heart-aflame.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "106511",
+      "name": "Challenger's Spark",
+      "rarity": "Deluxe",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/106511-challenger-s-spark.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "106512",
+      "name": "Cosmic Blaze",
+      "rarity": "Grand",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/106512-cosmic-blaze.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "651",
+      "name": "Master Thief",
+      "rarity": null,
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/651-master-thief.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "652",
+      "name": "Golden Bullet",
+      "rarity": "Common",
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/652-golden-bullet.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "653",
+      "name": "Plunderous Pirate",
+      "rarity": "Exceptional",
+      "release": "2018-11-01",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/653-plunderous-pirate.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "654",
+      "name": "Mecha Dragon",
+      "rarity": "Exquisite",
+      "release": "2025-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/654-mecha-dragon.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "655",
+      "name": "Lifeguard",
+      "rarity": "Exceptional",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/655-lifeguard.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "656",
+      "name": "Christmas Carnival",
+      "rarity": "Exceptional",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/656-christmas-carnival.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "657",
+      "name": "Earth's Mightiest",
+      "rarity": "Exceptional",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/657-earth-s-mightiest.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "658",
+      "name": "Blazing Trace",
+      "rarity": "Deluxe",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/658-blazing-trace.webp"
+    },
+    {
+      "hero": "Claude",
+      "heroSlug": "claude",
+      "id": "659",
+      "name": "Bad Bro",
+      "rarity": "Grand",
+      "release": "2020-03-05",
+      "image": "https://mlbbdex.com/visuels/heros/claude/skins/659-bad-bro.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "101310",
+      "name": "Captain of the Reefs",
+      "rarity": "Deluxe",
+      "release": "2024",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/101310-captain-of-the-reefs.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "101311",
+      "name": "Scarlet Musketeer",
+      "rarity": "Common",
+      "release": "2026-09-16",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/101311-scarlet-musketeer.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "101312",
+      "name": "Dragon's Maw",
+      "rarity": "Deluxe",
+      "release": "2024-12-21",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/101312-dragon-s-maw.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "101313",
+      "name": "Vessel of Ruin",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/101313-vessel-of-ruin.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "131",
+      "name": "West Justice",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/131-west-justice.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "132",
+      "name": "Sun n Sand",
+      "rarity": "Exceptional",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/132-sun-n-sand.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "133",
+      "name": "Guns and Roses",
+      "rarity": "Exceptional",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/133-guns-and-roses.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "134",
+      "name": "Rock and Roll",
+      "rarity": "Exceptional",
+      "release": "2017-09-01",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/134-rock-and-roll.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "135",
+      "name": "Badminton Champion",
+      "rarity": "Exceptional",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/135-badminton-champion.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "136",
+      "name": "Witch Hunter",
+      "rarity": "Common",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/136-witch-hunter.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "137",
+      "name": "Shadow Omen",
+      "rarity": "Deluxe",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/137-shadow-omen.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "138",
+      "name": "Operator CL",
+      "rarity": "Exceptional",
+      "release": "2022-01-01",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/138-operator-cl.webp"
+    },
+    {
+      "hero": "Clint",
+      "heroSlug": "clint",
+      "id": "139",
+      "name": "Crimson Blast",
+      "rarity": "Exquisite",
+      "release": "2023-05",
+      "image": "https://mlbbdex.com/visuels/heros/clint/skins/139-crimson-blast.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "103310",
+      "name": "SpongeBob",
+      "rarity": "Deluxe",
+      "release": "2025-12-19",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/103310-spongebob.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "331",
+      "name": "Starsoul Magician",
+      "rarity": null,
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/331-starsoul-magician.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "332",
+      "name": "Exorcist",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/332-exorcist.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "333",
+      "name": "Super Adventurer",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/333-super-adventurer.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "334",
+      "name": "S.A.B.E.R. Enforcer",
+      "rarity": "Deluxe",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/334-s-a-b-e-r-enforcer.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "335",
+      "name": "Deep Sea Rescuer",
+      "rarity": "Exceptional",
+      "release": "2018-09-01",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/335-deep-sea-rescuer.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "336",
+      "name": "Zombie Bambino",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/336-zombie-bambino.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "337",
+      "name": "Master Yoda",
+      "rarity": "Grand",
+      "release": "2021-07-10",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/337-master-yoda.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "338",
+      "name": "Straw Doll",
+      "rarity": "Exceptional",
+      "release": "2021-10-28",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/338-straw-doll.webp"
+    },
+    {
+      "hero": "Cyclops",
+      "heroSlug": "cyclops",
+      "id": "339",
+      "name": "Yokai Warlock",
+      "rarity": "Exquisite",
+      "release": "2023-04-10",
+      "image": "https://mlbbdex.com/visuels/heros/cyclops/skins/339-yokai-warlock.webp"
+    },
+    {
+      "hero": "Diggie",
+      "heroSlug": "diggie",
+      "id": "481",
+      "name": "Timekeeper",
+      "rarity": null,
+      "release": "2017-10-27",
+      "image": "https://mlbbdex.com/visuels/heros/diggie/skins/481-timekeeper.webp"
+    },
+    {
+      "hero": "Diggie",
+      "heroSlug": "diggie",
+      "id": "482",
+      "name": "Pigeoneer",
+      "rarity": "Common",
+      "release": "2017-10-27",
+      "image": "https://mlbbdex.com/visuels/heros/diggie/skins/482-pigeoneer.webp"
+    },
+    {
+      "hero": "Diggie",
+      "heroSlug": "diggie",
+      "id": "483",
+      "name": "Constellation",
+      "rarity": "Exceptional",
+      "release": "2019-05-07",
+      "image": "https://mlbbdex.com/visuels/heros/diggie/skins/483-constellation.webp"
+    },
+    {
+      "hero": "Diggie",
+      "heroSlug": "diggie",
+      "id": "484",
+      "name": "Circus Clown",
+      "rarity": "Common",
+      "release": "2021-10-09",
+      "image": "https://mlbbdex.com/visuels/heros/diggie/skins/484-circus-clown.webp"
+    },
+    {
+      "hero": "Diggie",
+      "heroSlug": "diggie",
+      "id": "485",
+      "name": "Fairytaler",
+      "rarity": "Deluxe",
+      "release": "2022-04-09",
+      "image": "https://mlbbdex.com/visuels/heros/diggie/skins/485-fairytaler.webp"
+    },
+    {
+      "hero": "Diggie",
+      "heroSlug": "diggie",
+      "id": "486",
+      "name": "Underwood Steward",
+      "rarity": "Common",
+      "release": "2024-10-01",
+      "image": "https://mlbbdex.com/visuels/heros/diggie/skins/486-underwood-steward.webp"
+    },
+    {
+      "hero": "Dori",
+      "heroSlug": "dori",
+      "id": "1341",
+      "name": "Shepherd of Smiles",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/dori/skins/1341-shepherd-of-smiles.webp"
+    },
+    {
+      "hero": "Dyrroth",
+      "heroSlug": "dyrroth",
+      "id": "851",
+      "name": "Prince of the Abyss",
+      "rarity": null,
+      "release": "2019-06-25",
+      "image": "https://mlbbdex.com/visuels/heros/dyrroth/skins/851-prince-of-the-abyss.webp"
+    },
+    {
+      "hero": "Dyrroth",
+      "heroSlug": "dyrroth",
+      "id": "852",
+      "name": "Scalebore",
+      "rarity": "Common",
+      "release": "2019-06-25",
+      "image": "https://mlbbdex.com/visuels/heros/dyrroth/skins/852-scalebore.webp"
+    },
+    {
+      "hero": "Dyrroth",
+      "heroSlug": "dyrroth",
+      "id": "853",
+      "name": "Orochi Chris",
+      "rarity": "Grand",
+      "release": "2020-08-22",
+      "image": "https://mlbbdex.com/visuels/heros/dyrroth/skins/853-orochi-chris.webp"
+    },
+    {
+      "hero": "Dyrroth",
+      "heroSlug": "dyrroth",
+      "id": "854",
+      "name": "Ruins Scavenger",
+      "rarity": "Exceptional",
+      "release": "2019-12-01",
+      "image": "https://mlbbdex.com/visuels/heros/dyrroth/skins/854-ruins-scavenger.webp"
+    },
+    {
+      "hero": "Dyrroth",
+      "heroSlug": "dyrroth",
+      "id": "856",
+      "name": "V.E.N.O.M. Cobra",
+      "rarity": "Deluxe",
+      "release": "2022-03-24",
+      "image": "https://mlbbdex.com/visuels/heros/dyrroth/skins/856-v-e-n-o-m-cobra.webp"
+    },
+    {
+      "hero": "Dyrroth",
+      "heroSlug": "dyrroth",
+      "id": "857",
+      "name": "Naraka Flame",
+      "rarity": "Exquisite",
+      "release": "2023-01",
+      "image": "https://mlbbdex.com/visuels/heros/dyrroth/skins/857-naraka-flame.webp"
+    },
+    {
+      "hero": "Dyrroth",
+      "heroSlug": "dyrroth",
+      "id": "858",
+      "name": "Gon",
+      "rarity": "Grand",
+      "release": "2025-01-14",
+      "image": "https://mlbbdex.com/visuels/heros/dyrroth/skins/858-gon.webp"
+    },
+    {
+      "hero": "Edith",
+      "heroSlug": "edith",
+      "id": "1111",
+      "name": "Ancient Guard",
+      "rarity": null,
+      "release": "2021-12-24",
+      "image": "https://mlbbdex.com/visuels/heros/edith/skins/1111-ancient-guard.webp"
+    },
+    {
+      "hero": "Edith",
+      "heroSlug": "edith",
+      "id": "1112",
+      "name": "Celestial Safeguard",
+      "rarity": "Common",
+      "release": "2021-12-24",
+      "image": "https://mlbbdex.com/visuels/heros/edith/skins/1112-celestial-safeguard.webp"
+    },
+    {
+      "hero": "Edith",
+      "heroSlug": "edith",
+      "id": "1113",
+      "name": "Ancient Warden",
+      "rarity": "Exceptional",
+      "release": "2023-04",
+      "image": "https://mlbbdex.com/visuels/heros/edith/skins/1113-ancient-warden.webp"
+    },
+    {
+      "hero": "Edith",
+      "heroSlug": "edith",
+      "id": "1114",
+      "name": "Red Bastion",
+      "rarity": "Exquisite",
+      "release": "2024-04",
+      "image": "https://mlbbdex.com/visuels/heros/edith/skins/1114-red-bastion.webp"
+    },
+    {
+      "hero": "Edith",
+      "heroSlug": "edith",
+      "id": "1115",
+      "name": "Beyond the Clouds Edith",
+      "rarity": "Exquisite",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/edith/skins/1115-beyond-the-clouds-edith.webp"
+    },
+    {
+      "hero": "Edith",
+      "heroSlug": "edith",
+      "id": "1116",
+      "name": "Prismatic Sentinel",
+      "rarity": "Exceptional",
+      "release": "2025-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/edith/skins/1116-prismatic-sentinel.webp"
+    },
+    {
+      "hero": "Esmeralda",
+      "heroSlug": "esmeralda",
+      "id": "811",
+      "name": "Astrologer",
+      "rarity": null,
+      "release": "2019-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/esmeralda/skins/811-astrologer.webp"
+    },
+    {
+      "hero": "Esmeralda",
+      "heroSlug": "esmeralda",
+      "id": "812",
+      "name": "Ruddy Dusk",
+      "rarity": "Common",
+      "release": "2019-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/esmeralda/skins/812-ruddy-dusk.webp"
+    },
+    {
+      "hero": "Esmeralda",
+      "heroSlug": "esmeralda",
+      "id": "813",
+      "name": "Poison Vine",
+      "rarity": "Common",
+      "release": "2019-10-10",
+      "image": "https://mlbbdex.com/visuels/heros/esmeralda/skins/813-poison-vine.webp"
+    },
+    {
+      "hero": "Esmeralda",
+      "heroSlug": "esmeralda",
+      "id": "814",
+      "name": "Lady Thief",
+      "rarity": "Exceptional",
+      "release": "2020-02-01",
+      "image": "https://mlbbdex.com/visuels/heros/esmeralda/skins/814-lady-thief.webp"
+    },
+    {
+      "hero": "Esmeralda",
+      "heroSlug": "esmeralda",
+      "id": "815",
+      "name": "Cleopatra",
+      "rarity": "Exceptional",
+      "release": "2020-09-01",
+      "image": "https://mlbbdex.com/visuels/heros/esmeralda/skins/815-cleopatra.webp"
+    },
+    {
+      "hero": "Esmeralda",
+      "heroSlug": "esmeralda",
+      "id": "816",
+      "name": "Blazing Shadow",
+      "rarity": "Deluxe",
+      "release": "2020-12-20",
+      "image": "https://mlbbdex.com/visuels/heros/esmeralda/skins/816-blazing-shadow.webp"
+    },
+    {
+      "hero": "Esmeralda",
+      "heroSlug": "esmeralda",
+      "id": "817",
+      "name": "The Foreseer",
+      "rarity": "Grand",
+      "release": "2023",
+      "image": "https://mlbbdex.com/visuels/heros/esmeralda/skins/817-the-foreseer.webp"
+    },
+    {
+      "hero": "Esmeralda",
+      "heroSlug": "esmeralda",
+      "id": "818",
+      "name": "Light Envoy",
+      "rarity": "Exquisite",
+      "release": "2022-06",
+      "image": "https://mlbbdex.com/visuels/heros/esmeralda/skins/818-light-envoy.webp"
+    },
+    {
+      "hero": "Esmeralda",
+      "heroSlug": "esmeralda",
+      "id": "819",
+      "name": "Astral Muse",
+      "rarity": "Exceptional",
+      "release": "2025-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/esmeralda/skins/819-astral-muse.webp"
+    },
+    {
+      "hero": "Estes",
+      "heroSlug": "estes",
+      "id": "341",
+      "name": "Moon Elf King",
+      "rarity": null,
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/estes/skins/341-moon-elf-king.webp"
+    },
+    {
+      "hero": "Estes",
+      "heroSlug": "estes",
+      "id": "342",
+      "name": "Holy Priest",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/estes/skins/342-holy-priest.webp"
+    },
+    {
+      "hero": "Estes",
+      "heroSlug": "estes",
+      "id": "343",
+      "name": "Galaxy Dominator",
+      "rarity": "Exquisite",
+      "release": "2017X",
+      "image": "https://mlbbdex.com/visuels/heros/estes/skins/343-galaxy-dominator.webp"
+    },
+    {
+      "hero": "Estes",
+      "heroSlug": "estes",
+      "id": "344",
+      "name": "White Crane",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/estes/skins/344-white-crane.webp"
+    },
+    {
+      "hero": "Estes",
+      "heroSlug": "estes",
+      "id": "345",
+      "name": "Crow Bishop",
+      "rarity": "Exceptional",
+      "release": "2020-01",
+      "image": "https://mlbbdex.com/visuels/heros/estes/skins/345-crow-bishop.webp"
+    },
+    {
+      "hero": "Estes",
+      "heroSlug": "estes",
+      "id": "346",
+      "name": "Rattan Dragon",
+      "rarity": "Deluxe",
+      "release": "2017-11-02",
+      "image": "https://mlbbdex.com/visuels/heros/estes/skins/346-rattan-dragon.webp"
+    },
+    {
+      "hero": "Estes",
+      "heroSlug": "estes",
+      "id": "347",
+      "name": "Blacklist International",
+      "rarity": "Deluxe",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/estes/skins/347-blacklist-international.webp"
+    },
+    {
+      "hero": "Estes",
+      "heroSlug": "estes",
+      "id": "348",
+      "name": "Arcane Magistrate",
+      "rarity": "Exceptional",
+      "release": "2025-05-23",
+      "image": "https://mlbbdex.com/visuels/heros/estes/skins/348-arcane-magistrate.webp"
+    },
+    {
+      "hero": "Estes",
+      "heroSlug": "estes",
+      "id": "349",
+      "name": "SPARKLE Estes",
+      "rarity": "Deluxe",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/estes/skins/349-sparkle-estes.webp"
+    },
+    {
+      "hero": "Eudora",
+      "heroSlug": "eudora",
+      "id": "101510",
+      "name": "Midnight's Allure",
+      "rarity": "Deluxe",
+      "release": "2026-02-11",
+      "image": "https://mlbbdex.com/visuels/heros/eudora/skins/101510-midnight-s-allure.webp"
+    },
+    {
+      "hero": "Eudora",
+      "heroSlug": "eudora",
+      "id": "151",
+      "name": "Lightning Weaver",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/eudora/skins/151-lightning-weaver.webp"
+    },
+    {
+      "hero": "Eudora",
+      "heroSlug": "eudora",
+      "id": "152",
+      "name": "Flame Red Lips",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/eudora/skins/152-flame-red-lips.webp"
+    },
+    {
+      "hero": "Eudora",
+      "heroSlug": "eudora",
+      "id": "153",
+      "name": "Christmas Carnival",
+      "rarity": "Exceptional",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/eudora/skins/153-christmas-carnival.webp"
+    },
+    {
+      "hero": "Eudora",
+      "heroSlug": "eudora",
+      "id": "154",
+      "name": "Emerald Enchantress",
+      "rarity": "Exquisite",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/eudora/skins/154-emerald-enchantress.webp"
+    },
+    {
+      "hero": "Eudora",
+      "heroSlug": "eudora",
+      "id": "155",
+      "name": "Vivo Selfie Goddess",
+      "rarity": "Exceptional",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/eudora/skins/155-vivo-selfie-goddess.webp"
+    },
+    {
+      "hero": "Eudora",
+      "heroSlug": "eudora",
+      "id": "156",
+      "name": "Countess Scarlet",
+      "rarity": "Common",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/eudora/skins/156-countess-scarlet.webp"
+    },
+    {
+      "hero": "Eudora",
+      "heroSlug": "eudora",
+      "id": "157",
+      "name": "Cosmic Voyage",
+      "rarity": "Exceptional",
+      "release": "2022-10-01",
+      "image": "https://mlbbdex.com/visuels/heros/eudora/skins/157-cosmic-voyage.webp"
+    },
+    {
+      "hero": "Eudora",
+      "heroSlug": "eudora",
+      "id": "158",
+      "name": "Atomic Pop Eudora",
+      "rarity": "Deluxe",
+      "release": "2023",
+      "image": "https://mlbbdex.com/visuels/heros/eudora/skins/158-atomic-pop-eudora.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "101710",
+      "name": "Blade of Kibou",
+      "rarity": "Grand",
+      "release": "2022-01-22",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/101710-blade-of-kibou.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "101711",
+      "name": "Heart Afloat",
+      "rarity": "Deluxe",
+      "release": "2022-02",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/101711-heart-afloat.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "101712",
+      "name": "Mikasa",
+      "rarity": "Grand",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/101712-mikasa.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "101713",
+      "name": "Galactic Starhawk",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/101713-galactic-starhawk.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "101714",
+      "name": "P.ACE Fanny",
+      "rarity": "Deluxe",
+      "release": "2025-10-09",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/101714-p-ace-fanny.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "171",
+      "name": "Blade Dancer",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/171-blade-dancer.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "172",
+      "name": "Campus Youth",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/172-campus-youth.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "173",
+      "name": "Punk Princess",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/173-punk-princess.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "174",
+      "name": "Skylark",
+      "rarity": "Exquisite",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/174-skylark.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "175",
+      "name": "Royal Cavalry",
+      "rarity": "Exceptional",
+      "release": "2018-12-01",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/175-royal-cavalry.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "176",
+      "name": "Lifeguard",
+      "rarity": "Exceptional",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/176-lifeguard.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "177",
+      "name": "Lightborn - Ranger",
+      "rarity": "Deluxe",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/177-lightborn-ranger.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "178",
+      "name": "Christmas Carnival",
+      "rarity": "Exceptional",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/178-christmas-carnival.webp"
+    },
+    {
+      "hero": "Fanny",
+      "heroSlug": "fanny",
+      "id": "179",
+      "name": "Imperial Warrior",
+      "rarity": "Common",
+      "release": "2021",
+      "image": "https://mlbbdex.com/visuels/heros/fanny/skins/179-imperial-warrior.webp"
+    },
+    {
+      "hero": "Faramis",
+      "heroSlug": "faramis",
+      "id": "761",
+      "name": "Soul Binder",
+      "rarity": null,
+      "release": "2019-05-18",
+      "image": "https://mlbbdex.com/visuels/heros/faramis/skins/761-soul-binder.webp"
+    },
+    {
+      "hero": "Faramis",
+      "heroSlug": "faramis",
+      "id": "762",
+      "name": "Dark Necro",
+      "rarity": "Common",
+      "release": "2019-05-18",
+      "image": "https://mlbbdex.com/visuels/heros/faramis/skins/762-dark-necro.webp"
+    },
+    {
+      "hero": "Faramis",
+      "heroSlug": "faramis",
+      "id": "763",
+      "name": "Royal Magus",
+      "rarity": "Common",
+      "release": "2018-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/faramis/skins/763-royal-magus.webp"
+    },
+    {
+      "hero": "Faramis",
+      "heroSlug": "faramis",
+      "id": "764",
+      "name": "Summer Sparks",
+      "rarity": "Exceptional",
+      "release": "2018-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/faramis/skins/764-summer-sparks.webp"
+    },
+    {
+      "hero": "Faramis",
+      "heroSlug": "faramis",
+      "id": "765",
+      "name": "Infernal Magister",
+      "rarity": "Deluxe",
+      "release": "2018-11-22",
+      "image": "https://mlbbdex.com/visuels/heros/faramis/skins/765-infernal-magister.webp"
+    },
+    {
+      "hero": "Faramis",
+      "heroSlug": "faramis",
+      "id": "766",
+      "name": "Enigmatic Wayfarer",
+      "rarity": "Common",
+      "release": "2025-06-18",
+      "image": "https://mlbbdex.com/visuels/heros/faramis/skins/766-enigmatic-wayfarer.webp"
+    },
+    {
+      "hero": "Floryn",
+      "heroSlug": "floryn",
+      "id": "1121",
+      "name": "The Budding Hope",
+      "rarity": null,
+      "release": "2021-09-22",
+      "image": "https://mlbbdex.com/visuels/heros/floryn/skins/1121-the-budding-hope.webp"
+    },
+    {
+      "hero": "Floryn",
+      "heroSlug": "floryn",
+      "id": "1122",
+      "name": "Springtide",
+      "rarity": "Common",
+      "release": "2021-09-22",
+      "image": "https://mlbbdex.com/visuels/heros/floryn/skins/1122-springtide.webp"
+    },
+    {
+      "hero": "Floryn",
+      "heroSlug": "floryn",
+      "id": "1123",
+      "name": "Fluffy Dream",
+      "rarity": "Grand",
+      "release": "2022-03-05",
+      "image": "https://mlbbdex.com/visuels/heros/floryn/skins/1123-fluffy-dream.webp"
+    },
+    {
+      "hero": "Floryn",
+      "heroSlug": "floryn",
+      "id": "1124",
+      "name": "Paw Power",
+      "rarity": "Common",
+      "release": "2023-03-10",
+      "image": "https://mlbbdex.com/visuels/heros/floryn/skins/1124-paw-power.webp"
+    },
+    {
+      "hero": "Floryn",
+      "heroSlug": "floryn",
+      "id": "1125",
+      "name": "Yatai Waitress",
+      "rarity": "Exceptional",
+      "release": "2024-07-20",
+      "image": "https://mlbbdex.com/visuels/heros/floryn/skins/1125-yatai-waitress.webp"
+    },
+    {
+      "hero": "Floryn",
+      "heroSlug": "floryn",
+      "id": "1126",
+      "name": "Melody of Light",
+      "rarity": "Exquisite",
+      "release": "2025-03-07",
+      "image": "https://mlbbdex.com/visuels/heros/floryn/skins/1126-melody-of-light.webp"
+    },
+    {
+      "hero": "Floryn",
+      "heroSlug": "floryn",
+      "id": "1127",
+      "name": "Herald of Autumn",
+      "rarity": "Grand",
+      "release": "2026-02-20",
+      "image": "https://mlbbdex.com/visuels/heros/floryn/skins/1127-herald-of-autumn.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "101",
+      "name": "Frozen Warrior",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/101-frozen-warrior.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "101010",
+      "name": "Quantum Vanguard",
+      "rarity": "Exceptional",
+      "release": "2024-08-09",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/101010-quantum-vanguard.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "101011",
+      "name": "Captain of the Lost",
+      "rarity": "Exceptional",
+      "release": "2026-02-19",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/101011-captain-of-the-lost.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "102",
+      "name": "Masterchef",
+      "rarity": "Exceptional",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/102-masterchef.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "103",
+      "name": "Apocalypse",
+      "rarity": "Exceptional",
+      "release": "2017-08-01",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/103-apocalypse.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "104",
+      "name": "Locomotive",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/104-locomotive.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "105",
+      "name": "Wheatfield Nightmare",
+      "rarity": "Exceptional",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/105-wheatfield-nightmare.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "106",
+      "name": "Valhalla Ruler",
+      "rarity": "Exquisite",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/106-valhalla-ruler.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "107",
+      "name": "Blazing Axe",
+      "rarity": "Deluxe",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/107-blazing-axe.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "108",
+      "name": "Bone Crusher",
+      "rarity": "Common",
+      "release": "2021",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/108-bone-crusher.webp"
+    },
+    {
+      "hero": "Franco",
+      "heroSlug": "franco",
+      "id": "109",
+      "name": "King of Hell",
+      "rarity": "Supreme",
+      "release": "2023",
+      "image": "https://mlbbdex.com/visuels/heros/franco/skins/109-king-of-hell.webp"
+    },
+    {
+      "hero": "Fredrinn",
+      "heroSlug": "fredrinn",
+      "id": "1171",
+      "name": "Rogue Appraiser",
+      "rarity": null,
+      "release": "2022-08-12",
+      "image": "https://mlbbdex.com/visuels/heros/fredrinn/skins/1171-rogue-appraiser.webp"
+    },
+    {
+      "hero": "Fredrinn",
+      "heroSlug": "fredrinn",
+      "id": "1172",
+      "name": "Regal Renegade",
+      "rarity": "Common",
+      "release": "2022-08-12",
+      "image": "https://mlbbdex.com/visuels/heros/fredrinn/skins/1172-regal-renegade.webp"
+    },
+    {
+      "hero": "Fredrinn",
+      "heroSlug": "fredrinn",
+      "id": "1173",
+      "name": "Jewel Connoisseur",
+      "rarity": "Common",
+      "release": "2023",
+      "image": "https://mlbbdex.com/visuels/heros/fredrinn/skins/1173-jewel-connoisseur.webp"
+    },
+    {
+      "hero": "Fredrinn",
+      "heroSlug": "fredrinn",
+      "id": "1174",
+      "name": "Neobeast Fredrinn",
+      "rarity": "Grand",
+      "release": "2023-09-05",
+      "image": "https://mlbbdex.com/visuels/heros/fredrinn/skins/1174-neobeast-fredrinn.webp"
+    },
+    {
+      "hero": "Fredrinn",
+      "heroSlug": "fredrinn",
+      "id": "1175",
+      "name": "SPARKLE Fredrinn",
+      "rarity": "Deluxe",
+      "release": "2024-03-28",
+      "image": "https://mlbbdex.com/visuels/heros/fredrinn/skins/1175-sparkle-fredrinn.webp"
+    },
+    {
+      "hero": "Fredrinn",
+      "heroSlug": "fredrinn",
+      "id": "1176",
+      "name": "Royal Marshal",
+      "rarity": "Exceptional",
+      "release": "2025-12",
+      "image": "https://mlbbdex.com/visuels/heros/fredrinn/skins/1176-royal-marshal.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "102210",
+      "name": "Galactic Vanquisher",
+      "rarity": "Supreme",
+      "release": "2024-01-06",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/102210-galactic-vanquisher.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "221",
+      "name": "Valkyrie",
+      "rarity": null,
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/221-valkyrie.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "222",
+      "name": "Dark Rose",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/222-dark-rose.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "223",
+      "name": "Dragon Hunter",
+      "rarity": "Exceptional",
+      "release": "2017-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/223-dragon-hunter.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "224",
+      "name": "Beach Sweetheart",
+      "rarity": "Exceptional",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/224-beach-sweetheart.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "225",
+      "name": "War Angel",
+      "rarity": "Exquisite",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/225-war-angel.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "226",
+      "name": "Gladiator",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/226-gladiator.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "227",
+      "name": "Christmas Carnival",
+      "rarity": "Exceptional",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/227-christmas-carnival.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "228",
+      "name": "Raven Shogun",
+      "rarity": "Deluxe",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/228-raven-shogun.webp"
+    },
+    {
+      "hero": "Freya",
+      "heroSlug": "freya",
+      "id": "229",
+      "name": "S.A.B.E.R. Manhunter",
+      "rarity": "Deluxe",
+      "release": "2022",
+      "image": "https://mlbbdex.com/visuels/heros/freya/skins/229-s-a-b-e-r-manhunter.webp"
+    },
+    {
+      "hero": "Gatotkaca",
+      "heroSlug": "gatotkaca",
+      "id": "411",
+      "name": "Mighty Legend",
+      "rarity": null,
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/gatotkaca/skins/411-mighty-legend.webp"
+    },
+    {
+      "hero": "Gatotkaca",
+      "heroSlug": "gatotkaca",
+      "id": "412",
+      "name": "Mighty Guardian",
+      "rarity": "Common",
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/gatotkaca/skins/412-mighty-guardian.webp"
+    },
+    {
+      "hero": "Gatotkaca",
+      "heroSlug": "gatotkaca",
+      "id": "413",
+      "name": "Arhat King",
+      "rarity": "Common",
+      "release": "2018-10-07",
+      "image": "https://mlbbdex.com/visuels/heros/gatotkaca/skins/413-arhat-king.webp"
+    },
+    {
+      "hero": "Gatotkaca",
+      "heroSlug": "gatotkaca",
+      "id": "414",
+      "name": "Sentinel",
+      "rarity": "Exquisite",
+      "release": "2018-12-05",
+      "image": "https://mlbbdex.com/visuels/heros/gatotkaca/skins/414-sentinel.webp"
+    },
+    {
+      "hero": "Gatotkaca",
+      "heroSlug": "gatotkaca",
+      "id": "415",
+      "name": "Spark",
+      "rarity": "Common",
+      "release": "2019-10-07",
+      "image": "https://mlbbdex.com/visuels/heros/gatotkaca/skins/415-spark.webp"
+    },
+    {
+      "hero": "Gatotkaca",
+      "heroSlug": "gatotkaca",
+      "id": "417",
+      "name": "Tide Preserver",
+      "rarity": "Deluxe",
+      "release": "2024-01-01",
+      "image": "https://mlbbdex.com/visuels/heros/gatotkaca/skins/417-tide-preserver.webp"
+    },
+    {
+      "hero": "Gatotkaca",
+      "heroSlug": "gatotkaca",
+      "id": "418",
+      "name": "Nutcracker Monarch",
+      "rarity": "Exceptional",
+      "release": "2024-08-01",
+      "image": "https://mlbbdex.com/visuels/heros/gatotkaca/skins/418-nutcracker-monarch.webp"
+    },
+    {
+      "hero": "Gatotkaca",
+      "heroSlug": "gatotkaca",
+      "id": "419",
+      "name": "Solar Spark",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/gatotkaca/skins/419-solar-spark.webp"
+    },
+    {
+      "hero": "Gloo",
+      "heroSlug": "gloo",
+      "id": "1041",
+      "name": "Swamp Spirits",
+      "rarity": null,
+      "release": "2021-04-16",
+      "image": "https://mlbbdex.com/visuels/heros/gloo/skins/1041-swamp-spirits.webp"
+    },
+    {
+      "hero": "Gloo",
+      "heroSlug": "gloo",
+      "id": "1042",
+      "name": "Verdant Enchanter",
+      "rarity": "Common",
+      "release": "2021-04-16",
+      "image": "https://mlbbdex.com/visuels/heros/gloo/skins/1042-verdant-enchanter.webp"
+    },
+    {
+      "hero": "Gloo",
+      "heroSlug": "gloo",
+      "id": "1043",
+      "name": "Jellyman",
+      "rarity": "Exceptional",
+      "release": "2023-05-04",
+      "image": "https://mlbbdex.com/visuels/heros/gloo/skins/1043-jellyman.webp"
+    },
+    {
+      "hero": "Gloo",
+      "heroSlug": "gloo",
+      "id": "1044",
+      "name": "Patrick",
+      "rarity": "Deluxe",
+      "release": "2025-12-21",
+      "image": "https://mlbbdex.com/visuels/heros/gloo/skins/1044-patrick.webp"
+    },
+    {
+      "hero": "Gloo",
+      "heroSlug": "gloo",
+      "id": "1045",
+      "name": "Abominable Snowgloo",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/gloo/skins/1045-abominable-snowgloo.webp"
+    },
+    {
+      "hero": "Gord",
+      "heroSlug": "gord",
+      "id": "231",
+      "name": "Professor of the Mystics",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/gord/skins/231-professor-of-the-mystics.webp"
+    },
+    {
+      "hero": "Gord",
+      "heroSlug": "gord",
+      "id": "232",
+      "name": "Professor of Hell",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/gord/skins/232-professor-of-hell.webp"
+    },
+    {
+      "hero": "Gord",
+      "heroSlug": "gord",
+      "id": "233",
+      "name": "Christmas Carnival",
+      "rarity": "Exceptional",
+      "release": "2016-12",
+      "image": "https://mlbbdex.com/visuels/heros/gord/skins/233-christmas-carnival.webp"
+    },
+    {
+      "hero": "Gord",
+      "heroSlug": "gord",
+      "id": "234",
+      "name": "Conqueror",
+      "rarity": "Supreme",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/gord/skins/234-conqueror.webp"
+    },
+    {
+      "hero": "Gord",
+      "heroSlug": "gord",
+      "id": "235",
+      "name": "No.1 Controller",
+      "rarity": "Exquisite",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/gord/skins/235-no-1-controller.webp"
+    },
+    {
+      "hero": "Gord",
+      "heroSlug": "gord",
+      "id": "236",
+      "name": "New Baron",
+      "rarity": "Common",
+      "release": "2021",
+      "image": "https://mlbbdex.com/visuels/heros/gord/skins/236-new-baron.webp"
+    },
+    {
+      "hero": "Gord",
+      "heroSlug": "gord",
+      "id": "237",
+      "name": "Cyber Hacker",
+      "rarity": "Deluxe",
+      "release": "2024-08-21",
+      "image": "https://mlbbdex.com/visuels/heros/gord/skins/237-cyber-hacker.webp"
+    },
+    {
+      "hero": "Gord",
+      "heroSlug": "gord",
+      "id": "238",
+      "name": "Imperator Vitalis",
+      "rarity": "Exceptional",
+      "release": "2025-06-01",
+      "image": "https://mlbbdex.com/visuels/heros/gord/skins/238-imperator-vitalis.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "107910",
+      "name": "Exorcist Granger",
+      "rarity": "Grand",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/107910-exorcist-granger.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "107911",
+      "name": "Alluring Enigma",
+      "rarity": "Deluxe",
+      "release": "2024-02-13",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/107911-alluring-enigma.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "107912",
+      "name": "Thunder Ascendant",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/107912-thunder-ascendant.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "107913",
+      "name": "Cosmic Finality",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/107913-cosmic-finality.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "791",
+      "name": "Death Chanter",
+      "rarity": null,
+      "release": "2019-04-23",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/791-death-chanter.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "792",
+      "name": "Bardic Whisper",
+      "rarity": "Common",
+      "release": "2019-04-23",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/792-bardic-whisper.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "793",
+      "name": "Doomsday Terminator",
+      "rarity": "Common",
+      "release": "2019-09-03",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/793-doomsday-terminator.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "794",
+      "name": "Biosoldier",
+      "rarity": "Exceptional",
+      "release": "2020-05-01",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/794-biosoldier.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "795",
+      "name": "Lightborn - Overrider",
+      "rarity": "Deluxe",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/795-lightborn-overrider.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "796",
+      "name": "Agent Z",
+      "rarity": "Exquisite",
+      "release": "2020-10-05",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/796-agent-z.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "797",
+      "name": "Starfall Knight",
+      "rarity": "Supreme",
+      "release": "2021-04-23",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/797-starfall-knight.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "798",
+      "name": "Megatron",
+      "rarity": "Grand",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/798-megatron.webp"
+    },
+    {
+      "hero": "Granger",
+      "heroSlug": "granger",
+      "id": "799",
+      "name": "Hellbringer",
+      "rarity": "Exceptional",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/granger/skins/799-hellbringer.webp"
+    },
+    {
+      "hero": "Grock",
+      "heroSlug": "grock",
+      "id": "104410",
+      "name": "Tremor of the Deep",
+      "rarity": null,
+      "release": "2026-04",
+      "image": "https://mlbbdex.com/visuels/heros/grock/skins/104410-tremor-of-the-deep.webp"
+    },
+    {
+      "hero": "Grock",
+      "heroSlug": "grock",
+      "id": "441",
+      "name": "Fortress Titan",
+      "rarity": null,
+      "release": "2017-09-29",
+      "image": "https://mlbbdex.com/visuels/heros/grock/skins/441-fortress-titan.webp"
+    },
+    {
+      "hero": "Grock",
+      "heroSlug": "grock",
+      "id": "442",
+      "name": "Grave Guardian",
+      "rarity": "Common",
+      "release": "2017-09-29",
+      "image": "https://mlbbdex.com/visuels/heros/grock/skins/442-grave-guardian.webp"
+    },
+    {
+      "hero": "Grock",
+      "heroSlug": "grock",
+      "id": "443",
+      "name": "Castle Guard",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/grock/skins/443-castle-guard.webp"
+    },
+    {
+      "hero": "Grock",
+      "heroSlug": "grock",
+      "id": "444",
+      "name": "V.E.N.O.M. Monitor Lizard",
+      "rarity": "Deluxe",
+      "release": "2019-11-02",
+      "image": "https://mlbbdex.com/visuels/heros/grock/skins/444-v-e-n-o-m-monitor-lizard.webp"
+    },
+    {
+      "hero": "Grock",
+      "heroSlug": "grock",
+      "id": "445",
+      "name": "Iceland Golem",
+      "rarity": "Exceptional",
+      "release": "2019-11-01",
+      "image": "https://mlbbdex.com/visuels/heros/grock/skins/445-iceland-golem.webp"
+    },
+    {
+      "hero": "Grock",
+      "heroSlug": "grock",
+      "id": "446",
+      "name": "Codename: Rhino",
+      "rarity": "Deluxe",
+      "release": "2020-11-03",
+      "image": "https://mlbbdex.com/visuels/heros/grock/skins/446-codename-rhino.webp"
+    },
+    {
+      "hero": "Grock",
+      "heroSlug": "grock",
+      "id": "447",
+      "name": "Ancient Golem",
+      "rarity": "Common",
+      "release": "2019-11-02",
+      "image": "https://mlbbdex.com/visuels/heros/grock/skins/447-ancient-golem.webp"
+    },
+    {
+      "hero": "Grock",
+      "heroSlug": "grock",
+      "id": "448",
+      "name": "Wasteland Psycho",
+      "rarity": "Exceptional",
+      "release": "2018-06-02",
+      "image": "https://mlbbdex.com/visuels/heros/grock/skins/448-wasteland-psycho.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "108010",
+      "name": "Elegant Butterfly",
+      "rarity": "Common",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/108010-elegant-butterfly.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "108012",
+      "name": "Daybreak Halo",
+      "rarity": "Grand",
+      "release": "2025-10-03",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/108012-daybreak-halo.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "801",
+      "name": "Ms. Violet",
+      "rarity": null,
+      "release": "2019-02-21",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/801-ms-violet.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "802",
+      "name": "Fleur de Bleau",
+      "rarity": "Common",
+      "release": "2019-02-21",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/802-fleur-de-bleau.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "803",
+      "name": "Athena Asamiya",
+      "rarity": "Grand",
+      "release": "2019-03",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/803-athena-asamiya.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "804",
+      "name": "Lotus",
+      "rarity": "Exceptional",
+      "release": "2019-09-01",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/804-lotus.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "805",
+      "name": "Amethyst Dance",
+      "rarity": "Exceptional",
+      "release": "2020-01-09",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/805-amethyst-dance.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "806",
+      "name": "Lady Crane",
+      "rarity": "Exquisite",
+      "release": "2025-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/806-lady-crane.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "807",
+      "name": "Sakura Wishes",
+      "rarity": "Exceptional",
+      "release": "2020-12-31",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/807-sakura-wishes.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "808",
+      "name": "Summer Breeze",
+      "rarity": "Exceptional",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/808-summer-breeze.webp"
+    },
+    {
+      "hero": "Guinevere",
+      "heroSlug": "guinevere",
+      "id": "809",
+      "name": "Psion of Tomorrow",
+      "rarity": "Supreme",
+      "release": "2022-04-25",
+      "image": "https://mlbbdex.com/visuels/heros/guinevere/skins/809-psion-of-tomorrow.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "105610",
+      "name": "Soul Revelation",
+      "rarity": "Deluxe",
+      "release": "2023-04-16",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/105610-soul-revelation.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "105611",
+      "name": "Dimension Walker",
+      "rarity": "Grand",
+      "release": "2023-11-09",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/105611-dimension-walker.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "105613",
+      "name": "Desert Spider",
+      "rarity": "Exceptional",
+      "release": "2024-07-01",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/105613-desert-spider.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "105614",
+      "name": "Minato Namikaze",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/105614-minato-namikaze.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "561",
+      "name": "Holy Blade",
+      "rarity": null,
+      "release": "2018-04-17",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/561-holy-blade.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "562",
+      "name": "Moonlight Sonata",
+      "rarity": "Common",
+      "release": "2018-04-17",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/562-moonlight-sonata.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "563",
+      "name": "Hairstylist",
+      "rarity": "Common",
+      "release": "2018-08",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/563-hairstylist.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "564",
+      "name": "Cyber Ops",
+      "rarity": "Exceptional",
+      "release": "2018-10-01",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/564-cyber-ops.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "565",
+      "name": "Dangerous Liaison",
+      "rarity": "Exceptional",
+      "release": "2019-02",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/565-dangerous-liaison.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "566",
+      "name": "V.E.N.O.M. Emperor Scorpion",
+      "rarity": "Deluxe",
+      "release": "2019-07-27",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/566-v-e-n-o-m-emperor-scorpion.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "567",
+      "name": "K'",
+      "rarity": "Grand",
+      "release": "2024-04-24",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/567-k.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "568",
+      "name": "Cosmic Gleam",
+      "rarity": "Supreme",
+      "release": "2022-01-06",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/568-cosmic-gleam.webp"
+    },
+    {
+      "hero": "Gusion",
+      "heroSlug": "gusion",
+      "id": "569",
+      "name": "Night Owl",
+      "rarity": "Exquisite",
+      "release": "2021-03",
+      "image": "https://mlbbdex.com/visuels/heros/gusion/skins/569-night-owl.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "106010",
+      "name": "Vessel of Rage",
+      "rarity": "Grand",
+      "release": "2023-12-09",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/106010-vessel-of-rage.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "106011",
+      "name": "Chic Glamour",
+      "rarity": "Exceptional",
+      "release": "2025-09",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/106011-chic-glamour.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "106012",
+      "name": "Neonscape Icon",
+      "rarity": "Exceptional",
+      "release": "2026-02-17",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/106012-neonscape-icon.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "106013",
+      "name": "Twin Crescent",
+      "rarity": "Exceptional",
+      "release": "2026-02-17",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/106013-twin-crescent.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "601",
+      "name": "Scarlet Flower",
+      "rarity": null,
+      "release": "2018-04-17",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/601-scarlet-flower.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "602",
+      "name": "Resplendent Iris",
+      "rarity": "Common",
+      "release": "2018-04-17",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/602-resplendent-iris.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "603",
+      "name": "Viper",
+      "rarity": "Common",
+      "release": "2018-08",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/603-viper.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "604",
+      "name": "V.E.N.O.M. Nephila",
+      "rarity": "Deluxe",
+      "release": "2019-07-27",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/604-v-e-n-o-m-nephila.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "605",
+      "name": "Fiery Moth",
+      "rarity": "Exceptional",
+      "release": "2019-04-01",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/605-fiery-moth.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "606",
+      "name": "Rakshesha",
+      "rarity": "Exquisite",
+      "release": "2020-01-03",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/606-rakshesha.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "607",
+      "name": "Field Op",
+      "rarity": "Exceptional",
+      "release": "2022-05-25",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/607-field-op.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "608",
+      "name": "Riverland Phoenix",
+      "rarity": "Exquisite",
+      "release": "2022-01-06",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/608-riverland-phoenix.webp"
+    },
+    {
+      "hero": "Hanabi",
+      "heroSlug": "hanabi",
+      "id": "609",
+      "name": "Moonlit Ninja",
+      "rarity": "Grand",
+      "release": "2023-04-16",
+      "image": "https://mlbbdex.com/visuels/heros/hanabi/skins/609-moonlit-ninja.webp"
+    },
+    {
+      "hero": "Hanzo",
+      "heroSlug": "hanzo",
+      "id": "691",
+      "name": "Akuma Ninja",
+      "rarity": null,
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/hanzo/skins/691-akuma-ninja.webp"
+    },
+    {
+      "hero": "Hanzo",
+      "heroSlug": "hanzo",
+      "id": "692",
+      "name": "The Pale Phantom",
+      "rarity": "Common",
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/hanzo/skins/692-the-pale-phantom.webp"
+    },
+    {
+      "hero": "Hanzo",
+      "heroSlug": "hanzo",
+      "id": "693",
+      "name": "Undead King",
+      "rarity": "Common",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/hanzo/skins/693-undead-king.webp"
+    },
+    {
+      "hero": "Hanzo",
+      "heroSlug": "hanzo",
+      "id": "694",
+      "name": "Insidious Tutor",
+      "rarity": "Exceptional",
+      "release": "2020-08-10",
+      "image": "https://mlbbdex.com/visuels/heros/hanzo/skins/694-insidious-tutor.webp"
+    },
+    {
+      "hero": "Hanzo",
+      "heroSlug": "hanzo",
+      "id": "695",
+      "name": "Soulfire Netherlord",
+      "rarity": "Exquisite",
+      "release": "2025-07-03",
+      "image": "https://mlbbdex.com/visuels/heros/hanzo/skins/695-soulfire-netherlord.webp"
+    },
+    {
+      "hero": "Hanzo",
+      "heroSlug": "hanzo",
+      "id": "696",
+      "name": "Fangs of Slaughter",
+      "rarity": "Exceptional",
+      "release": "2026-09-01",
+      "image": "https://mlbbdex.com/visuels/heros/hanzo/skins/696-fangs-of-slaughter.webp"
+    },
+    {
+      "hero": "Harith",
+      "heroSlug": "harith",
+      "id": "731",
+      "name": "Time Traveler",
+      "rarity": null,
+      "release": "2018-11-22",
+      "image": "https://mlbbdex.com/visuels/heros/harith/skins/731-time-traveler.webp"
+    },
+    {
+      "hero": "Harith",
+      "heroSlug": "harith",
+      "id": "732",
+      "name": "Savannah Cat",
+      "rarity": "Common",
+      "release": "2018-11-22",
+      "image": "https://mlbbdex.com/visuels/heros/harith/skins/732-savannah-cat.webp"
+    },
+    {
+      "hero": "Harith",
+      "heroSlug": "harith",
+      "id": "733",
+      "name": "Stardust",
+      "rarity": "Common",
+      "release": "2018-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/harith/skins/733-stardust.webp"
+    },
+    {
+      "hero": "Harith",
+      "heroSlug": "harith",
+      "id": "734",
+      "name": "Fashion Expert",
+      "rarity": "Exceptional",
+      "release": "2021-05-15",
+      "image": "https://mlbbdex.com/visuels/heros/harith/skins/734-fashion-expert.webp"
+    },
+    {
+      "hero": "Harith",
+      "heroSlug": "harith",
+      "id": "735",
+      "name": "Lightborn - Inspirer",
+      "rarity": "Deluxe",
+      "release": "2018-11-22",
+      "image": "https://mlbbdex.com/visuels/heros/harith/skins/735-lightborn-inspirer.webp"
+    },
+    {
+      "hero": "Harith",
+      "heroSlug": "harith",
+      "id": "736",
+      "name": "EVOS Legends",
+      "rarity": "Deluxe",
+      "release": "2025-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/harith/skins/736-evos-legends.webp"
+    },
+    {
+      "hero": "Harith",
+      "heroSlug": "harith",
+      "id": "737",
+      "name": "Psychic",
+      "rarity": "Exquisite",
+      "release": "2024-06",
+      "image": "https://mlbbdex.com/visuels/heros/harith/skins/737-psychic.webp"
+    },
+    {
+      "hero": "Harith",
+      "heroSlug": "harith",
+      "id": "738",
+      "name": "Christmas Carnival",
+      "rarity": "Exceptional",
+      "release": "2025-02-01",
+      "image": "https://mlbbdex.com/visuels/heros/harith/skins/738-christmas-carnival.webp"
+    },
+    {
+      "hero": "Harith",
+      "heroSlug": "harith",
+      "id": "739",
+      "name": "Killua",
+      "rarity": "Grand",
+      "release": "2025-01-14",
+      "image": "https://mlbbdex.com/visuels/heros/harith/skins/739-killua.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "104210",
+      "name": "Dreaming Koi",
+      "rarity": "Exceptional",
+      "release": "2026-01-01",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/104210-dreaming-koi.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "421",
+      "name": "Mage Genius",
+      "rarity": null,
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/421-mage-genius.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "422",
+      "name": "Naughty Joker",
+      "rarity": "Common",
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/422-naughty-joker.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "423",
+      "name": "Royal Magister",
+      "rarity": "Exceptional",
+      "release": "2018-04-01",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/423-royal-magister.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "424",
+      "name": "Referee",
+      "rarity": "Exceptional",
+      "release": "2018-06-07",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/424-referee.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "425",
+      "name": "Great Inventor",
+      "rarity": "Deluxe",
+      "release": "2018-08-02",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/425-great-inventor.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "426",
+      "name": "V.E.N.O.M. Octopus",
+      "rarity": "Deluxe",
+      "release": "2019-04-02",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/426-v-e-n-o-m-octopus.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "427",
+      "name": "Dream Caster",
+      "rarity": "Exquisite",
+      "release": "2021-10",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/427-dream-caster.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "428",
+      "name": "Pulsar Prodigy",
+      "rarity": "Exceptional",
+      "release": "2023-09-18",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/428-pulsar-prodigy.webp"
+    },
+    {
+      "hero": "Harley",
+      "heroSlug": "harley",
+      "id": "429",
+      "name": "Star Magician",
+      "rarity": "Common",
+      "release": "2024",
+      "image": "https://mlbbdex.com/visuels/heros/harley/skins/429-star-magician.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "102110",
+      "name": "Exorcist Hayabusa",
+      "rarity": "Grand",
+      "release": "2024-05",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/102110-exorcist-hayabusa.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "102111",
+      "name": "Kakashi Hatake",
+      "rarity": "Grand",
+      "release": "2025-05-02",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/102111-kakashi-hatake.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "102112",
+      "name": "Kitsune's Shadow",
+      "rarity": "Exceptional",
+      "release": "2026-10-01",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/102112-kitsune-s-shadow.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "211",
+      "name": "Crimson Shadow",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/211-crimson-shadow.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "212",
+      "name": "Spacetime Shadow",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/212-spacetime-shadow.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "213",
+      "name": "Future Enforcer",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/213-future-enforcer.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "214",
+      "name": "Sushi Master",
+      "rarity": "Exceptional",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/214-sushi-master.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "215",
+      "name": "Experiment 21",
+      "rarity": "Exquisite",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/215-experiment-21.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "216",
+      "name": "Shadow of Obscurity",
+      "rarity": "Exquisite",
+      "release": "2019-10",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/216-shadow-of-obscurity.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "217",
+      "name": "Biological Weapon",
+      "rarity": "Exceptional",
+      "release": "2020-07-01",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/217-biological-weapon.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "218",
+      "name": "Shura",
+      "rarity": "Grand",
+      "release": "2021-11",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/218-shura.webp"
+    },
+    {
+      "hero": "Hayabusa",
+      "heroSlug": "hayabusa",
+      "id": "219",
+      "name": "Techie Ninja",
+      "rarity": "Common",
+      "release": "2022",
+      "image": "https://mlbbdex.com/visuels/heros/hayabusa/skins/219-techie-ninja.webp"
+    },
+    {
+      "hero": "Helcurt",
+      "heroSlug": "helcurt",
+      "id": "511",
+      "name": "Shadowbringer",
+      "rarity": null,
+      "release": "2017-12-12",
+      "image": "https://mlbbdex.com/visuels/heros/helcurt/skins/511-shadowbringer.webp"
+    },
+    {
+      "hero": "Helcurt",
+      "heroSlug": "helcurt",
+      "id": "512",
+      "name": "Exoracial Executer",
+      "rarity": "Common",
+      "release": "2017-12-12",
+      "image": "https://mlbbdex.com/visuels/heros/helcurt/skins/512-exoracial-executer.webp"
+    },
+    {
+      "hero": "Helcurt",
+      "heroSlug": "helcurt",
+      "id": "513",
+      "name": "Ice Scythe",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/helcurt/skins/513-ice-scythe.webp"
+    },
+    {
+      "hero": "Helcurt",
+      "heroSlug": "helcurt",
+      "id": "514",
+      "name": "Evolved Predator",
+      "rarity": "Exceptional",
+      "release": "2018-06-02",
+      "image": "https://mlbbdex.com/visuels/heros/helcurt/skins/514-evolved-predator.webp"
+    },
+    {
+      "hero": "Helcurt",
+      "heroSlug": "helcurt",
+      "id": "515",
+      "name": "Scorpio",
+      "rarity": "Deluxe",
+      "release": "2019-10-24",
+      "image": "https://mlbbdex.com/visuels/heros/helcurt/skins/515-scorpio.webp"
+    },
+    {
+      "hero": "Helcurt",
+      "heroSlug": "helcurt",
+      "id": "516",
+      "name": "Dream Prowler",
+      "rarity": "Exceptional",
+      "release": "2024-06-01",
+      "image": "https://mlbbdex.com/visuels/heros/helcurt/skins/516-dream-prowler.webp"
+    },
+    {
+      "hero": "Helcurt",
+      "heroSlug": "helcurt",
+      "id": "518",
+      "name": "Kaiju of the Deep",
+      "rarity": "Exquisite",
+      "release": "2026-07",
+      "image": "https://mlbbdex.com/visuels/heros/helcurt/skins/518-kaiju-of-the-deep.webp"
+    },
+    {
+      "hero": "Hilda",
+      "heroSlug": "hilda",
+      "id": "351",
+      "name": "Power of Megalith",
+      "rarity": null,
+      "release": "2017-04-18",
+      "image": "https://mlbbdex.com/visuels/heros/hilda/skins/351-power-of-megalith.webp"
+    },
+    {
+      "hero": "Hilda",
+      "heroSlug": "hilda",
+      "id": "352",
+      "name": "Power of Wildness",
+      "rarity": "Common",
+      "release": "2017-04-18",
+      "image": "https://mlbbdex.com/visuels/heros/hilda/skins/352-power-of-wildness.webp"
+    },
+    {
+      "hero": "Hilda",
+      "heroSlug": "hilda",
+      "id": "353",
+      "name": "Flower of the Wastes",
+      "rarity": "Common",
+      "release": "2017-11-02",
+      "image": "https://mlbbdex.com/visuels/heros/hilda/skins/353-flower-of-the-wastes.webp"
+    },
+    {
+      "hero": "Hilda",
+      "heroSlug": "hilda",
+      "id": "354",
+      "name": "Sacred Guard",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/hilda/skins/354-sacred-guard.webp"
+    },
+    {
+      "hero": "Hilda",
+      "heroSlug": "hilda",
+      "id": "355",
+      "name": "Aries",
+      "rarity": "Deluxe",
+      "release": "2019-03-21",
+      "image": "https://mlbbdex.com/visuels/heros/hilda/skins/355-aries.webp"
+    },
+    {
+      "hero": "Hilda",
+      "heroSlug": "hilda",
+      "id": "356",
+      "name": "Bass Craze",
+      "rarity": "Exceptional",
+      "release": "2021-01-26",
+      "image": "https://mlbbdex.com/visuels/heros/hilda/skins/356-bass-craze.webp"
+    },
+    {
+      "hero": "Hilda",
+      "heroSlug": "hilda",
+      "id": "357",
+      "name": "Guardian Battalion",
+      "rarity": null,
+      "release": "2026-02",
+      "image": "https://mlbbdex.com/visuels/heros/hilda/skins/357-guardian-battalion.webp"
+    },
+    {
+      "hero": "Hirara",
+      "heroSlug": "hirara",
+      "id": "1331",
+      "name": "Fallen Scarlet",
+      "rarity": null,
+      "release": "2026-06-17",
+      "image": "https://mlbbdex.com/visuels/heros/hirara/skins/1331-fallen-scarlet.webp"
+    },
+    {
+      "hero": "Hirara",
+      "heroSlug": "hirara",
+      "id": "1332",
+      "name": "Gilded Embers",
+      "rarity": "Common",
+      "release": "2026-06-17",
+      "image": "https://mlbbdex.com/visuels/heros/hirara/skins/1332-gilded-embers.webp"
+    },
+    {
+      "hero": "Hylos",
+      "heroSlug": "hylos",
+      "id": "491",
+      "name": "Grand Warden",
+      "rarity": null,
+      "release": "2017-12-12",
+      "image": "https://mlbbdex.com/visuels/heros/hylos/skins/491-grand-warden.webp"
+    },
+    {
+      "hero": "Hylos",
+      "heroSlug": "hylos",
+      "id": "492",
+      "name": "Abyssal Shaman",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/hylos/skins/492-abyssal-shaman.webp"
+    },
+    {
+      "hero": "Hylos",
+      "heroSlug": "hylos",
+      "id": "493",
+      "name": "Phantom Seer",
+      "rarity": "Exceptional",
+      "release": "2018-08-22",
+      "image": "https://mlbbdex.com/visuels/heros/hylos/skins/493-phantom-seer.webp"
+    },
+    {
+      "hero": "Hylos",
+      "heroSlug": "hylos",
+      "id": "494",
+      "name": "Jungle Watcher",
+      "rarity": "Common",
+      "release": "2019-09-21",
+      "image": "https://mlbbdex.com/visuels/heros/hylos/skins/494-jungle-watcher.webp"
+    },
+    {
+      "hero": "Hylos",
+      "heroSlug": "hylos",
+      "id": "495",
+      "name": "Iron Steed",
+      "rarity": "Deluxe",
+      "release": "2021-10-09",
+      "image": "https://mlbbdex.com/visuels/heros/hylos/skins/495-iron-steed.webp"
+    },
+    {
+      "hero": "Hylos",
+      "heroSlug": "hylos",
+      "id": "496",
+      "name": "Bloodhoof Marauder",
+      "rarity": "Common",
+      "release": "2024-06-29",
+      "image": "https://mlbbdex.com/visuels/heros/hylos/skins/496-bloodhoof-marauder.webp"
+    },
+    {
+      "hero": "Hylos",
+      "heroSlug": "hylos",
+      "id": "498",
+      "name": "Lord of the Tundra",
+      "rarity": "Deluxe",
+      "release": "2025-12-18",
+      "image": "https://mlbbdex.com/visuels/heros/hylos/skins/498-lord-of-the-tundra.webp"
+    },
+    {
+      "hero": "Irithel",
+      "heroSlug": "irithel",
+      "id": "431",
+      "name": "Jungle Heart",
+      "rarity": null,
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/irithel/skins/431-jungle-heart.webp"
+    },
+    {
+      "hero": "Irithel",
+      "heroSlug": "irithel",
+      "id": "432",
+      "name": "Silver Cyclone",
+      "rarity": "Common",
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/irithel/skins/432-silver-cyclone.webp"
+    },
+    {
+      "hero": "Irithel",
+      "heroSlug": "irithel",
+      "id": "433",
+      "name": "Hellfire",
+      "rarity": "Deluxe",
+      "release": "2017-11-02",
+      "image": "https://mlbbdex.com/visuels/heros/irithel/skins/433-hellfire.webp"
+    },
+    {
+      "hero": "Irithel",
+      "heroSlug": "irithel",
+      "id": "434",
+      "name": "Nightarrow",
+      "rarity": "Exceptional",
+      "release": "2018-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/irithel/skins/434-nightarrow.webp"
+    },
+    {
+      "hero": "Irithel",
+      "heroSlug": "irithel",
+      "id": "435",
+      "name": "Sagittarius",
+      "rarity": "Deluxe",
+      "release": "2018-11-07",
+      "image": "https://mlbbdex.com/visuels/heros/irithel/skins/435-sagittarius.webp"
+    },
+    {
+      "hero": "Irithel",
+      "heroSlug": "irithel",
+      "id": "436",
+      "name": "Astral Wanderer",
+      "rarity": "Exquisite",
+      "release": "2019-11-05",
+      "image": "https://mlbbdex.com/visuels/heros/irithel/skins/436-astral-wanderer.webp"
+    },
+    {
+      "hero": "Irithel",
+      "heroSlug": "irithel",
+      "id": "437",
+      "name": "Monster SP Rider",
+      "rarity": "Grand",
+      "release": "2023-10-07",
+      "image": "https://mlbbdex.com/visuels/heros/irithel/skins/437-monster-sp-rider.webp"
+    },
+    {
+      "hero": "Irithel",
+      "heroSlug": "irithel",
+      "id": "438",
+      "name": "Checkered Knight",
+      "rarity": "Exceptional",
+      "release": "2025-02-01",
+      "image": "https://mlbbdex.com/visuels/heros/irithel/skins/438-checkered-knight.webp"
+    },
+    {
+      "hero": "Ixia",
+      "heroSlug": "ixia",
+      "id": "1211",
+      "name": "Archlight Outlaw",
+      "rarity": null,
+      "release": "2023-06-25",
+      "image": "https://mlbbdex.com/visuels/heros/ixia/skins/1211-archlight-outlaw.webp"
+    },
+    {
+      "hero": "Ixia",
+      "heroSlug": "ixia",
+      "id": "1212",
+      "name": "Shifting Sand",
+      "rarity": "Common",
+      "release": "2023-06-29",
+      "image": "https://mlbbdex.com/visuels/heros/ixia/skins/1212-shifting-sand.webp"
+    },
+    {
+      "hero": "Ixia",
+      "heroSlug": "ixia",
+      "id": "1213",
+      "name": "Dynamic Streak",
+      "rarity": "Exceptional",
+      "release": "2024-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/ixia/skins/1213-dynamic-streak.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "105410",
+      "name": "Proto Guardian",
+      "rarity": "Deluxe",
+      "release": "2025-07-05",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/105410-proto-guardian.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "541",
+      "name": "Steel Sweetheart",
+      "rarity": null,
+      "release": "2018-02-06",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/541-steel-sweetheart.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "542",
+      "name": "Girl Scout",
+      "rarity": "Common",
+      "release": "2018-02-06",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/542-girl-scout.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "543",
+      "name": "Space Explorer",
+      "rarity": "Exceptional",
+      "release": "2018-07-01",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/543-space-explorer.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "544",
+      "name": "Foo Quarterback",
+      "rarity": "Common",
+      "release": "2019-07-27",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/544-foo-quarterback.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "545",
+      "name": "The Nutcracker",
+      "rarity": "Exceptional",
+      "release": "2019-02",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/545-the-nutcracker.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "546",
+      "name": "Samurai Mech",
+      "rarity": "Exquisite",
+      "release": "2020-12",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/546-samurai-mech.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "547",
+      "name": "Candy Bear",
+      "rarity": "Exceptional",
+      "release": "2021-06-01",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/547-candy-bear.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "548",
+      "name": "Cyber Ranger",
+      "rarity": "Exceptional",
+      "release": "2023-04-16",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/548-cyber-ranger.webp"
+    },
+    {
+      "hero": "Jawhead",
+      "heroSlug": "jawhead",
+      "id": "549",
+      "name": "Victory Loader",
+      "rarity": "Common",
+      "release": "2024-06-29",
+      "image": "https://mlbbdex.com/visuels/heros/jawhead/skins/549-victory-loader.webp"
+    },
+    {
+      "hero": "Johnson",
+      "heroSlug": "johnson",
+      "id": "321",
+      "name": "Wild Engine",
+      "rarity": null,
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/johnson/skins/321-wild-engine.webp"
+    },
+    {
+      "hero": "Johnson",
+      "heroSlug": "johnson",
+      "id": "322",
+      "name": "Fire Chief",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/johnson/skins/322-fire-chief.webp"
+    },
+    {
+      "hero": "Johnson",
+      "heroSlug": "johnson",
+      "id": "323",
+      "name": "S.A.B.E.R. Automata",
+      "rarity": "Deluxe",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/johnson/skins/323-s-a-b-e-r-automata.webp"
+    },
+    {
+      "hero": "Johnson",
+      "heroSlug": "johnson",
+      "id": "324",
+      "name": "Jeepney Racer",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/johnson/skins/324-jeepney-racer.webp"
+    },
+    {
+      "hero": "Johnson",
+      "heroSlug": "johnson",
+      "id": "325",
+      "name": "Wreck King",
+      "rarity": "Exquisite",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/johnson/skins/325-wreck-king.webp"
+    },
+    {
+      "hero": "Johnson",
+      "heroSlug": "johnson",
+      "id": "326",
+      "name": "Death Ride",
+      "rarity": "Exceptional",
+      "release": "2021",
+      "image": "https://mlbbdex.com/visuels/heros/johnson/skins/326-death-ride.webp"
+    },
+    {
+      "hero": "Johnson",
+      "heroSlug": "johnson",
+      "id": "327",
+      "name": "Optimus Prime",
+      "rarity": "Grand",
+      "release": "2023-10-07",
+      "image": "https://mlbbdex.com/visuels/heros/johnson/skins/327-optimus-prime.webp"
+    },
+    {
+      "hero": "Johnson",
+      "heroSlug": "johnson",
+      "id": "328",
+      "name": "Starblazer",
+      "rarity": "Exceptional",
+      "release": "2023-09",
+      "image": "https://mlbbdex.com/visuels/heros/johnson/skins/328-starblazer.webp"
+    },
+    {
+      "hero": "Johnson",
+      "heroSlug": "johnson",
+      "id": "329",
+      "name": "Sovereign of Realms",
+      "rarity": "Supreme",
+      "release": "2025-01-20",
+      "image": "https://mlbbdex.com/visuels/heros/johnson/skins/329-sovereign-of-realms.webp"
+    },
+    {
+      "hero": "Joy",
+      "heroSlug": "joy",
+      "id": "1181",
+      "name": "Flash of Miracle",
+      "rarity": null,
+      "release": "2022-11-18",
+      "image": "https://mlbbdex.com/visuels/heros/joy/skins/1181-flash-of-miracle.webp"
+    },
+    {
+      "hero": "Joy",
+      "heroSlug": "joy",
+      "id": "1182",
+      "name": "Feline Ranger",
+      "rarity": "Common",
+      "release": "2022-11-18",
+      "image": "https://mlbbdex.com/visuels/heros/joy/skins/1182-feline-ranger.webp"
+    },
+    {
+      "hero": "Joy",
+      "heroSlug": "joy",
+      "id": "1184",
+      "name": "Royal Protector",
+      "rarity": "Common",
+      "release": "2023",
+      "image": "https://mlbbdex.com/visuels/heros/joy/skins/1184-royal-protector.webp"
+    },
+    {
+      "hero": "Joy",
+      "heroSlug": "joy",
+      "id": "1185",
+      "name": "Exostar Scout",
+      "rarity": "Exceptional",
+      "release": "2025-04-01",
+      "image": "https://mlbbdex.com/visuels/heros/joy/skins/1185-exostar-scout.webp"
+    },
+    {
+      "hero": "Julian",
+      "heroSlug": "julian",
+      "id": "1161",
+      "name": "Scarlet Raven",
+      "rarity": null,
+      "release": "2022-05-25",
+      "image": "https://mlbbdex.com/visuels/heros/julian/skins/1161-scarlet-raven.webp"
+    },
+    {
+      "hero": "Julian",
+      "heroSlug": "julian",
+      "id": "1162",
+      "name": "Silent Edge",
+      "rarity": "Common",
+      "release": "2022-05-25",
+      "image": "https://mlbbdex.com/visuels/heros/julian/skins/1162-silent-edge.webp"
+    },
+    {
+      "hero": "Julian",
+      "heroSlug": "julian",
+      "id": "1163",
+      "name": "Megumi Fushiguro",
+      "rarity": "Grand",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/julian/skins/1163-megumi-fushiguro.webp"
+    },
+    {
+      "hero": "Julian",
+      "heroSlug": "julian",
+      "id": "1166",
+      "name": "Meowkin Tracker",
+      "rarity": "Deluxe",
+      "release": "2025-08-06",
+      "image": "https://mlbbdex.com/visuels/heros/julian/skins/1166-meowkin-tracker.webp"
+    },
+    {
+      "hero": "Julian",
+      "heroSlug": "julian",
+      "id": "1167",
+      "name": "Kurapika",
+      "rarity": "Grand",
+      "release": "2025-01-07",
+      "image": "https://mlbbdex.com/visuels/heros/julian/skins/1167-kurapika.webp"
+    },
+    {
+      "hero": "Julian",
+      "heroSlug": "julian",
+      "id": "1168",
+      "name": "Itachi Uchiha",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/julian/skins/1168-itachi-uchiha.webp"
+    },
+    {
+      "hero": "Kadita",
+      "heroSlug": "kadita",
+      "id": "751",
+      "name": "Ocean Goddess",
+      "rarity": null,
+      "release": "2018-12-18",
+      "image": "https://mlbbdex.com/visuels/heros/kadita/skins/751-ocean-goddess.webp"
+    },
+    {
+      "hero": "Kadita",
+      "heroSlug": "kadita",
+      "id": "752",
+      "name": "Atlantean Princess",
+      "rarity": "Common",
+      "release": "2018-12-18",
+      "image": "https://mlbbdex.com/visuels/heros/kadita/skins/752-atlantean-princess.webp"
+    },
+    {
+      "hero": "Kadita",
+      "heroSlug": "kadita",
+      "id": "753",
+      "name": "White Robin",
+      "rarity": "Exceptional",
+      "release": "2019-09-11",
+      "image": "https://mlbbdex.com/visuels/heros/kadita/skins/753-white-robin.webp"
+    },
+    {
+      "hero": "Kadita",
+      "heroSlug": "kadita",
+      "id": "754",
+      "name": "Anthem of Tides",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/kadita/skins/754-anthem-of-tides.webp"
+    },
+    {
+      "hero": "Kadita",
+      "heroSlug": "kadita",
+      "id": "755",
+      "name": "Hydromancer",
+      "rarity": "Exceptional",
+      "release": "2023-08-08",
+      "image": "https://mlbbdex.com/visuels/heros/kadita/skins/755-hydromancer.webp"
+    },
+    {
+      "hero": "Kadita",
+      "heroSlug": "kadita",
+      "id": "756",
+      "name": "Heart of the Sea",
+      "rarity": "Deluxe",
+      "release": "2024-07-03",
+      "image": "https://mlbbdex.com/visuels/heros/kadita/skins/756-heart-of-the-sea.webp"
+    },
+    {
+      "hero": "Kadita",
+      "heroSlug": "kadita",
+      "id": "757",
+      "name": "Maiden of the Tide",
+      "rarity": "Exceptional",
+      "release": "2025-08-01",
+      "image": "https://mlbbdex.com/visuels/heros/kadita/skins/757-maiden-of-the-tide.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "102510",
+      "name": "Jade Blossom",
+      "rarity": "Deluxe",
+      "release": "2024-10-18",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/102510-jade-blossom.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "102511",
+      "name": "Lady Parasol",
+      "rarity": "Exceptional",
+      "release": "2025-09-17",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/102511-lady-parasol.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "102512",
+      "name": "Feast of Eternity",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/102512-feast-of-eternity.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "251",
+      "name": "Onmyouji Master",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/251-onmyouji-master.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "252",
+      "name": "Flower Season",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/252-flower-season.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "253",
+      "name": "Cherry Witch",
+      "rarity": "Exceptional",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/253-cherry-witch.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "254",
+      "name": "Summer Festival",
+      "rarity": "Exceptional",
+      "release": "2019",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/254-summer-festival.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "255",
+      "name": "Dragon Maiden",
+      "rarity": "Exquisite",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/255-dragon-maiden.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "256",
+      "name": "Rainy Walk",
+      "rarity": "Exceptional",
+      "release": "2021-04-01",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/256-rainy-walk.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "257",
+      "name": "Water Lily",
+      "rarity": "Exquisite",
+      "release": "2021-11",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/257-water-lily.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "258",
+      "name": "Exorcist Kagura",
+      "rarity": "Grand",
+      "release": "2022-10-03",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/258-exorcist-kagura.webp"
+    },
+    {
+      "hero": "Kagura",
+      "heroSlug": "kagura",
+      "id": "259",
+      "name": "Beyond the Clouds Kagura",
+      "rarity": "Exquisite",
+      "release": "2023",
+      "image": "https://mlbbdex.com/visuels/heros/kagura/skins/259-beyond-the-clouds-kagura.webp"
+    },
+    {
+      "hero": "Kaja",
+      "heroSlug": "kaja",
+      "id": "621",
+      "name": "Nazar King",
+      "rarity": null,
+      "release": "2018-04-25",
+      "image": "https://mlbbdex.com/visuels/heros/kaja/skins/621-nazar-king.webp"
+    },
+    {
+      "hero": "Kaja",
+      "heroSlug": "kaja",
+      "id": "622",
+      "name": "Commandment",
+      "rarity": "Common",
+      "release": "2018-04-25",
+      "image": "https://mlbbdex.com/visuels/heros/kaja/skins/622-commandment.webp"
+    },
+    {
+      "hero": "Kaja",
+      "heroSlug": "kaja",
+      "id": "623",
+      "name": "Kaminari",
+      "rarity": "Exceptional",
+      "release": "2019-06-08",
+      "image": "https://mlbbdex.com/visuels/heros/kaja/skins/623-kaminari.webp"
+    },
+    {
+      "hero": "Kaja",
+      "heroSlug": "kaja",
+      "id": "624",
+      "name": "Horror Whiplash",
+      "rarity": "Common",
+      "release": "2019-07-01",
+      "image": "https://mlbbdex.com/visuels/heros/kaja/skins/624-horror-whiplash.webp"
+    },
+    {
+      "hero": "Kaja",
+      "heroSlug": "kaja",
+      "id": "625",
+      "name": "Skyblocker",
+      "rarity": "Exquisite",
+      "release": "2019-12-14",
+      "image": "https://mlbbdex.com/visuels/heros/kaja/skins/625-skyblocker.webp"
+    },
+    {
+      "hero": "Kaja",
+      "heroSlug": "kaja",
+      "id": "626",
+      "name": "Crow Magician",
+      "rarity": "Common",
+      "release": "2020-06-19",
+      "image": "https://mlbbdex.com/visuels/heros/kaja/skins/626-crow-magician.webp"
+    },
+    {
+      "hero": "Kaja",
+      "heroSlug": "kaja",
+      "id": "627",
+      "name": "Inferno Taskmaster",
+      "rarity": "Deluxe",
+      "release": "2023-09-28",
+      "image": "https://mlbbdex.com/visuels/heros/kaja/skins/627-inferno-taskmaster.webp"
+    },
+    {
+      "hero": "Kalea",
+      "heroSlug": "kalea",
+      "id": "1281",
+      "name": "Surging Wave",
+      "rarity": null,
+      "release": "2025-03-19",
+      "image": "https://mlbbdex.com/visuels/heros/kalea/skins/1281-surging-wave.webp"
+    },
+    {
+      "hero": "Kalea",
+      "heroSlug": "kalea",
+      "id": "1282",
+      "name": "Shimmering Waves",
+      "rarity": "Common",
+      "release": "2025-03-19",
+      "image": "https://mlbbdex.com/visuels/heros/kalea/skins/1282-shimmering-waves.webp"
+    },
+    {
+      "hero": "Kalea",
+      "heroSlug": "kalea",
+      "id": "1283",
+      "name": "Sakura Haruno",
+      "rarity": "Grand",
+      "release": "2025-05-02",
+      "image": "https://mlbbdex.com/visuels/heros/kalea/skins/1283-sakura-haruno.webp"
+    },
+    {
+      "hero": "Kalea",
+      "heroSlug": "kalea",
+      "id": "1284",
+      "name": "Tideborn Sailor",
+      "rarity": null,
+      "release": "2026-11",
+      "image": "https://mlbbdex.com/visuels/heros/kalea/skins/1284-tideborn-sailor.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "081",
+      "name": "Shadow Blade",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/081-shadow-blade.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "082",
+      "name": "Phantom Blade",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/082-phantom-blade.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "083",
+      "name": "Christmas Carnival",
+      "rarity": "Exceptional",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/083-christmas-carnival.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "084",
+      "name": "Black Pearl",
+      "rarity": "Exceptional",
+      "release": "2017-07-01",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/084-black-pearl.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "085",
+      "name": "Spider Lily",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/085-spider-lily.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "086",
+      "name": "Doom Duelist",
+      "rarity": "Exquisite",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/086-doom-duelist.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "087",
+      "name": "Leona",
+      "rarity": "Grand",
+      "release": "2019-03",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/087-leona.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "088",
+      "name": "Gemini - Halo",
+      "rarity": "Deluxe",
+      "release": "2019-05-21",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/088-gemini-halo.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "089",
+      "name": "Blood Moon",
+      "rarity": "Common",
+      "release": "2020-06-15",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/089-blood-moon.webp"
+    },
+    {
+      "hero": "Karina",
+      "heroSlug": "karina",
+      "id": "100811",
+      "name": "Keyforged Champion",
+      "rarity": "Common",
+      "release": "2025-11-19",
+      "image": "https://mlbbdex.com/visuels/heros/karina/skins/100811-keyforged-champion.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "104010",
+      "name": "Ice Talon",
+      "rarity": "Deluxe",
+      "release": "2023-08-02",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/104010-ice-talon.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "104011",
+      "name": "Breath of Naraka",
+      "rarity": "Grand",
+      "release": "2025-02-07",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/104011-breath-of-naraka.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "401",
+      "name": "Lost Star",
+      "rarity": null,
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/401-lost-star.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "402",
+      "name": "Rising Star",
+      "rarity": "Common",
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/402-rising-star.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "403",
+      "name": "Bladed Mantis",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/403-bladed-mantis.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "404",
+      "name": "Dragon Queen",
+      "rarity": "Exceptional",
+      "release": "2018-01-01",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/404-dragon-queen.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "405",
+      "name": "Jester",
+      "rarity": "Exceptional",
+      "release": "2018-10-07",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/405-jester.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "406",
+      "name": "Hawkwatch",
+      "rarity": "Exquisite",
+      "release": "2019-02-05",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/406-hawkwatch.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "407",
+      "name": "Gill-Girl",
+      "rarity": "Deluxe",
+      "release": "2020-01-02",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/407-gill-girl.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "408",
+      "name": "Neon Lightwheel",
+      "rarity": "Exquisite",
+      "release": "2020-11-21",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/408-neon-lightwheel.webp"
+    },
+    {
+      "hero": "Karrie",
+      "heroSlug": "karrie",
+      "id": "409",
+      "name": "Wheel of Justice",
+      "rarity": "Common",
+      "release": "2021",
+      "image": "https://mlbbdex.com/visuels/heros/karrie/skins/409-wheel-of-justice.webp"
+    },
+    {
+      "hero": "Khaleed",
+      "heroSlug": "khaleed",
+      "id": "981",
+      "name": "Desert Scimitar",
+      "rarity": null,
+      "release": "2020-08-07",
+      "image": "https://mlbbdex.com/visuels/heros/khaleed/skins/981-desert-scimitar.webp"
+    },
+    {
+      "hero": "Khaleed",
+      "heroSlug": "khaleed",
+      "id": "982",
+      "name": "Prince of Sand",
+      "rarity": "Common",
+      "release": "2020-08-07",
+      "image": "https://mlbbdex.com/visuels/heros/khaleed/skins/982-prince-of-sand.webp"
+    },
+    {
+      "hero": "Khaleed",
+      "heroSlug": "khaleed",
+      "id": "983",
+      "name": "Crescent Scimitar",
+      "rarity": "Common",
+      "release": "2021-03-12",
+      "image": "https://mlbbdex.com/visuels/heros/khaleed/skins/983-crescent-scimitar.webp"
+    },
+    {
+      "hero": "Khaleed",
+      "heroSlug": "khaleed",
+      "id": "984",
+      "name": "Wave Strider",
+      "rarity": "Deluxe",
+      "release": "2024-05-07",
+      "image": "https://mlbbdex.com/visuels/heros/khaleed/skins/984-wave-strider.webp"
+    },
+    {
+      "hero": "Khaleed",
+      "heroSlug": "khaleed",
+      "id": "985",
+      "name": "Desert Salamander",
+      "rarity": "Common",
+      "release": "2025-03-19",
+      "image": "https://mlbbdex.com/visuels/heros/khaleed/skins/985-desert-salamander.webp"
+    },
+    {
+      "hero": "Khufra",
+      "heroSlug": "khufra",
+      "id": "781",
+      "name": "Desert Tyrant",
+      "rarity": null,
+      "release": "2019-03-12",
+      "image": "https://mlbbdex.com/visuels/heros/khufra/skins/781-desert-tyrant.webp"
+    },
+    {
+      "hero": "Khufra",
+      "heroSlug": "khufra",
+      "id": "782",
+      "name": "Desert Owl",
+      "rarity": "Common",
+      "release": "2019-03-12",
+      "image": "https://mlbbdex.com/visuels/heros/khufra/skins/782-desert-owl.webp"
+    },
+    {
+      "hero": "Khufra",
+      "heroSlug": "khufra",
+      "id": "783",
+      "name": "Apophis",
+      "rarity": "Common",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/khufra/skins/783-apophis.webp"
+    },
+    {
+      "hero": "Khufra",
+      "heroSlug": "khufra",
+      "id": "784",
+      "name": "Gentleman Thief",
+      "rarity": "Exceptional",
+      "release": "2023-11-01",
+      "image": "https://mlbbdex.com/visuels/heros/khufra/skins/784-gentleman-thief.webp"
+    },
+    {
+      "hero": "Khufra",
+      "heroSlug": "khufra",
+      "id": "785",
+      "name": "Volcanic Overlord",
+      "rarity": "Exquisite",
+      "release": "2020-09-09",
+      "image": "https://mlbbdex.com/visuels/heros/khufra/skins/785-volcanic-overlord.webp"
+    },
+    {
+      "hero": "Khufra",
+      "heroSlug": "khufra",
+      "id": "786",
+      "name": "Dreadful Clown",
+      "rarity": "Exceptional",
+      "release": "2021-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/khufra/skins/786-dreadful-clown.webp"
+    },
+    {
+      "hero": "Khufra",
+      "heroSlug": "khufra",
+      "id": "787",
+      "name": "Iron Hook",
+      "rarity": "Common",
+      "release": "2023-11-01",
+      "image": "https://mlbbdex.com/visuels/heros/khufra/skins/787-iron-hook.webp"
+    },
+    {
+      "hero": "Khufra",
+      "heroSlug": "khufra",
+      "id": "788",
+      "name": "Cursed Scroll",
+      "rarity": "Deluxe",
+      "release": "2025-09-17",
+      "image": "https://mlbbdex.com/visuels/heros/khufra/skins/788-cursed-scroll.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "107110",
+      "name": "Starbound Sentry",
+      "rarity": null,
+      "release": "2026-06",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/107110-starbound-sentry.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "711",
+      "name": "Hoverjet Outrider",
+      "rarity": null,
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/711-hoverjet-outrider.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "712",
+      "name": "Steam Researcher",
+      "rarity": "Common",
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/712-steam-researcher.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "713",
+      "name": "Bio Frontier",
+      "rarity": "Exceptional",
+      "release": "2019-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/713-bio-frontier.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "714",
+      "name": "Astrocat",
+      "rarity": "Exquisite",
+      "release": "2018-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/714-astrocat.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "715",
+      "name": "Charge Leader",
+      "rarity": "Exceptional",
+      "release": "2018-11-22",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/715-charge-leader.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "716",
+      "name": "Frost Wing",
+      "rarity": "Deluxe",
+      "release": "2025-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/716-frost-wing.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "717",
+      "name": "First Order Jet Trooper",
+      "rarity": "Grand",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/717-first-order-jet-trooper.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "718",
+      "name": "Rising Nova",
+      "rarity": "Exceptional",
+      "release": "2025-02-01",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/718-rising-nova.webp"
+    },
+    {
+      "hero": "Kimmy",
+      "heroSlug": "kimmy",
+      "id": "719",
+      "name": "High Seas Cadet",
+      "rarity": "Common",
+      "release": "2024-12-21",
+      "image": "https://mlbbdex.com/visuels/heros/kimmy/skins/719-high-seas-cadet.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "104710",
+      "name": "Empyrean Flame",
+      "rarity": "Deluxe",
+      "release": "2021-11-21",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/104710-empyrean-flame.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "104711",
+      "name": "Marques of Blades",
+      "rarity": "Common",
+      "release": "2024",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/104711-marques-of-blades.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "104712",
+      "name": "Guardian of the Shrine",
+      "rarity": "Grand",
+      "release": "2025-02-07",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/104712-guardian-of-the-shrine.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "104713",
+      "name": "Blade of Devotion",
+      "rarity": "Exquisite",
+      "release": "2026-02-01",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/104713-blade-of-devotion.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "471",
+      "name": "Blade of Roses",
+      "rarity": null,
+      "release": "2018-02-06",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/471-blade-of-roses.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "472",
+      "name": "Masked Knight",
+      "rarity": "Common",
+      "release": "2018-02-06",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/472-masked-knight.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "473",
+      "name": "Christmas Carnival",
+      "rarity": "Exceptional",
+      "release": "2018-06-02",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/473-christmas-carnival.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "474",
+      "name": "Royal Matador",
+      "rarity": "Exquisite",
+      "release": "2018-08-24",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/474-royal-matador.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "475",
+      "name": "Dark Earl",
+      "rarity": "Exceptional",
+      "release": "2018-08-01",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/475-dark-earl.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "476",
+      "name": "Pisces",
+      "rarity": "Deluxe",
+      "release": "2019-02-13",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/476-pisces.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "477",
+      "name": "Floral Knight",
+      "rarity": "Deluxe",
+      "release": "2019-11-02",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/477-floral-knight.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "478",
+      "name": "Swordmaster",
+      "rarity": "Grand",
+      "release": "2024-03-05",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/478-swordmaster.webp"
+    },
+    {
+      "hero": "Lancelot",
+      "heroSlug": "lancelot",
+      "id": "479",
+      "name": "Bren Esports",
+      "rarity": "Deluxe",
+      "release": "2020-11-03",
+      "image": "https://mlbbdex.com/visuels/heros/lancelot/skins/479-bren-esports.webp"
+    },
+    {
+      "hero": "Lapu-Lapu",
+      "heroSlug": "lapu-lapu",
+      "id": "371",
+      "name": "Courageous Blade",
+      "rarity": null,
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/lapu-lapu/skins/371-courageous-blade.webp"
+    },
+    {
+      "hero": "Lapu-Lapu",
+      "heroSlug": "lapu-lapu",
+      "id": "372",
+      "name": "Ancestral Blade",
+      "rarity": "Common",
+      "release": "2017-08-11",
+      "image": "https://mlbbdex.com/visuels/heros/lapu-lapu/skins/372-ancestral-blade.webp"
+    },
+    {
+      "hero": "Lapu-Lapu",
+      "heroSlug": "lapu-lapu",
+      "id": "373",
+      "name": "Imperial Champion",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/lapu-lapu/skins/373-imperial-champion.webp"
+    },
+    {
+      "hero": "Lapu-Lapu",
+      "heroSlug": "lapu-lapu",
+      "id": "374",
+      "name": "Vulcan",
+      "rarity": "Exceptional",
+      "release": "2019-11-02",
+      "image": "https://mlbbdex.com/visuels/heros/lapu-lapu/skins/374-vulcan.webp"
+    },
+    {
+      "hero": "Lapu-Lapu",
+      "heroSlug": "lapu-lapu",
+      "id": "375",
+      "name": "Special Force",
+      "rarity": "Exceptional",
+      "release": "2021-02-01",
+      "image": "https://mlbbdex.com/visuels/heros/lapu-lapu/skins/375-special-force.webp"
+    },
+    {
+      "hero": "Lapu-Lapu",
+      "heroSlug": "lapu-lapu",
+      "id": "376",
+      "name": "Son of the Wild",
+      "rarity": "Common",
+      "release": "2022-12-31",
+      "image": "https://mlbbdex.com/visuels/heros/lapu-lapu/skins/376-son-of-the-wild.webp"
+    },
+    {
+      "hero": "Lapu-Lapu",
+      "heroSlug": "lapu-lapu",
+      "id": "377",
+      "name": "Adlaw's Chosen",
+      "rarity": "Exquisite",
+      "release": "2024-01",
+      "image": "https://mlbbdex.com/visuels/heros/lapu-lapu/skins/377-adlaw-s-chosen.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "101810",
+      "name": "Twilight Waltz",
+      "rarity": "Exceptional",
+      "release": "2023-10-01",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/101810-twilight-waltz.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "101811",
+      "name": "Paranormal Operative",
+      "rarity": "Exquisite",
+      "release": "2024-07-09",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/101811-paranormal-operative.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "101812",
+      "name": "The Beacon",
+      "rarity": "Supreme",
+      "release": "2025-11-05",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/101812-the-beacon.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "101813",
+      "name": "Prismatic Rhythm",
+      "rarity": "Exquisite",
+      "release": "2026-10-09",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/101813-prismatic-rhythm.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "181",
+      "name": "Energy Gunner",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/181-energy-gunner.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "182",
+      "name": "Green Flash",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/182-green-flash.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "183",
+      "name": "Bunny Babe",
+      "rarity": "Exceptional",
+      "release": "2017-01-01",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/183-bunny-babe.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "184",
+      "name": "Cannon and Roses",
+      "rarity": "Exceptional",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/184-cannon-and-roses.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "185",
+      "name": "Blue Spectre",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/185-blue-spectre.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "186",
+      "name": "Classic Malefic Gunner",
+      "rarity": "Common",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/186-classic-malefic-gunner.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "187",
+      "name": "S.A.B.E.R. Breacher",
+      "rarity": "Deluxe",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/187-s-a-b-e-r-breacher.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "188",
+      "name": "Blazing Gun",
+      "rarity": "Deluxe",
+      "release": "2020-11-20",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/188-blazing-gun.webp"
+    },
+    {
+      "hero": "Layla",
+      "heroSlug": "layla",
+      "id": "189",
+      "name": "Miss Hikari",
+      "rarity": "Grand",
+      "release": "2022-01-22",
+      "image": "https://mlbbdex.com/visuels/heros/layla/skins/189-miss-hikari.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "106710",
+      "name": "Auspicious Blaze",
+      "rarity": "Deluxe",
+      "release": "2026-02-13",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/106710-auspicious-blaze.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "671",
+      "name": "Sworn Sword",
+      "rarity": null,
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/671-sworn-sword.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "672",
+      "name": "Hell Knight",
+      "rarity": "Common",
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/672-hell-knight.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "673",
+      "name": "Frostborn Paladin",
+      "rarity": "Exceptional",
+      "release": "2019-01-01",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/673-frostborn-paladin.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "674",
+      "name": "Triumph - Eagle",
+      "rarity": "Exceptional",
+      "release": "2024-03-16",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/674-triumph-eagle.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "675",
+      "name": "Inferno Soul",
+      "rarity": "Exquisite",
+      "release": "2019-09-07",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/675-inferno-soul.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "676",
+      "name": "Jack-o'-lantern",
+      "rarity": "Exceptional",
+      "release": "2020-10-30",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/676-jack-o-lantern.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "677",
+      "name": "Shadow Knight",
+      "rarity": "Grand",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/677-shadow-knight.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "678",
+      "name": "Diavel V4 Rider",
+      "rarity": "Grand",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/678-diavel-v4-rider.webp"
+    },
+    {
+      "hero": "Leomord",
+      "heroSlug": "leomord",
+      "id": "679",
+      "name": "Nightmare Count",
+      "rarity": "Deluxe",
+      "release": "2025-06-03",
+      "image": "https://mlbbdex.com/visuels/heros/leomord/skins/679-nightmare-count.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "105310",
+      "name": "Hawk-eyed Sniper",
+      "rarity": "Exquisite",
+      "release": "2021-11-21",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/105310-hawk-eyed-sniper.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "105311",
+      "name": "Deadeye Spectre",
+      "rarity": "Grand",
+      "release": "2024-03-05",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/105311-deadeye-spectre.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "105312",
+      "name": "Meowkin Hunter",
+      "rarity": "Deluxe",
+      "release": "2025-07-04",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/105312-meowkin-hunter.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "105313",
+      "name": "Duchess of Tides",
+      "rarity": "Deluxe",
+      "release": "2025-02-07",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/105313-duchess-of-tides.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "531",
+      "name": "Deadly Sniper",
+      "rarity": null,
+      "release": "2018-02-06",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/531-deadly-sniper.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "532",
+      "name": "Royal Musketeer",
+      "rarity": "Common",
+      "release": "2018-02-06",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/532-royal-musketeer.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "533",
+      "name": "General Rosa",
+      "rarity": "Common",
+      "release": "2018",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/533-general-rosa.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "534",
+      "name": "Cheergunner",
+      "rarity": "Exceptional",
+      "release": "2018-06-02",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/534-cheergunner.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "535",
+      "name": "Stellaris Ghost",
+      "rarity": "Exquisite",
+      "release": "2018-08-24",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/535-stellaris-ghost.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "536",
+      "name": "Dangerous Love",
+      "rarity": "Exceptional",
+      "release": "2019-02-13",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/536-dangerous-love.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "537",
+      "name": "Angelic Agent",
+      "rarity": "Supreme",
+      "release": "2019-11-02",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/537-angelic-agent.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "538",
+      "name": "Lethal Lady",
+      "rarity": "Exceptional",
+      "release": "2020-04-01",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/538-lethal-lady.webp"
+    },
+    {
+      "hero": "Lesley",
+      "heroSlug": "lesley",
+      "id": "539",
+      "name": "Falcon Mistress",
+      "rarity": "Exquisite",
+      "release": "2021-11",
+      "image": "https://mlbbdex.com/visuels/heros/lesley/skins/539-falcon-mistress.webp"
+    },
+    {
+      "hero": "Ling",
+      "heroSlug": "ling",
+      "id": "108410",
+      "name": "Neobeast Ling",
+      "rarity": "Grand",
+      "release": "2025-04-12",
+      "image": "https://mlbbdex.com/visuels/heros/ling/skins/108410-neobeast-ling.webp"
+    },
+    {
+      "hero": "Ling",
+      "heroSlug": "ling",
+      "id": "841",
+      "name": "Cyan Finch",
+      "rarity": null,
+      "release": "2019-11-24",
+      "image": "https://mlbbdex.com/visuels/heros/ling/skins/841-cyan-finch.webp"
+    },
+    {
+      "hero": "Ling",
+      "heroSlug": "ling",
+      "id": "842",
+      "name": "Fiery Dance",
+      "rarity": "Common",
+      "release": "2019-11-24",
+      "image": "https://mlbbdex.com/visuels/heros/ling/skins/842-fiery-dance.webp"
+    },
+    {
+      "hero": "Ling",
+      "heroSlug": "ling",
+      "id": "843",
+      "name": "Street Punk",
+      "rarity": "Exceptional",
+      "release": "2020-03-01",
+      "image": "https://mlbbdex.com/visuels/heros/ling/skins/843-street-punk.webp"
+    },
+    {
+      "hero": "Ling",
+      "heroSlug": "ling",
+      "id": "844",
+      "name": "Night Shade",
+      "rarity": "Deluxe",
+      "release": "2024-02-13",
+      "image": "https://mlbbdex.com/visuels/heros/ling/skins/844-night-shade.webp"
+    },
+    {
+      "hero": "Ling",
+      "heroSlug": "ling",
+      "id": "845",
+      "name": "Cosmo Guard",
+      "rarity": "Exceptional",
+      "release": "2024-07-17",
+      "image": "https://mlbbdex.com/visuels/heros/ling/skins/845-cosmo-guard.webp"
+    },
+    {
+      "hero": "Ling",
+      "heroSlug": "ling",
+      "id": "846",
+      "name": "Serene Plume",
+      "rarity": "Exquisite",
+      "release": "2021-06-05",
+      "image": "https://mlbbdex.com/visuels/heros/ling/skins/846-serene-plume.webp"
+    },
+    {
+      "hero": "Ling",
+      "heroSlug": "ling",
+      "id": "847",
+      "name": "M-World Ling",
+      "rarity": "Deluxe",
+      "release": "2022-04-23",
+      "image": "https://mlbbdex.com/visuels/heros/ling/skins/847-m-world-ling.webp"
+    },
+    {
+      "hero": "Ling",
+      "heroSlug": "ling",
+      "id": "848",
+      "name": "Lord Shen",
+      "rarity": "Grand",
+      "release": "2022-08-21",
+      "image": "https://mlbbdex.com/visuels/heros/ling/skins/848-lord-shen.webp"
+    },
+    {
+      "hero": "Lolita",
+      "heroSlug": "lolita",
+      "id": "201",
+      "name": "Steel Elf",
+      "rarity": null,
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/lolita/skins/201-steel-elf.webp"
+    },
+    {
+      "hero": "Lolita",
+      "heroSlug": "lolita",
+      "id": "202",
+      "name": "Soldier in Training",
+      "rarity": "Common",
+      "release": "2016",
+      "image": "https://mlbbdex.com/visuels/heros/lolita/skins/202-soldier-in-training.webp"
+    },
+    {
+      "hero": "Lolita",
+      "heroSlug": "lolita",
+      "id": "203",
+      "name": "Impish Trickster",
+      "rarity": "Exceptional",
+      "release": "2017",
+      "image": "https://mlbbdex.com/visuels/heros/lolita/skins/203-impish-trickster.webp"
+    },
+    {
+      "hero": "Lolita",
+      "heroSlug": "lolita",
+      "id": "204",
+      "name": "Lion Dance",
+      "rarity": "Exceptional",
+      "release": "2019-02",
+      "image": "https://mlbbdex.com/visuels/heros/lolita/skins/204-lion-dance.webp"
+    },
+    {
+      "hero": "Lolita",
+      "heroSlug": "lolita",
+      "id": "205",
+      "name": "Special Op",
+      "rarity": "Common",
+      "release": "2020",
+      "image": "https://mlbbdex.com/visuels/heros/lolita/skins/205-special-op.webp"
+    },
+    {
+      "hero": "Lolita",
+      "heroSlug": "lolita",
+      "id": "206",
+      "name": "Genki Slam",
+      "rarity": "Exceptional",
+      "release": "2023-09",
+      "image": "https://mlbbdex.com/visuels/heros/lolita/skins/206-genki-slam.webp"
+    },
+    {
+      "hero": "Lolita",
+      "heroSlug": "lolita",
+      "id": "207",
+      "name": "Starwatcher",
+      "rarity": "Deluxe",
+      "release": "2024-11-05",
+      "image": "https://mlbbdex.com/visuels/heros/lolita/skins/207-starwatcher.webp"
+    },
+    {
+      "hero": "Lolita",
+      "heroSlug": "lolita",
+      "id": "208",
+      "name": "Astro Mallet",
+      "rarity": "Exceptional",
+      "release": "2024-04",
+      "image": "https://mlbbdex.com/visuels/heros/lolita/skins/208-astro-mallet.webp"
+    },
+    {
+      "hero": "Lolita",
+      "heroSlug": "lolita",
+      "id": "209",
+      "name": "Angelic Fan",
+      "rarity": "Exceptional",
+      "release": "2025-10-17",
+      "image": "https://mlbbdex.com/visuels/heros/lolita/skins/209-angelic-fan.webp"
+    },
+    {
+      "hero": "Lukas",
+      "heroSlug": "lukas",
+      "id": "1271",
+      "name": "Beast of Light",
+      "rarity": null,
+      "release": "2024-12-21",
+      "image": "https://mlbbdex.com/visuels/heros/lukas/skins/1271-beast-of-light.webp"
+    },
+    {
+      "hero": "Lukas",
+      "heroSlug": "lukas",
+      "id": "1272",
+      "name": "Ardent Roar",
+      "rarity": "Common",
+      "release": "2024-12-21",
+      "image": "https://mlbbdex.com/visuels/heros/lukas/skins/1272-ardent-roar.webp"
+    },
+    {
+      "hero": "Lukas",
+      "heroSlug": "lukas",
+      "id": "1273",
+      "name": "Naruto Uzumaki",
+      "rarity": "Grand",
+      "release": "2025-05-02",
+      "image": "https://mlbbdex.com/visuels/heros/lukas/skins/1273-naruto-uzumaki.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "106810",
+      "name": "Nature's Harmony",
+      "rarity": "Common",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/106810-nature-s-harmony.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "106811",
+      "name": "Quantum Polarity",
+      "rarity": "Exceptional",
+      "release": "2025-09-26",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/106811-quantum-polarity.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "681",
+      "name": "Twilight Goddess",
+      "rarity": null,
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/681-twilight-goddess.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "682",
+      "name": "Bloody Mary",
+      "rarity": "Common",
+      "release": "2022-02-22",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/682-bloody-mary.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "683",
+      "name": "Cosmic Harmony",
+      "rarity": "Common",
+      "release": "2019-01-22",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/683-cosmic-harmony.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "684",
+      "name": "Ash Blossom",
+      "rarity": "Exceptional",
+      "release": "2019-05-01",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/684-ash-blossom.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "685",
+      "name": "Libra",
+      "rarity": "Deluxe",
+      "release": "2019-09-23",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/685-libra.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "686",
+      "name": "Butterfly Seraphim",
+      "rarity": "Exquisite",
+      "release": "2025-04-03",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/686-butterfly-seraphim.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "687",
+      "name": "Eyes of Eternity",
+      "rarity": "Deluxe",
+      "release": "2019-09",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/687-eyes-of-eternity.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "688",
+      "name": "Dawn Revelation",
+      "rarity": "Deluxe",
+      "release": "2019-09",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/688-dawn-revelation.webp"
+    },
+    {
+      "hero": "Lunox",
+      "heroSlug": "lunox",
+      "id": "689",
+      "name": "Divine Goddess",
+      "rarity": "Supreme",
+      "release": "2023-02-18",
+      "image": "https://mlbbdex.com/visuels/heros/lunox/skins/689-divine-goddess.webp"
+    },
+    {
+      "hero": "Luo Yi",
+      "heroSlug": "luo-yi",
+      "id": "961",
+      "name": "Yin-yang Geomancer",
+      "rarity": null,
+      "release": "2020-05-16",
+      "image": "https://mlbbdex.com/visuels/heros/luo-yi/skins/961-yin-yang-geomancer.webp"
+    },
+    {
+      "hero": "Luo Yi",
+      "heroSlug": "luo-yi",
+      "id": "962",
+      "name": "Yin-yang Mage",
+      "rarity": "Common",
+      "release": "2020-05-16",
+      "image": "https://mlbbdex.com/visuels/heros/luo-yi/skins/962-yin-yang-mage.webp"
+    },
+    {
+      "hero": "Luo Yi",
+      "heroSlug": "luo-yi",
+      "id": "963",
+      "name": "Tenko",
+      "rarity": "Common",
+      "release": "2020-10-27",
+      "image": "https://mlbbdex.com/visuels/heros/luo-yi/skins/963-tenko.webp"
+    },
+    {
+      "hero": "Luo Yi",
+      "heroSlug": "luo-yi",
+      "id": "964",
+      "name": "Dawning Fortune",
+      "rarity": "Exceptional",
+      "release": "2021-02-10",
+      "image": "https://mlbbdex.com/visuels/heros/luo-yi/skins/964-dawning-fortune.webp"
+    },
+    {
+      "hero": "Luo Yi",
+      "heroSlug": "luo-yi",
+      "id": "965",
+      "name": "Siren Priestess",
+      "rarity": "Exceptional",
+      "release": "2021-08-01",
+      "image": "https://mlbbdex.com/visuels/heros/luo-yi/skins/965-siren-priestess.webp"
+    },
+    {
+      "hero": "Luo Yi",
+      "heroSlug": "luo-yi",
+      "id": "966",
+      "name": "Elysium Guardian",
+      "rarity": "Exquisite",
+      "release": "2022-07-08",
+      "image": "https://mlbbdex.com/visuels/heros/luo-yi/skins/966-elysium-guardian.webp"
+    },
+    {
+      "hero": "Luo Yi",
+      "heroSlug": "luo-yi",
+      "id": "967",
+      "name": "Oracle of Sol",
+      "rarity": "Deluxe",
+      "release": "2023-05-27",
+      "image": "https://mlbbdex.com/visuels/heros/luo-yi/skins/967-oracle-of-sol.webp"
+    },
+    {
+      "hero": "Luo Yi",
+      "heroSlug": "luo-yi",
+      "id": "968",
+      "name": "Starborne Matron",
+      "rarity": "Deluxe",
+      "release": "2025-07-14",
+      "image": "https://mlbbdex.com/visuels/heros/luo-yi/skins/968-starborne-matron.webp"
+    },
+    {
+      "hero": "Luo Yi",
+      "heroSlug": "luo-yi",
+      "id": "969",
+      "name": "Starborne Matron",
+      "rarity": "Deluxe",
+      "release": "2025-12-26",
+      "image": "https://mlbbdex.com/visuels/heros/luo-yi/skins/969-starborne-matron.webp"
+    },
+    {
+      "hero": "Lylia",
+      "heroSlug": "lylia",
+      "id": "861",
+      "name": "Little Witch",
+      "rarity": null,
+      "release": "2019-07-23",
+      "image": "https://mlbbdex.com/visuels/heros/lylia/skins/861-little-witch.webp"
+    },
+    {
+      "hero": "Lylia",
+      "heroSlug": "lylia",
+      "id": "862",
+      "name": "School Idol",
+      "rarity": "Common",
+      "release": "2019-07-23",
+      "image": "https://mlbbdex.com/visuels/heros/lylia/skins/862-school-idol.webp"
+    },
+    {
+      "hero": "Lylia",
+      "heroSlug": "lylia",
+      "id": "863",
+      "name": "Star Student",
+      "rarity": "Common",
+      "release": "2020-03",
+      "image": "https://mlbbdex.com/visuels/heros/lylia/skins/863-star-student.webp"
+    },
+    {
+      "hero": "Lylia",
+      "heroSlug": "lylia",
+      "id": "864",
+      "name": "Future Star",
+      "rarity": "Exceptional",
+      "release": "2020-05-07",
+      "image": "https://mlbbdex.com/visuels/heros/lylia/skins/864-future-star.webp"
+    },
+    {
+      "hero": "Lylia",
+      "heroSlug": "lylia",
+      "id": "865",
+      "name": "Haunted Doll",
+      "rarity": "Exceptional",
+      "release": "2020-10-18",
+      "image": "https://mlbbdex.com/visuels/heros/lylia/skins/865-haunted-doll.webp"
+    },
+    {
+      "hero": "Lylia",
+      "heroSlug": "lylia",
+      "id": "866",
+      "name": "Neobeast Lylia",
+      "rarity": "Grand",
+      "release": "2023-09-05",
+      "image": "https://mlbbdex.com/visuels/heros/lylia/skins/866-neobeast-lylia.webp"
+    },
+    {
+      "hero": "Lylia",
+      "heroSlug": "lylia",
+      "id": "867",
+      "name": "Magitech Arsenal",
+      "rarity": "Exceptional",
+      "release": "2024-04-01",
+      "image": "https://mlbbdex.com/visuels/heros/lylia/skins/867-magitech-arsenal.webp"
+    },
+    {
+      "hero": "Lylia",
+      "heroSlug": "lylia",
+      "id": "869",
+      "name": "Phantasmal Revelry",
+      "rarity": "Deluxe",
+      "release": "2026-03-03",
+      "image": "https://mlbbdex.com/visuels/heros/lylia/skins/869-phantasmal-revelry.webp"
+    },
+    {
+      "hero": "Marcel",
+      "heroSlug": "marcel",
+      "id": "1321",
+      "name": "Soul Photographer",
+      "rarity": null,
+      "release": "2026-03-21",
+      "image": "https://mlbbdex.com/visuels/heros/marcel/skins/1321-soul-photographer.webp"
+    },
+    {
+      "hero": "Marcel",
+      "heroSlug": "marcel",
+      "id": "1322",
+      "name": "Split Shadows",
+      "rarity": "Common",
+      "release": "2026-03-21",
+      "image": "https://mlbbdex.com/visuels/heros/marcel/skins/1322-split-shadows.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "105810",
+      "name": "Wild Renegade",
+      "rarity": null,
+      "release": null,
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/105810-wild-renegade.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "581",
+      "name": "Ashura King",
+      "rarity": null,
+      "release": "2018-02",
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/581-ashura-king.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "582",
+      "name": "Tyrant",
+      "rarity": "Common",
+      "release": "2018-02",
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/582-tyrant.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "583",
+      "name": "Searing Maw",
+      "rarity": "Exceptional",
+      "release": "2018-05-01",
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/583-searing-maw.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "584",
+      "name": "God of War",
+      "rarity": "Exquisite",
+      "release": "2020-01-03",
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/584-god-of-war.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "585",
+      "name": "Capricorn",
+      "rarity": "Deluxe",
+      "release": "2022-05-25",
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/585-capricorn.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "586",
+      "name": "Deathrock",
+      "rarity": "Exceptional",
+      "release": "2022-01-06",
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/586-deathrock.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "587",
+      "name": "Levi",
+      "rarity": "Grand",
+      "release": "2024-01-21",
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/587-levi.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "588",
+      "name": "Darkwater Terror",
+      "rarity": "Exceptional",
+      "release": "2024-11-01",
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/588-darkwater-terror.webp"
+    },
+    {
+      "hero": "Martis",
+      "heroSlug": "martis",
+      "id": "589",
+      "name": "Warlord King",
+      "rarity": "Common",
+      "release": "2025-12-03",
+      "image": "https://mlbbdex.com/visuels/heros/martis/skins/589-warlord-king.webp"
+    }
+  ]
+}

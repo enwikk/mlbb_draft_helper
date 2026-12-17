@@ -86,6 +86,34 @@ async function fetchMlbbdexCatalogue() {
   return catalogue
 }
 
+async function fetchMlbbdexSkins(catalogue) {
+  const skins = []
+  const entries = Object.entries(catalogue).filter(([, h]) => h?.slug)
+  const base = 'https://mlbbdex.com'
+  for (let start = 0; start < entries.length; start += 8) {
+    const batch = entries.slice(start, start + 8)
+    const results = await Promise.allSettled(batch.map(async ([heroName, summary]) => {
+      const r = await fetch(`${base}/api/v1/heroes/${encodeURIComponent(summary.slug)}`)
+      if (!r.ok) throw new Error(`${summary.slug} HTTP ${r.status}`)
+      const j = await r.json()
+      const hero = j?.data || j
+      const skinImages = hero?.images?.skins || {}
+      return (hero?.skins || []).map(skin => ({
+        hero: hero.name || heroName,
+        heroSlug: hero.slug || summary.slug,
+        id: String(skin.id),
+        name: skin.name,
+        rarity: skin.rarity || null,
+        release: skin.release || null,
+        image: skinImages[String(skin.id)] ? new URL(skinImages[String(skin.id)], base).href : null
+      })).filter(skin => skin.name && skin.image)
+    }))
+    for (const result of results) if (result.status === 'fulfilled') skins.push(...result.value)
+    console.log(`MLBBDex skin profiles: ${Math.min(start + batch.length, entries.length)}/${entries.length}`)
+  }
+  return skins
+}
+
 async function updateMeta() {
   console.log('Fetching hero rankings from mlbb-sdk...')
 
@@ -98,6 +126,7 @@ async function updateMeta() {
 
   // 2. Hero catalogue from MLBBDex
   const catalogue = await fetchMlbbdexCatalogue()
+  const skins = await fetchMlbbdexSkins(catalogue)
 
   if (!records.length && !Object.keys(catalogue).length) {
     throw new Error('No data from either Rone Arena or MLBBDex')
@@ -148,7 +177,14 @@ async function updateMeta() {
   }
 
   fs.writeFileSync('js/meta.json', JSON.stringify(meta, null, 2))
+  fs.writeFileSync('js/skin-index.json', JSON.stringify({
+    updated: meta.updated,
+    source: 'MLBBDex API; hero and skin text data sourced from Mobile Legends Wiki (CC BY-SA)',
+    attribution: 'Skin artwork © Moonton and respective collaboration rights holders; images are referenced, not bundled.',
+    skins
+  }, null, 2))
   console.log(`Saved meta.json for ${Object.keys(meta.heroes).length} heroes.`)
+  console.log(`Saved skin-index.json for ${skins.length} skins.`)
 }
 
 updateMeta().catch(err => {
