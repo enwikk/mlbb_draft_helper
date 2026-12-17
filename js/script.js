@@ -189,7 +189,7 @@ function renderScreenshotResults(){
   const box=$("screenshotResults");
   if(!screenshotMatches.length){
     const groups=[['allyBans','Ally bans',5],['enemyBans','Enemy bans',5],['allies','Ally picks',5],['enemies','Enemy picks',5]];
-    const options='<option value="">— Empty / skip —</option>'+HEROES.map(h=>`<option value="${esc(h.id)}">${esc(h.name)} · ${esc(h.role)} · ${esc(h.lane)}</option>`).join('');
+    const options='<option value="">— Empty / skip —</option>'+[...HEROES].sort((a,b)=>a.name.localeCompare(b.name)).map(h=>`<option value="${esc(h.id)}">${esc(h.name)} · ${esc(h.role)} · ${esc(h.lane)}</option>`).join('');
     box.innerHTML='<div class="import-empty"><strong>No hero names detected.</strong><p>Assign any visible portraits below, then apply the reviewed draft. This manual step helps us collect training examples for automatic recognition.</p></div>'+groups.map(([key,label,count])=>`<fieldset class="manual-import-group"><legend>${label}</legend>${Array.from({length:count},(_,i)=>`<label>${label} ${i+1}<select data-manual-side="${key}" data-manual-index="${i}">${options}</select></label>`).join('')}</fieldset>`).join('');
     $("applyScreenshotBtn").disabled=false;return;
   }
