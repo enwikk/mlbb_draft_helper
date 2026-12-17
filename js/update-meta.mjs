@@ -1,0 +1,157 @@
+import { createMlbbClient } from 'mlbb-sdk'
+import fs from 'fs'
+
+const client = createMlbbClient({ lang: 'en' })
+
+// Normalize hero names for reliable cross-source matching
+const norm = s => String(s || '').toLowerCase().trim()
+const numberOrNull = value => {
+  if (value == null || value === '') return null
+  const n = Number(String(value).replace('%', '').trim())
+  return Number.isFinite(n) ? n : null
+}
+const rateOrNull = value => {
+  const n = numberOrNull(value)
+  return n == null ? null : n <= 1 ? n * 100 : n
+}
+
+function extractArray(obj) {
+  if (!obj) return []
+  if (Array.isArray(obj)) return obj
+  if (Array.isArray(obj.records)) return obj.records
+  if (Array.isArray(obj.list)) return obj.list
+  if (Array.isArray(obj.rankings)) return obj.rankings
+  if (Array.isArray(obj.heroes)) return obj.heroes
+  if (Array.isArray(obj.items)) return obj.items
+  if (Array.isArray(obj.data)) return obj.data
+  if (typeof obj === 'object') {
+    for (const v of Object.values(obj)) {
+      const found = extractArray(v)
+      if (found.length) return found
+    }
+  }
+  return []
+}
+
+async function fetchRoneRankings() {
+  try {
+    const pageSize = 20
+    const first = await client.mlbb.getHeroRanks({ rank: 'mythic', days: 7, size: pageSize, index: 1 })
+    console.log('getHeroRanks raw keys:', Object.keys(first || {}))
+    if (first?.data && !Array.isArray(first.data)) console.log('res.data keys:', Object.keys(first.data))
+    const records = extractArray(first)
+    const total = Number(first?.data?.total || records.length)
+    const pages = Math.ceil(total / pageSize)
+    for (let page = 2; page <= pages; page++) {
+      const next = await client.mlbb.getHeroRanks({ rank: 'mythic', days: 7, size: pageSize, index: page })
+      const pageRecords = extractArray(next)
+      if (!pageRecords.length) break
+      records.push(...pageRecords)
+    }
+    console.log(`Rone Arena rankings: ${records.length}/${total} records`)
+    return records
+  } catch (err) {
+    console.warn('Rone Arena rankings failed:', err.message)
+    return []
+  }
+}
+
+async function fetchMlbbdexRankings() {
+  try {
+    const r = await fetch('https://mlbbdex.com/api/v1/rankings')
+    if (!r.ok) throw new Error(`HTTP ${r.status}`)
+    const j = await r.json()
+    return extractArray(j?.data ?? j)
+  } catch (err) {
+    console.warn('MLBBDex rankings fallback failed:', err.message)
+    return []
+  }
+}
+
+async function fetchMlbbdexCatalogue() {
+  const catalogue = {}
+  try {
+    const r = await fetch('https://mlbbdex.com/api/v1/heroes')
+    if (!r.ok) throw new Error(`HTTP ${r.status}`)
+    const j = await r.json()
+    const list = extractArray(j?.data ?? j)
+    for (const h of list) {
+      const name = h.name || h.hero || h.slug
+      if (name) catalogue[name] = h
+    }
+    console.log(`MLBBDex catalogue: ${Object.keys(catalogue).length} heroes`)
+  } catch (err) {
+    console.warn('MLBBDex catalogue failed:', err.message)
+  }
+  return catalogue
+}
+
+async function updateMeta() {
+  console.log('Fetching hero rankings from mlbb-sdk...')
+
+  // 1. Live rankings (Rone Arena -> MLBBDex fallback)
+  let records = await fetchRoneRankings()
+  if (!records.length) {
+    console.warn('No ranking records from mlbb-sdk. Trying MLBBDex /api/v1/rankings...')
+    records = await fetchMlbbdexRankings()
+  }
+
+  // 2. Hero catalogue from MLBBDex
+  const catalogue = await fetchMlbbdexCatalogue()
+
+  if (!records.length && !Object.keys(catalogue).length) {
+    throw new Error('No data from either Rone Arena or MLBBDex')
+  }
+
+  const meta = {
+    updated: new Date().toISOString(),
+    source: 'Rone Arena (mlbb-sdk) + MLBBDex API',
+    rank: 'mythic',
+    days: 7,
+    heroes: {}
+  }
+
+  // Build lowercase lookup so "yve" matches "Yve" etc.
+  const catalogueByLower = {}
+  for (const name of Object.keys(catalogue)) {
+    catalogueByLower[norm(name)] = name
+  }
+
+  // 3. Merge ranking stats (win/pick/ban/tier)
+  for (const r of records) {
+    const row = r?.data && typeof r.data === 'object' ? r.data : r
+    // mlbb-sdk returns HeroRankStat as main_hero.data.name.
+    const rawName = row.hero_name || row.name || row.hero?.name || row.hero?.data?.name || row.main_hero?.name || row.main_hero?.data?.name || row.main_hero_name
+    if (!rawName) continue
+    const name = catalogueByLower[norm(rawName)] || rawName
+
+    if (!meta.heroes[name]) meta.heroes[name] = {}
+    const winRate = rateOrNull(row.main_hero_win_rate ?? row.win_rate ?? row.winRate)
+    const pickRate = rateOrNull(row.main_hero_appearance_rate ?? row.pick_rate ?? row.pickRate)
+    const banRate = rateOrNull(row.main_hero_ban_rate ?? row.ban_rate ?? row.banRate)
+    if (winRate != null) meta.heroes[name].winRate = winRate
+    if (pickRate != null) meta.heroes[name].pickRate = pickRate
+    if (banRate != null) meta.heroes[name].banRate = banRate
+    if (row.tier) meta.heroes[name].tier = row.tier
+  }
+
+  // 4. Merge catalogue roles/lanes/slug (and direct rates if present)
+  for (const [name, h] of Object.entries(catalogue)) {
+    if (!meta.heroes[name]) meta.heroes[name] = {}
+    meta.heroes[name].role = h.role || meta.heroes[name].role || null
+    meta.heroes[name].lane = h.lane || meta.heroes[name].lane || null
+    meta.heroes[name].slug = h.slug || meta.heroes[name].slug || null
+    if (meta.heroes[name].winRate == null && h.winRate != null) meta.heroes[name].winRate = rateOrNull(h.winRate)
+    if (meta.heroes[name].pickRate == null && h.pickRate != null) meta.heroes[name].pickRate = rateOrNull(h.pickRate)
+    if (meta.heroes[name].banRate == null && h.banRate != null) meta.heroes[name].banRate = rateOrNull(h.banRate)
+    if (!meta.heroes[name].tier && h.tier) meta.heroes[name].tier = h.tier
+  }
+
+  fs.writeFileSync('js/meta.json', JSON.stringify(meta, null, 2))
+  console.log(`Saved meta.json for ${Object.keys(meta.heroes).length} heroes.`)
+}
+
+updateMeta().catch(err => {
+  console.error('Error updating meta:', err.message)
+  process.exit(1)
+})

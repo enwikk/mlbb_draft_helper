@@ -1,0 +1,4706 @@
+{
+  "code": 0,
+  "message": "OK",
+  "data": {
+    "records": [
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85508d0fc419b16bc58e9e52db4ff44f.png",
+              "name": "Dori",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3807ff51bbe5c55921c0f926447524f1.png"
+            }
+          },
+          "hero_id": 134,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                23,
+                121,
+                52
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                25,
+                3
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_71224844b111f09367df00e4f9b97753.png",
+              "name": "Hirara",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_ec67aa6f87226cceb794b3786d14c902.png"
+            }
+          },
+          "hero_id": 133,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                52,
+                121,
+                113,
+                56
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df7603c292198bf4aa7b551d401ea5c1.png",
+              "name": "Marcel",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dd980a8816698f1503cdb76201d17dd0.png"
+            }
+          },
+          "hero_id": 132,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                38
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                84,
+                83
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8143d7bbd4318d7c699908e808de885e.png",
+              "name": "Sora",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4749a1f7fe99cbedfc5ef23fc1287d6c.png"
+            }
+          },
+          "hero_id": 131,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                1,
+                60
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                57,
+                17,
+                120
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c3daef5625bfade5c4cb8a219845dd3.png",
+              "name": "Obsidia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_92bcc9ad2c4c8165a888d34f086a4d28.png"
+            }
+          },
+          "hero_id": 130,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                34
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                21,
+                22,
+                47
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                12,
+                18
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8d965f05f84621a51f799aeb8fb5f4c4.png",
+              "name": "Zetian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_22dc8b16ea98a735027c3141b74ef841.png"
+            }
+          },
+          "hero_id": 129,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                112,
+                14
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                2,
+                16
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                110
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f3d4649e301c76daf20bd8811f3095c.png",
+              "name": "Kalea",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c5f2904026ba88b7aba8c9b2722f4ad.png"
+            }
+          },
+          "hero_id": 128,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                15,
+                42,
+                13
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                61
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                48,
+                19
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
+              "name": "Lukas",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_454c13b2de7b7d1a20fbf553c620510d.png"
+            }
+          },
+          "hero_id": 127,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                93,
+                6,
+                41
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                17,
+                57,
+                116
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5e4ca70172332dde18bb1dc158ccc5c8.png",
+              "name": "Suyou",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_422ffc7849e8bb01629d2423054ed410.png"
+            }
+          },
+          "hero_id": 126,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                14,
+                6
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                121,
+                115
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                114,
+                77
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_595f85bc90df3889c711c6b1f02dc02d.png",
+              "name": "Zhuxin",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_13cfeec4bec7a27a09677e519f1ef9d2.png"
+            }
+          },
+          "hero_id": 125,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                123,
+                71,
+                70
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                33,
+                94
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                17
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_79224d297f14377ad2eda8543432330d.png",
+              "name": "Chip",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85e15c66733cab7d8d73f7f725f31f1e.png"
+            }
+          },
+          "hero_id": 124,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                28,
+                60,
+                75
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                38,
+                18,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                99,
+                6
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_60e3e11da30f404c77fff9e22d3bdc72.png",
+              "name": "Cici",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f970eb4b44b8c9fff2c511d8e856ff4.png"
+            }
+          },
+          "hero_id": 123,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                19,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                62
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9012ee9f73fbb4db4e1953e5fb5172e1.png",
+              "name": "Nolan",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_0495066df0d828c149e7fe89aa63078b.png"
+            }
+          },
+          "hero_id": 122,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                41,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f070d82521ecd2e14d4ef3f25880830a.png",
+              "name": "Ixia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_c5f758bd1141327d36f2c77928268ab7.png"
+            }
+          },
+          "hero_id": 121,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                109
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f666faa5ec6be5353f10dcd1d8997a42.png",
+              "name": "Arlott",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_01450fec4397f8780ce0d11ab652c73d.png"
+            }
+          },
+          "hero_id": 120,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                27,
+                16,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_57eeea6d5bd8d21229de8df79751db9f.png",
+              "name": "Novaria",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_12c811236741ae8e3fbdaa2d884b30a2.png"
+            }
+          },
+          "hero_id": 119,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                105,
+                18,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                15,
+                46,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                21
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_d3a3a55c22000ae78732fed8cba2efef.png",
+              "name": "Joy",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_6b5570b0e557e36501b4228fcdfcf164.png"
+            }
+          },
+          "hero_id": 118,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                49,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                115,
+                38,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                74,
+                78
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dea170bfd5f26c41fb04e5edf72afedb.png",
+              "name": "Fredrinn",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3f574825bd9192094f047a4abc6d5d05.png"
+            }
+          },
+          "hero_id": 117,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                66,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                40,
+                53
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5511ddc0ad2789b525f32ef572b017eb.png",
+              "name": "Julian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_44891c699fb1c00fc4a7fa59ea95b8b3.png"
+            }
+          },
+          "hero_id": 116,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                48,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                91,
+                64,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                118,
+                73
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df0a8dfc494f85ed9bbc4512cc1e5d3c.png",
+              "name": "Xavier",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_50a5b0dd98ed2378d9f618e5ef0d47b2.png"
+            }
+          },
+          "hero_id": 115,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                92,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                76,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                97,
+                21,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85508d0fc419b16bc58e9e52db4ff44f.png",
+              "name": "Dori",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3807ff51bbe5c55921c0f926447524f1.png"
+            }
+          },
+          "hero_id": 134,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                23,
+                121,
+                52
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                25,
+                3
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_71224844b111f09367df00e4f9b97753.png",
+              "name": "Hirara",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_ec67aa6f87226cceb794b3786d14c902.png"
+            }
+          },
+          "hero_id": 133,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                52,
+                121,
+                113,
+                56
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df7603c292198bf4aa7b551d401ea5c1.png",
+              "name": "Marcel",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dd980a8816698f1503cdb76201d17dd0.png"
+            }
+          },
+          "hero_id": 132,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                38
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                84,
+                83
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8143d7bbd4318d7c699908e808de885e.png",
+              "name": "Sora",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4749a1f7fe99cbedfc5ef23fc1287d6c.png"
+            }
+          },
+          "hero_id": 131,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                1,
+                60
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                57,
+                17,
+                120
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c3daef5625bfade5c4cb8a219845dd3.png",
+              "name": "Obsidia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_92bcc9ad2c4c8165a888d34f086a4d28.png"
+            }
+          },
+          "hero_id": 130,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                34
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                21,
+                22,
+                47
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                12,
+                18
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8d965f05f84621a51f799aeb8fb5f4c4.png",
+              "name": "Zetian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_22dc8b16ea98a735027c3141b74ef841.png"
+            }
+          },
+          "hero_id": 129,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                112,
+                14
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                2,
+                16
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                110
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f3d4649e301c76daf20bd8811f3095c.png",
+              "name": "Kalea",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c5f2904026ba88b7aba8c9b2722f4ad.png"
+            }
+          },
+          "hero_id": 128,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                15,
+                42,
+                13
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                61
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                48,
+                19
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
+              "name": "Lukas",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_454c13b2de7b7d1a20fbf553c620510d.png"
+            }
+          },
+          "hero_id": 127,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                93,
+                6,
+                41
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                17,
+                57,
+                116
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5e4ca70172332dde18bb1dc158ccc5c8.png",
+              "name": "Suyou",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_422ffc7849e8bb01629d2423054ed410.png"
+            }
+          },
+          "hero_id": 126,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                14,
+                6
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                121,
+                115
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                114,
+                77
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_595f85bc90df3889c711c6b1f02dc02d.png",
+              "name": "Zhuxin",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_13cfeec4bec7a27a09677e519f1ef9d2.png"
+            }
+          },
+          "hero_id": 125,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                123,
+                71,
+                70
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                33,
+                94
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                17
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_79224d297f14377ad2eda8543432330d.png",
+              "name": "Chip",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85e15c66733cab7d8d73f7f725f31f1e.png"
+            }
+          },
+          "hero_id": 124,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                28,
+                60,
+                75
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                38,
+                18,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                99,
+                6
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_60e3e11da30f404c77fff9e22d3bdc72.png",
+              "name": "Cici",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f970eb4b44b8c9fff2c511d8e856ff4.png"
+            }
+          },
+          "hero_id": 123,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                19,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                62
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9012ee9f73fbb4db4e1953e5fb5172e1.png",
+              "name": "Nolan",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_0495066df0d828c149e7fe89aa63078b.png"
+            }
+          },
+          "hero_id": 122,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                41,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f070d82521ecd2e14d4ef3f25880830a.png",
+              "name": "Ixia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_c5f758bd1141327d36f2c77928268ab7.png"
+            }
+          },
+          "hero_id": 121,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                109
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f666faa5ec6be5353f10dcd1d8997a42.png",
+              "name": "Arlott",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_01450fec4397f8780ce0d11ab652c73d.png"
+            }
+          },
+          "hero_id": 120,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                27,
+                16,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_57eeea6d5bd8d21229de8df79751db9f.png",
+              "name": "Novaria",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_12c811236741ae8e3fbdaa2d884b30a2.png"
+            }
+          },
+          "hero_id": 119,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                105,
+                18,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                15,
+                46,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                21
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_d3a3a55c22000ae78732fed8cba2efef.png",
+              "name": "Joy",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_6b5570b0e557e36501b4228fcdfcf164.png"
+            }
+          },
+          "hero_id": 118,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                49,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                115,
+                38,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                74,
+                78
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dea170bfd5f26c41fb04e5edf72afedb.png",
+              "name": "Fredrinn",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3f574825bd9192094f047a4abc6d5d05.png"
+            }
+          },
+          "hero_id": 117,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                66,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                40,
+                53
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5511ddc0ad2789b525f32ef572b017eb.png",
+              "name": "Julian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_44891c699fb1c00fc4a7fa59ea95b8b3.png"
+            }
+          },
+          "hero_id": 116,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                48,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                91,
+                64,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                118,
+                73
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df0a8dfc494f85ed9bbc4512cc1e5d3c.png",
+              "name": "Xavier",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_50a5b0dd98ed2378d9f618e5ef0d47b2.png"
+            }
+          },
+          "hero_id": 115,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                92,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                76,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                97,
+                21,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85508d0fc419b16bc58e9e52db4ff44f.png",
+              "name": "Dori",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3807ff51bbe5c55921c0f926447524f1.png"
+            }
+          },
+          "hero_id": 134,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                23,
+                121,
+                52
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                25,
+                3
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_71224844b111f09367df00e4f9b97753.png",
+              "name": "Hirara",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_ec67aa6f87226cceb794b3786d14c902.png"
+            }
+          },
+          "hero_id": 133,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                52,
+                121,
+                113,
+                56
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df7603c292198bf4aa7b551d401ea5c1.png",
+              "name": "Marcel",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dd980a8816698f1503cdb76201d17dd0.png"
+            }
+          },
+          "hero_id": 132,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                38
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                84,
+                83
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8143d7bbd4318d7c699908e808de885e.png",
+              "name": "Sora",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4749a1f7fe99cbedfc5ef23fc1287d6c.png"
+            }
+          },
+          "hero_id": 131,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                1,
+                60
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                57,
+                17,
+                120
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c3daef5625bfade5c4cb8a219845dd3.png",
+              "name": "Obsidia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_92bcc9ad2c4c8165a888d34f086a4d28.png"
+            }
+          },
+          "hero_id": 130,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                34
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                21,
+                22,
+                47
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                12,
+                18
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8d965f05f84621a51f799aeb8fb5f4c4.png",
+              "name": "Zetian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_22dc8b16ea98a735027c3141b74ef841.png"
+            }
+          },
+          "hero_id": 129,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                112,
+                14
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                2,
+                16
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                110
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f3d4649e301c76daf20bd8811f3095c.png",
+              "name": "Kalea",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c5f2904026ba88b7aba8c9b2722f4ad.png"
+            }
+          },
+          "hero_id": 128,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                15,
+                42,
+                13
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                61
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                48,
+                19
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
+              "name": "Lukas",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_454c13b2de7b7d1a20fbf553c620510d.png"
+            }
+          },
+          "hero_id": 127,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                93,
+                6,
+                41
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                17,
+                57,
+                116
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5e4ca70172332dde18bb1dc158ccc5c8.png",
+              "name": "Suyou",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_422ffc7849e8bb01629d2423054ed410.png"
+            }
+          },
+          "hero_id": 126,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                14,
+                6
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                121,
+                115
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                114,
+                77
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_595f85bc90df3889c711c6b1f02dc02d.png",
+              "name": "Zhuxin",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_13cfeec4bec7a27a09677e519f1ef9d2.png"
+            }
+          },
+          "hero_id": 125,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                123,
+                71,
+                70
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                33,
+                94
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                17
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_79224d297f14377ad2eda8543432330d.png",
+              "name": "Chip",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85e15c66733cab7d8d73f7f725f31f1e.png"
+            }
+          },
+          "hero_id": 124,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                28,
+                60,
+                75
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                38,
+                18,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                99,
+                6
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_60e3e11da30f404c77fff9e22d3bdc72.png",
+              "name": "Cici",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f970eb4b44b8c9fff2c511d8e856ff4.png"
+            }
+          },
+          "hero_id": 123,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                19,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                62
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9012ee9f73fbb4db4e1953e5fb5172e1.png",
+              "name": "Nolan",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_0495066df0d828c149e7fe89aa63078b.png"
+            }
+          },
+          "hero_id": 122,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                41,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f070d82521ecd2e14d4ef3f25880830a.png",
+              "name": "Ixia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_c5f758bd1141327d36f2c77928268ab7.png"
+            }
+          },
+          "hero_id": 121,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                109
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f666faa5ec6be5353f10dcd1d8997a42.png",
+              "name": "Arlott",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_01450fec4397f8780ce0d11ab652c73d.png"
+            }
+          },
+          "hero_id": 120,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                27,
+                16,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_57eeea6d5bd8d21229de8df79751db9f.png",
+              "name": "Novaria",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_12c811236741ae8e3fbdaa2d884b30a2.png"
+            }
+          },
+          "hero_id": 119,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                105,
+                18,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                15,
+                46,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                21
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_d3a3a55c22000ae78732fed8cba2efef.png",
+              "name": "Joy",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_6b5570b0e557e36501b4228fcdfcf164.png"
+            }
+          },
+          "hero_id": 118,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                49,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                115,
+                38,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                74,
+                78
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dea170bfd5f26c41fb04e5edf72afedb.png",
+              "name": "Fredrinn",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3f574825bd9192094f047a4abc6d5d05.png"
+            }
+          },
+          "hero_id": 117,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                66,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                40,
+                53
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5511ddc0ad2789b525f32ef572b017eb.png",
+              "name": "Julian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_44891c699fb1c00fc4a7fa59ea95b8b3.png"
+            }
+          },
+          "hero_id": 116,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                48,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                91,
+                64,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                118,
+                73
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df0a8dfc494f85ed9bbc4512cc1e5d3c.png",
+              "name": "Xavier",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_50a5b0dd98ed2378d9f618e5ef0d47b2.png"
+            }
+          },
+          "hero_id": 115,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                92,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                76,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                97,
+                21,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85508d0fc419b16bc58e9e52db4ff44f.png",
+              "name": "Dori",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3807ff51bbe5c55921c0f926447524f1.png"
+            }
+          },
+          "hero_id": 134,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                23,
+                121,
+                52
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                25,
+                3
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_71224844b111f09367df00e4f9b97753.png",
+              "name": "Hirara",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_ec67aa6f87226cceb794b3786d14c902.png"
+            }
+          },
+          "hero_id": 133,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                52,
+                121,
+                113,
+                56
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df7603c292198bf4aa7b551d401ea5c1.png",
+              "name": "Marcel",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dd980a8816698f1503cdb76201d17dd0.png"
+            }
+          },
+          "hero_id": 132,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                38
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                84,
+                83
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8143d7bbd4318d7c699908e808de885e.png",
+              "name": "Sora",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4749a1f7fe99cbedfc5ef23fc1287d6c.png"
+            }
+          },
+          "hero_id": 131,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                1,
+                60
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                57,
+                17,
+                120
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c3daef5625bfade5c4cb8a219845dd3.png",
+              "name": "Obsidia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_92bcc9ad2c4c8165a888d34f086a4d28.png"
+            }
+          },
+          "hero_id": 130,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                34
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                21,
+                22,
+                47
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                12,
+                18
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8d965f05f84621a51f799aeb8fb5f4c4.png",
+              "name": "Zetian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_22dc8b16ea98a735027c3141b74ef841.png"
+            }
+          },
+          "hero_id": 129,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                112,
+                14
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                2,
+                16
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                110
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f3d4649e301c76daf20bd8811f3095c.png",
+              "name": "Kalea",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c5f2904026ba88b7aba8c9b2722f4ad.png"
+            }
+          },
+          "hero_id": 128,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                15,
+                42,
+                13
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                61
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                48,
+                19
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
+              "name": "Lukas",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_454c13b2de7b7d1a20fbf553c620510d.png"
+            }
+          },
+          "hero_id": 127,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                93,
+                6,
+                41
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                17,
+                57,
+                116
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5e4ca70172332dde18bb1dc158ccc5c8.png",
+              "name": "Suyou",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_422ffc7849e8bb01629d2423054ed410.png"
+            }
+          },
+          "hero_id": 126,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                14,
+                6
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                121,
+                115
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                114,
+                77
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_595f85bc90df3889c711c6b1f02dc02d.png",
+              "name": "Zhuxin",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_13cfeec4bec7a27a09677e519f1ef9d2.png"
+            }
+          },
+          "hero_id": 125,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                123,
+                71,
+                70
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                33,
+                94
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                17
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_79224d297f14377ad2eda8543432330d.png",
+              "name": "Chip",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85e15c66733cab7d8d73f7f725f31f1e.png"
+            }
+          },
+          "hero_id": 124,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                28,
+                60,
+                75
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                38,
+                18,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                99,
+                6
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_60e3e11da30f404c77fff9e22d3bdc72.png",
+              "name": "Cici",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f970eb4b44b8c9fff2c511d8e856ff4.png"
+            }
+          },
+          "hero_id": 123,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                19,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                62
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9012ee9f73fbb4db4e1953e5fb5172e1.png",
+              "name": "Nolan",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_0495066df0d828c149e7fe89aa63078b.png"
+            }
+          },
+          "hero_id": 122,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                41,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f070d82521ecd2e14d4ef3f25880830a.png",
+              "name": "Ixia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_c5f758bd1141327d36f2c77928268ab7.png"
+            }
+          },
+          "hero_id": 121,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                109
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f666faa5ec6be5353f10dcd1d8997a42.png",
+              "name": "Arlott",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_01450fec4397f8780ce0d11ab652c73d.png"
+            }
+          },
+          "hero_id": 120,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                27,
+                16,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_57eeea6d5bd8d21229de8df79751db9f.png",
+              "name": "Novaria",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_12c811236741ae8e3fbdaa2d884b30a2.png"
+            }
+          },
+          "hero_id": 119,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                105,
+                18,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                15,
+                46,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                21
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_d3a3a55c22000ae78732fed8cba2efef.png",
+              "name": "Joy",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_6b5570b0e557e36501b4228fcdfcf164.png"
+            }
+          },
+          "hero_id": 118,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                49,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                115,
+                38,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                74,
+                78
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dea170bfd5f26c41fb04e5edf72afedb.png",
+              "name": "Fredrinn",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3f574825bd9192094f047a4abc6d5d05.png"
+            }
+          },
+          "hero_id": 117,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                66,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                40,
+                53
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5511ddc0ad2789b525f32ef572b017eb.png",
+              "name": "Julian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_44891c699fb1c00fc4a7fa59ea95b8b3.png"
+            }
+          },
+          "hero_id": 116,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                48,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                91,
+                64,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                118,
+                73
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df0a8dfc494f85ed9bbc4512cc1e5d3c.png",
+              "name": "Xavier",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_50a5b0dd98ed2378d9f618e5ef0d47b2.png"
+            }
+          },
+          "hero_id": 115,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                92,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                76,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                97,
+                21,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85508d0fc419b16bc58e9e52db4ff44f.png",
+              "name": "Dori",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3807ff51bbe5c55921c0f926447524f1.png"
+            }
+          },
+          "hero_id": 134,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                23,
+                121,
+                52
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                25,
+                3
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_71224844b111f09367df00e4f9b97753.png",
+              "name": "Hirara",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_ec67aa6f87226cceb794b3786d14c902.png"
+            }
+          },
+          "hero_id": 133,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                52,
+                121,
+                113,
+                56
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df7603c292198bf4aa7b551d401ea5c1.png",
+              "name": "Marcel",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dd980a8816698f1503cdb76201d17dd0.png"
+            }
+          },
+          "hero_id": 132,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                38
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                84,
+                83
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8143d7bbd4318d7c699908e808de885e.png",
+              "name": "Sora",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4749a1f7fe99cbedfc5ef23fc1287d6c.png"
+            }
+          },
+          "hero_id": 131,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                1,
+                60
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                57,
+                17,
+                120
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c3daef5625bfade5c4cb8a219845dd3.png",
+              "name": "Obsidia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_92bcc9ad2c4c8165a888d34f086a4d28.png"
+            }
+          },
+          "hero_id": 130,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                34
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                21,
+                22,
+                47
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                12,
+                18
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8d965f05f84621a51f799aeb8fb5f4c4.png",
+              "name": "Zetian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_22dc8b16ea98a735027c3141b74ef841.png"
+            }
+          },
+          "hero_id": 129,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                112,
+                14
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                2,
+                16
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                110
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f3d4649e301c76daf20bd8811f3095c.png",
+              "name": "Kalea",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c5f2904026ba88b7aba8c9b2722f4ad.png"
+            }
+          },
+          "hero_id": 128,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                15,
+                42,
+                13
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                61
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                48,
+                19
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
+              "name": "Lukas",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_454c13b2de7b7d1a20fbf553c620510d.png"
+            }
+          },
+          "hero_id": 127,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                93,
+                6,
+                41
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                17,
+                57,
+                116
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5e4ca70172332dde18bb1dc158ccc5c8.png",
+              "name": "Suyou",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_422ffc7849e8bb01629d2423054ed410.png"
+            }
+          },
+          "hero_id": 126,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                14,
+                6
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                121,
+                115
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                114,
+                77
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_595f85bc90df3889c711c6b1f02dc02d.png",
+              "name": "Zhuxin",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_13cfeec4bec7a27a09677e519f1ef9d2.png"
+            }
+          },
+          "hero_id": 125,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                123,
+                71,
+                70
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                33,
+                94
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                17
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_79224d297f14377ad2eda8543432330d.png",
+              "name": "Chip",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85e15c66733cab7d8d73f7f725f31f1e.png"
+            }
+          },
+          "hero_id": 124,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                28,
+                60,
+                75
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                38,
+                18,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                99,
+                6
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_60e3e11da30f404c77fff9e22d3bdc72.png",
+              "name": "Cici",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f970eb4b44b8c9fff2c511d8e856ff4.png"
+            }
+          },
+          "hero_id": 123,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                19,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                62
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9012ee9f73fbb4db4e1953e5fb5172e1.png",
+              "name": "Nolan",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_0495066df0d828c149e7fe89aa63078b.png"
+            }
+          },
+          "hero_id": 122,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                41,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f070d82521ecd2e14d4ef3f25880830a.png",
+              "name": "Ixia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_c5f758bd1141327d36f2c77928268ab7.png"
+            }
+          },
+          "hero_id": 121,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                109
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f666faa5ec6be5353f10dcd1d8997a42.png",
+              "name": "Arlott",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_01450fec4397f8780ce0d11ab652c73d.png"
+            }
+          },
+          "hero_id": 120,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                27,
+                16,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_57eeea6d5bd8d21229de8df79751db9f.png",
+              "name": "Novaria",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_12c811236741ae8e3fbdaa2d884b30a2.png"
+            }
+          },
+          "hero_id": 119,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                105,
+                18,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                15,
+                46,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                21
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_d3a3a55c22000ae78732fed8cba2efef.png",
+              "name": "Joy",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_6b5570b0e557e36501b4228fcdfcf164.png"
+            }
+          },
+          "hero_id": 118,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                49,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                115,
+                38,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                74,
+                78
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dea170bfd5f26c41fb04e5edf72afedb.png",
+              "name": "Fredrinn",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3f574825bd9192094f047a4abc6d5d05.png"
+            }
+          },
+          "hero_id": 117,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                66,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                40,
+                53
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5511ddc0ad2789b525f32ef572b017eb.png",
+              "name": "Julian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_44891c699fb1c00fc4a7fa59ea95b8b3.png"
+            }
+          },
+          "hero_id": 116,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                48,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                91,
+                64,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                118,
+                73
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df0a8dfc494f85ed9bbc4512cc1e5d3c.png",
+              "name": "Xavier",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_50a5b0dd98ed2378d9f618e5ef0d47b2.png"
+            }
+          },
+          "hero_id": 115,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                92,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                76,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                97,
+                21,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85508d0fc419b16bc58e9e52db4ff44f.png",
+              "name": "Dori",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3807ff51bbe5c55921c0f926447524f1.png"
+            }
+          },
+          "hero_id": 134,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                23,
+                121,
+                52
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                25,
+                3
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_71224844b111f09367df00e4f9b97753.png",
+              "name": "Hirara",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_ec67aa6f87226cceb794b3786d14c902.png"
+            }
+          },
+          "hero_id": 133,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                52,
+                121,
+                113,
+                56
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df7603c292198bf4aa7b551d401ea5c1.png",
+              "name": "Marcel",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dd980a8816698f1503cdb76201d17dd0.png"
+            }
+          },
+          "hero_id": 132,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                38
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                84,
+                83
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8143d7bbd4318d7c699908e808de885e.png",
+              "name": "Sora",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4749a1f7fe99cbedfc5ef23fc1287d6c.png"
+            }
+          },
+          "hero_id": 131,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                1,
+                60
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                57,
+                17,
+                120
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c3daef5625bfade5c4cb8a219845dd3.png",
+              "name": "Obsidia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_92bcc9ad2c4c8165a888d34f086a4d28.png"
+            }
+          },
+          "hero_id": 130,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                34
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                21,
+                22,
+                47
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                12,
+                18
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8d965f05f84621a51f799aeb8fb5f4c4.png",
+              "name": "Zetian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_22dc8b16ea98a735027c3141b74ef841.png"
+            }
+          },
+          "hero_id": 129,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                112,
+                14
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                2,
+                16
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                110
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f3d4649e301c76daf20bd8811f3095c.png",
+              "name": "Kalea",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c5f2904026ba88b7aba8c9b2722f4ad.png"
+            }
+          },
+          "hero_id": 128,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                15,
+                42,
+                13
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                61
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                48,
+                19
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
+              "name": "Lukas",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_454c13b2de7b7d1a20fbf553c620510d.png"
+            }
+          },
+          "hero_id": 127,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                93,
+                6,
+                41
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                17,
+                57,
+                116
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5e4ca70172332dde18bb1dc158ccc5c8.png",
+              "name": "Suyou",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_422ffc7849e8bb01629d2423054ed410.png"
+            }
+          },
+          "hero_id": 126,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                14,
+                6
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                121,
+                115
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                114,
+                77
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_595f85bc90df3889c711c6b1f02dc02d.png",
+              "name": "Zhuxin",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_13cfeec4bec7a27a09677e519f1ef9d2.png"
+            }
+          },
+          "hero_id": 125,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                123,
+                71,
+                70
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                33,
+                94
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                17
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_79224d297f14377ad2eda8543432330d.png",
+              "name": "Chip",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85e15c66733cab7d8d73f7f725f31f1e.png"
+            }
+          },
+          "hero_id": 124,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                28,
+                60,
+                75
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                38,
+                18,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                99,
+                6
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_60e3e11da30f404c77fff9e22d3bdc72.png",
+              "name": "Cici",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f970eb4b44b8c9fff2c511d8e856ff4.png"
+            }
+          },
+          "hero_id": 123,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                19,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                62
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9012ee9f73fbb4db4e1953e5fb5172e1.png",
+              "name": "Nolan",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_0495066df0d828c149e7fe89aa63078b.png"
+            }
+          },
+          "hero_id": 122,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                41,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f070d82521ecd2e14d4ef3f25880830a.png",
+              "name": "Ixia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_c5f758bd1141327d36f2c77928268ab7.png"
+            }
+          },
+          "hero_id": 121,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                109
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f666faa5ec6be5353f10dcd1d8997a42.png",
+              "name": "Arlott",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_01450fec4397f8780ce0d11ab652c73d.png"
+            }
+          },
+          "hero_id": 120,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                27,
+                16,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_57eeea6d5bd8d21229de8df79751db9f.png",
+              "name": "Novaria",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_12c811236741ae8e3fbdaa2d884b30a2.png"
+            }
+          },
+          "hero_id": 119,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                105,
+                18,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                15,
+                46,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                21
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_d3a3a55c22000ae78732fed8cba2efef.png",
+              "name": "Joy",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_6b5570b0e557e36501b4228fcdfcf164.png"
+            }
+          },
+          "hero_id": 118,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                49,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                115,
+                38,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                74,
+                78
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dea170bfd5f26c41fb04e5edf72afedb.png",
+              "name": "Fredrinn",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3f574825bd9192094f047a4abc6d5d05.png"
+            }
+          },
+          "hero_id": 117,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                66,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                40,
+                53
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5511ddc0ad2789b525f32ef572b017eb.png",
+              "name": "Julian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_44891c699fb1c00fc4a7fa59ea95b8b3.png"
+            }
+          },
+          "hero_id": 116,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                48,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                91,
+                64,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                118,
+                73
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df0a8dfc494f85ed9bbc4512cc1e5d3c.png",
+              "name": "Xavier",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_50a5b0dd98ed2378d9f618e5ef0d47b2.png"
+            }
+          },
+          "hero_id": 115,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                92,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                76,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                97,
+                21,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85508d0fc419b16bc58e9e52db4ff44f.png",
+              "name": "Dori",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3807ff51bbe5c55921c0f926447524f1.png"
+            }
+          },
+          "hero_id": 134,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                23,
+                121,
+                52
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                25,
+                3
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_71224844b111f09367df00e4f9b97753.png",
+              "name": "Hirara",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_ec67aa6f87226cceb794b3786d14c902.png"
+            }
+          },
+          "hero_id": 133,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                52,
+                121,
+                113,
+                56
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                24
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df7603c292198bf4aa7b551d401ea5c1.png",
+              "name": "Marcel",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dd980a8816698f1503cdb76201d17dd0.png"
+            }
+          },
+          "hero_id": 132,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                38
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                84,
+                83
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8143d7bbd4318d7c699908e808de885e.png",
+              "name": "Sora",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4749a1f7fe99cbedfc5ef23fc1287d6c.png"
+            }
+          },
+          "hero_id": 131,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                6,
+                19
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                1,
+                60
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                57,
+                17,
+                120
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c3daef5625bfade5c4cb8a219845dd3.png",
+              "name": "Obsidia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_92bcc9ad2c4c8165a888d34f086a4d28.png"
+            }
+          },
+          "hero_id": 130,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                34
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                21,
+                22,
+                47
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                12,
+                18
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_8d965f05f84621a51f799aeb8fb5f4c4.png",
+              "name": "Zetian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_22dc8b16ea98a735027c3141b74ef841.png"
+            }
+          },
+          "hero_id": 129,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                112,
+                14
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                2,
+                16
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                110
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f3d4649e301c76daf20bd8811f3095c.png",
+              "name": "Kalea",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9c5f2904026ba88b7aba8c9b2722f4ad.png"
+            }
+          },
+          "hero_id": 128,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                15,
+                42,
+                13
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                18,
+                61
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                48,
+                19
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_63040edd0cf15b815fcbbb8b2d08d7f7.png",
+              "name": "Lukas",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_454c13b2de7b7d1a20fbf553c620510d.png"
+            }
+          },
+          "hero_id": 127,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                93,
+                6,
+                41
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                17,
+                57,
+                116
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5e4ca70172332dde18bb1dc158ccc5c8.png",
+              "name": "Suyou",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_422ffc7849e8bb01629d2423054ed410.png"
+            }
+          },
+          "hero_id": 126,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                14,
+                6
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                121,
+                115
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                114,
+                77
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_595f85bc90df3889c711c6b1f02dc02d.png",
+              "name": "Zhuxin",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_13cfeec4bec7a27a09677e519f1ef9d2.png"
+            }
+          },
+          "hero_id": 125,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                123,
+                71,
+                70
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                33,
+                94
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                17
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_79224d297f14377ad2eda8543432330d.png",
+              "name": "Chip",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_85e15c66733cab7d8d73f7f725f31f1e.png"
+            }
+          },
+          "hero_id": 124,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                28,
+                60,
+                75
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                38,
+                18,
+                121
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                99,
+                6
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_60e3e11da30f404c77fff9e22d3bdc72.png",
+              "name": "Cici",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_4f970eb4b44b8c9fff2c511d8e856ff4.png"
+            }
+          },
+          "hero_id": 123,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                19,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                62
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_9012ee9f73fbb4db4e1953e5fb5172e1.png",
+              "name": "Nolan",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_0495066df0d828c149e7fe89aa63078b.png"
+            }
+          },
+          "hero_id": 122,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                6,
+                41,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f070d82521ecd2e14d4ef3f25880830a.png",
+              "name": "Ixia",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_c5f758bd1141327d36f2c77928268ab7.png"
+            }
+          },
+          "hero_id": 121,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                117,
+                11,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                109
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_f666faa5ec6be5353f10dcd1d8997a42.png",
+              "name": "Arlott",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_01450fec4397f8780ce0d11ab652c73d.png"
+            }
+          },
+          "hero_id": 120,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                41,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                27,
+                16,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                72,
+                117
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_57eeea6d5bd8d21229de8df79751db9f.png",
+              "name": "Novaria",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_12c811236741ae8e3fbdaa2d884b30a2.png"
+            }
+          },
+          "hero_id": 119,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                105,
+                18,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                15,
+                46,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                3,
+                21
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_d3a3a55c22000ae78732fed8cba2efef.png",
+              "name": "Joy",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_6b5570b0e557e36501b4228fcdfcf164.png"
+            }
+          },
+          "hero_id": 118,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                49,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                115,
+                38,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                74,
+                78
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_dea170bfd5f26c41fb04e5edf72afedb.png",
+              "name": "Fredrinn",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_3f574825bd9192094f047a4abc6d5d05.png"
+            }
+          },
+          "hero_id": 117,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                112,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                66,
+                15,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                40,
+                53
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_5511ddc0ad2789b525f32ef572b017eb.png",
+              "name": "Julian",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_44891c699fb1c00fc4a7fa59ea95b8b3.png"
+            }
+          },
+          "hero_id": 116,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                55,
+                48,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                91,
+                64,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                118,
+                73
+              ]
+            }
+          }
+        }
+      },
+      {
+        "data": {
+          "hero": {
+            "data": {
+              "head": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_df0a8dfc494f85ed9bbc4512cc1e5d3c.png",
+              "name": "Xavier",
+              "smallmap": "https://wsrv.nl/?url=https%3A%2F%2Fakmweb.youngjoygame.com%2Fweb%2Fsvnres%2Fimg%2Ftest%2Fhomepage_2_2_38_1258_1%2F100_50a5b0dd98ed2378d9f618e5ef0d47b2.png"
+            }
+          },
+          "hero_id": 115,
+          "relation": {
+            "assist": {
+              "target_hero_id": [
+                92,
+                93,
+                0
+              ]
+            },
+            "strong": {
+              "target_hero_id": [
+                60,
+                76,
+                0
+              ]
+            },
+            "weak": {
+              "target_hero_id": [
+                97,
+                21,
+                24
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "total": 134
+  }
+}

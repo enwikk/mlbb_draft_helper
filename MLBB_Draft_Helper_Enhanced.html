@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MLBB Draft Helper | Draft Desk</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top-bar">
+    <div class="brand">
+      <h1>MLBB <span>Draft Desk</span></h1>
+      <p>Ranked draft assistant <span class="dot">·</span> <span id="metaStatus">Loading hero data…</span></p>
+    </div>
+    <div class="header-actions">
+      <button id="undoBtn" title="Undo (Ctrl+Z)" type="button" disabled>↶ Undo</button>
+      <button id="redoBtn" title="Redo (Ctrl+Y)" type="button" disabled>↷ Redo</button>
+      <button id="resetBtn" type="button" class="quiet-danger">Reset draft</button>
+    </div>
+  </header>
+  <section class="setup-bar" aria-label="Draft settings">
+    <label class="setup-item" for="formatSelect">Draft format
+      <select id="formatSelect"><option value="tournament" selected>Tournament (3+2 bans)</option><option value="ranked">Ranked / custom</option></select>
+    </label>
+    <label class="setup-item" for="rankSelect">Rank / ban slots
+      <select id="rankSelect">
+        <option value="3">Epic / Legend (3)</option>
+        <option value="4" selected>Mythic / Honor (4)</option>
+        <option value="5">Glory / Immortal (5)</option>
+      </select>
+    </label>
+    <label class="setup-item" for="sideSelect">First pick
+      <select id="sideSelect"><option value="blue" selected>Allies first</option><option value="red">Enemies first</option></select>
+    </label>
+    <label class="setup-item" for="preLaneSelect">Your lane
+      <select id="preLaneSelect"><option value="all">Any lane</option><option value="EXP">EXP Lane</option><option value="Mid">Mid Lane</option><option value="Gold">Gold Lane</option><option value="Jungle">Jungle</option><option value="Roam">Roam</option></select>
+    </label>
+    <label class="setup-item" for="preRoleSelect">Preferred role
+      <select id="preRoleSelect"><option value="all">Any role</option><option>Tank</option><option>Fighter</option><option>Assassin</option><option>Mage</option><option>Marksman</option><option>Support</option></select>
+    </label>
+    <label class="setup-item" for="mapSelect">Map variant
+      <select id="mapSelect"><option value="revealing_wisps">Revealing Wisps</option><option value="healing_turtle">Healing Turtle</option><option value="golden_turret">Golden Turret</option><option value="flying_cloud">Flying Cloud</option></select>
+    </label>
+  </section>
+  <div id="dataNotice" class="data-notice" role="status" hidden></div>
+  <section class="draft-arena" aria-label="Draft board">
+    <div class="arena-top-bar">
+      <div class="arena-ban-wing allies-ban-wing">
+        <div class="wing-ban-label">ALLY BANS <span id="allyBanCount"></span></div>
+        <div class="ban-slots" id="allyBanSlots"></div>
+      </div>
+      <div class="phase-banner" id="phaseBanner">
+        <div class="phase-top"><span class="phase-badge" id="phaseBadge">BANNING</span><span id="progressLabel"></span></div>
+        <div class="phase-detail" id="phaseDetail" aria-live="polite">Loading heroes…</div>
+        <div class="phase-bottom"><div class="progress-track"><div id="phaseProgress"></div></div><button id="skipBanBtn" type="button" hidden>Skip ban</button><button id="resumeBtn" type="button" hidden>Resume order</button></div>
+      </div>
+      <div class="arena-ban-wing enemies-ban-wing">
+        <div class="wing-ban-label">ENEMY BANS <span id="enemyBanCount"></span></div>
+        <div class="ban-slots" id="enemyBanSlots"></div>
+      </div>
+    </div>
+    <div class="draft-board redesigned-draft">
+      <aside class="team-card allies">
+        <div class="team-title"><h2>Your team</h2><span id="allyPickCount">0/5</span></div>
+        <div class="slots-row" id="allySlots"></div>
+        <p class="team-hint">Choose a lane for each ally. Select a slot to edit its pick, or use “Me” to mark yourself.</p>
+      </aside>
+      <main class="draft-center">
+        <div class="advisor-header">
+          <div><h2>Draft advisor</h2><p id="advisorContext">Recommendations for the current step</p></div>
+          <span id="scoreCircle" class="score-circle even" title="Heuristic, not a win probability">--</span>
+        </div>
+        <div class="advisor-tabs" role="tablist" aria-label="Draft advice">
+          <button type="button" role="tab" id="tab-active" aria-controls="panel-active" aria-selected="true" data-tab="active">Priority bans</button>
+          <button type="button" role="tab" id="tab-team" aria-controls="panel-team" aria-selected="false" data-tab="team">Teammates</button>
+          <button type="button" role="tab" id="tab-threats" aria-controls="panel-threats" aria-selected="false" data-tab="threats">Counters</button>
+          <button type="button" role="tab" id="tab-strategy" aria-controls="panel-strategy" aria-selected="false" data-tab="strategy">Strategy</button>
+        </div>
+        <section id="panel-active" role="tabpanel" aria-labelledby="tab-active" class="advisor-panel">
+          <div class="panel-heading"><h3 id="recTitle">Top priority bans</h3><span id="recHint" class="subtle"></span></div>
+          <div id="recList" class="recommendation-list"></div>
+          <details class="more-detail"><summary>Composition &amp; candidate preview</summary>
+            <div id="compositionAnalysis" class="pill-list"></div>
+            <ul id="simulatorTips" class="tips-list"></ul>
+          </details>
+        </section>
+        <section id="panel-team" role="tabpanel" aria-labelledby="tab-team" class="advisor-panel" hidden>
+          <div class="panel-heading"><h3>Teammate pick advisor</h3><span class="subtle">Available heroes by assigned lane</span></div>
+          <div id="teammateRecommendations" class="teammate-list"></div>
+          <p class="subtle">Suggestions do not lock teammate picks. Use a slot's edit button to log the hero they actually choose.</p>
+        </section>
+        <section id="panel-threats" role="tabpanel" aria-labelledby="tab-threats" class="advisor-panel" hidden>
+          <div class="panel-heading"><h3>Enemy threats &amp; counterpicks</h3></div><div id="enemyThreats" class="threat-list"></div>
+          <details class="more-detail"><summary>Logged hero details</summary><div id="picksInfo" class="picks-info-list"></div></details>
+        </section>
+        <section id="panel-strategy" role="tabpanel" aria-labelledby="tab-strategy" class="advisor-panel" hidden>
+          <div class="panel-heading"><h3>Map &amp; in-game strategy</h3></div>
+          <ul class="tips-list" id="strategyTips"></ul>
+          <section id="postDraftSummary" class="post-draft-summary" hidden aria-live="polite">
+            <div class="summary-heading"><div><span class="eyebrow">POST-DRAFT READ</span><h3>How to play this matchup</h3></div><span id="summaryEdge" class="summary-edge"></span></div>
+            <p id="summaryVerdict" class="summary-verdict"></p>
+            <div class="summary-grid">
+              <article><h4>Your win condition</h4><p id="summaryWinCondition"></p></article>
+              <article><h4>Counter priorities</h4><ul id="summaryCounters"></ul></article>
+              <article><h4>Enemy win condition</h4><p id="summaryEnemyPlan"></p></article>
+            </div>
+            <div class="phase-plan"><h4 id="summaryMapTitle"></h4><div id="summaryPhases" class="phase-cards"></div></div>
+            <p class="summary-disclaimer">This is a rules-based draft read, not a guaranteed win probability. Re-check lanes and builds in loading screen.</p>
+          </section>
+        </section>
+        <div class="composition-strip">
+          <div class="panel-heading"><h3>Team needs</h3><span id="scoreSummary" class="subtle">Waiting for picks</span></div>
+          <div id="compositionPills" class="pill-list"></div><button type="button" id="strategyPreview" class="strategy-preview" title="Open full strategy"></button>
+        </div>
+      </main>
+      <aside class="team-card enemies">
+        <div class="team-title"><h2>Enemy team</h2><span id="enemyPickCount">0/5</span></div>
+        <div class="slots-row" id="enemySlots"></div>
+        <p class="team-hint">Enemy lanes are possible assignments, not confirmed positions.</p>
+      </aside>
+    </div>
+  </section>
+  <section class="hero-selection-section" aria-label="Hero catalogue">
+    <div class="hero-selection-header">
+      <div><h2 id="resultsTitle">Hero selection</h2><p id="selectionTarget">Choose a hero to log the active slot.</p></div>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="pool-bar">
+      <div class="search-row">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search hero ( / )" aria-label="Search heroes"></label>
+        <label class="sort-label">Sort <select id="sortSelect"><option value="draft">Draft fit</option><option value="name">Name A–Z</option><option value="winRate">Win rate</option><option value="banRate">Ban rate</option><option value="pickRate">Pick rate</option><option value="tier">Tier</option></select></label>
+        <label class="check-label"><input type="checkbox" id="showUnavailable"> Show unavailable</label>
+        <button id="clearFiltersBtn" type="button">Clear filters</button>
+      </div>
+      <div class="filter-row"><span class="filter-label">Lane</span><div class="chips" id="laneChips">
+        <button class="chip active" data-kind="all" data-group="lane">All</button><button class="chip" data-kind="EXP" data-group="lane">EXP</button><button class="chip" data-kind="Mid" data-group="lane">Mid</button><button class="chip" data-kind="Gold" data-group="lane">Gold</button><button class="chip" data-kind="Jungle" data-group="lane">Jungle</button><button class="chip" data-kind="Roam" data-group="lane">Roam</button>
+      </div></div>
+      <div class="filter-row"><span class="filter-label">Role</span><div class="chips" id="roleChips">
+        <button class="chip active" data-kind="all" data-group="role">All</button><button class="chip" data-kind="Tank" data-group="role">Tank</button><button class="chip" data-kind="Fighter" data-group="role">Fighter</button><button class="chip" data-kind="Assassin" data-group="role">Assassin</button><button class="chip" data-kind="Mage" data-group="role">Mage</button><button class="chip" data-kind="Marksman" data-group="role">Marksman</button><button class="chip" data-kind="Support" data-group="role">Support</button>
+      </div></div>
+      <details class="extra-filters"><summary>Playstyle filters (lane-based heuristic)</summary><div class="chips">
+        <button class="chip" data-kind="aggressive" data-group="style">Aggressive</button><button class="chip" data-kind="passive" data-group="style">Passive</button><button class="chip" data-kind="damage" data-group="output">Damage</button><button class="chip" data-kind="sustain" data-group="output">Sustain</button>
+      </div></details>
+    </div>
+    <div class="compact-grid" id="grid" aria-label="Heroes"></div>
+  </section>
+  <footer>Draft fit is a heuristic, not win probability. Counters, synergy and strategy tags depend on the supplied hero catalogue and metadata. Draft rules and map variants are retained from your existing setup.</footer>
+</div>
+<div id="toastNotice" class="toast" role="status" hidden></div>
+</body>
+</html>

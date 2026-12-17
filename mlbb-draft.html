@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLBB Draft</title>
+<style>
+  :root {
+    --bg: #0b1019;
+    --panel: #131b2b;
+    --panel-2: #1a2438;
+    --border: #2a3850;
+    --text: #e6edf3;
+    --muted: #8b98a9;
+    --blue: #3b82f6;
+    --red: #ef4444;
+    --aggro: #ff5c5c;
+    --passive: #4dabf7;
+    --damage: #ffa94d;
+    --sustain: #51cf66;
+    --accent: #f0b429;
+    --good: #51cf66;
+    --bad: #ff6b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(1200px 600px at 50% -10%, #1a2744 0%, var(--bg) 60%);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 14px 14px 60px;
+  }
+  .wrap { max-width: 1460px; margin: 0 auto; }
+
+  .top-bar {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+    padding: 12px 16px; margin-bottom: 10px;
+  }
+  .brand h1 { margin: 0; font-size: 1.15rem; }
+  .brand h1 span { color: var(--accent); }
+  .brand p { margin: 2px 0 0; font-size: 0.76rem; color: var(--muted); }
+
+  .setup-bar {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+    padding: 10px 14px; margin-bottom: 10px;
+  }
+  .setup-item { display: flex; flex-direction: column; gap: 4px; }
+  .setup-item label { font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+  .setup-item select, .setup-item input {
+    background: var(--panel-2); border: 1px solid var(--border); color: var(--text);
+    border-radius: 9px; padding: 6px 9px; font-size: 0.8rem; outline: none;
+  }
+
+  .phase-banner {
+    display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+    background: linear-gradient(90deg, rgba(239,68,68,0.12), rgba(59,130,246,0.10));
+    border: 1px solid var(--border); border-radius: 14px;
+    padding: 10px 14px; margin-bottom: 10px;
+  }
+  .phase-badge {
+    font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 5px 12px; border-radius: 999px;
+  }
+  .phase-badge.banning { background: rgba(239,68,68,0.22); color: #fca5a5; border: 1px solid rgba(239,68,68,0.5); }
+  .phase-badge.picking { background: rgba(59,130,246,0.22); color: #93c5fd; border: 1px solid rgba(59,130,246,0.5); }
+  .phase-badge.complete { background: rgba(81,207,102,0.2); color: #8ce99a; border: 1px solid rgba(81,207,102,0.5); }
+  .phase-detail { font-size: 0.82rem; color: #cbd5e1; }
+  .phase-detail strong { color: var(--accent); }
+
+  .draft-board {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; padding: 10px; margin-bottom: 10px;
+  }
+  @media (max-width: 900px) { .draft-board { grid-template-columns: 1fr; } }
+
+  .team-card { background: var(--panel-2); border: 1px solid var(--border); border-radius: 12px; padding: 8px; }
+  .team-card.allies { border-top: 3px solid var(--blue); }
+  .team-card.enemies { border-top: 3px solid var(--red); }
+  .team-title { display: flex; justify-content: space-between; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; margin-bottom: 6px; }
+  .team-card.allies .team-title { color: #93c5fd; }
+  .team-card.enemies .team-title { color: #fca5a5; }
+
+  .slots-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
+  .pick-box {
+    background: #0f1624; border: 1px solid var(--border); border-radius: 9px;
+    padding: 5px 3px; text-align: center; cursor: pointer; position: relative;
+    min-height: 96px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px;
+  }
+  .pick-box.active-slot { border-color: var(--accent); background: rgba(240,180,41,0.12); box-shadow: 0 0 0 1px rgba(240,180,41,0.45) inset; }
+  .pick-box.you-slot { border-color: #b197fc; }
+  .avatar-wrap {
+    width: 36px; height: 36px; border-radius: 50%; overflow: hidden;
+    border: 2px solid #334155; background: #1e293b; display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .avatar-wrap img { width: 100%; height: 100%; object-fit: cover; }
+  .avatar-fallback { font-weight: 800; font-size: 0.72rem; color: #94a3b8; }
+  .pick-box .slot-name { font-size: 0.62rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .you-badge {
+    position: absolute; top: 2px; left: 2px; background: #b197fc; color: #0b1019;
+    font-size: 0.46rem; font-weight: 800; padding: 1px 3px; border-radius: 3px;
+  }
+  .clear-x { font-size: 0.52rem; color: #ff8787; cursor: pointer; }
+
+  .slot-lane-select {
+    width: 100%; margin-top: 3px; background: var(--panel); color: #7dd3fc;
+    border: 1px solid var(--border); border-radius: 5px; font-size: 0.54rem;
+    padding: 1px 2px; text-transform: uppercase; text-align: center; cursor: pointer; outline: none;
+  }
+  .slot-lane-select:hover { border-color: var(--accent); }
+
+  .enemy-lane-badge {
+    margin-top: 3px; font-size: 0.52rem; color: #fca5a5;
+    border: 1px solid rgba(239,68,68,0.25); border-radius: 5px;
+    padding: 1px 4px; background: rgba(239,68,68,0.08); text-transform: uppercase;
+  }
+
+  .ban-strip {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+    padding: 8px 12px; margin-bottom: 10px;
+  }
+  .ban-group { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+  .ban-label { font-size: 0.66rem; text-transform: uppercase; color: var(--muted); }
+  .ban-slot {
+    width: 30px; height: 30px; border-radius: 50%; border: 1px dashed rgba(239,68,68,0.5);
+    background: #0f1624; display: flex; align-items: center; justify-content: center;
+    font-size: 0.68rem; color: #fca5a5; cursor: pointer; overflow: hidden;
+  }
+  .ban-slot.filled { border-style: solid; border-color: #ef4444; }
+  .ban-slot img { width: 100%; height: 100%; object-fit: cover; }
+  .ban-slot.active { box-shadow: 0 0 0 2px var(--accent); }
+
+  .ban-add-btn {
+    background: transparent; border: 1px dashed rgba(239,68,68,0.45); color: #fca5a5;
+    border-radius: 999px; padding: 4px 10px; font-size: 0.7rem; cursor: pointer;
+  }
+  .ban-add-btn:hover { background: rgba(239,68,68,0.15); color: #fff; }
+  .ban-add-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+  .pool-bar {
+    display: flex; flex-direction: column; gap: 8px;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+    padding: 10px 12px; margin-bottom: 10px;
+  }
+  .filter-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .filter-label { font-size: 0.66rem; text-transform: uppercase; color: var(--muted); width: 50px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip {
+    border: 1px solid var(--border); background: var(--panel-2); color: var(--muted);
+    border-radius: 999px; padding: 3px 9px; font-size: 0.7rem; cursor: pointer; user-select: none;
+  }
+  .chip:hover { color: var(--text); }
+  .chip.active { color: #0b1019; font-weight: 700; border-color: transparent; background: var(--accent); }
+  .chip.active[data-kind="aggressive"] { background: var(--aggro); }
+  .chip.active[data-kind="passive"] { background: var(--passive); }
+  .chip.active[data-kind="damage"] { background: var(--damage); }
+  .chip.active[data-kind="sustain"] { background: var(--sustain); }
+
+  .compact-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); gap: 6px;
+  }
+  .hero-mini {
+    background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px;
+    padding: 6px 4px; text-align: center; cursor: pointer; position: relative;
+  }
+  .hero-mini:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .hero-mini.top-counter { border-color: var(--good); box-shadow: 0 0 0 1px rgba(81,207,102,0.35) inset; }
+  .hero-mini .avatar-wrap { width: 42px; height: 42px; margin: 0 auto 3px; }
+  .hero-mini .mini-name { font-size: 0.68rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hero-mini .mini-role { font-size: 0.54rem; color: var(--muted); text-transform: uppercase; }
+  .mini-badges { display: flex; justify-content: center; gap: 2px; margin-top: 2px; flex-wrap: wrap; }
+  .mini-badge { font-size: 0.5rem; padding: 1px 3px; border-radius: 4px; font-weight: 700; }
+  .mini-badge.counter { background: rgba(81,207,102,0.22); color: #8ce99a; }
+  .mini-badge.wr { background: rgba(240,180,41,0.2); color: #f5d27a; }
+  .mini-badge.ban { background: rgba(239,68,68,0.22); color: #fca5a5; }
+  .mini-badge.tier { background: rgba(177,151,252,0.25); color: #d0bfff; }
+
+  .dash-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+  @media (max-width: 960px) { .dash-grid { grid-template-columns: 1fr; } }
+  .card-box { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+  .card-box h3 { margin: 0 0 10px; font-size: 0.78rem; text-transform: uppercase; color: var(--muted); }
+  .score-row { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .score-circle {
+    width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 1.1rem; border: 4px solid var(--border);
+  }
+  .score-circle.good { border-color: var(--good); color: var(--good); }
+  .score-circle.even { border-color: var(--accent); color: var(--accent); }
+  .score-circle.bad { border-color: var(--bad); color: var(--bad); }
+  .pill-list { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .pill { font-size: 0.7rem; padding: 3px 8px; border-radius: 999px; background: var(--panel-2); border: 1px solid var(--border); color: var(--muted); }
+  .pill.warn { background: rgba(240,180,41,0.12); border-color: rgba(240,180,41,0.35); color: #f5d27a; }
+  .pill.good { background: rgba(81,207,102,0.14); border-color: rgba(81,207,102,0.35); color: #8ce99a; }
+  .pill.danger { background: rgba(239,68,68,0.15); border-color: rgba(239,68,68,0.4); color: #fca5a5; }
+  .tips-list { margin: 0; padding-left: 18px; font-size: 0.8rem; line-height: 1.5; color: #cbd5e1; }
+  .tips-list li { margin-bottom: 5px; }
+  .count { color: var(--muted); font-size: 0.76rem; }
+
+  .rec-card {
+    background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px;
+    padding: 8px 10px; display: flex; flex-direction: column; gap: 5px;
+  }
+  .rec-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .rec-left { display: flex; align-items: center; gap: 8px; }
+  .rec-score { font-weight: 800; color: var(--accent); font-size: 0.9rem; }
+  .rec-bars { display: flex; align-items: center; gap: 10px; font-size: 0.64rem; color: var(--muted); }
+  .bar-wrap { flex: 1; height: 5px; background: #0f1624; border-radius: 99px; overflow: hidden; border: 1px solid var(--border); }
+  .bar-fill { height: 100%; background: var(--blue); }
+  .bar-fill.team { background: var(--good); }
+  .rec-reasons { display: flex; flex-wrap: wrap; gap: 4px; }
+  .reason-tag { font-size: 0.62rem; padding: 2px 6px; border-radius: 5px; background: rgba(81,207,102,0.16); color: #8ce99a; }
+
+  .pick-info-card {
+    background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px;
+    padding: 8px 10px; margin-top: 6px; font-size: 0.76rem; line-height: 1.4;
+  }
+  .pick-info-card strong { color: #fff; }
+  .pick-info-meta { display: flex; gap: 8px; flex-wrap: wrap; color: var(--muted); font-size: 0.7rem; margin-top: 3px; }
+
+  .skip-ban-btn {
+    background: rgba(240,180,41,0.16); border: 1px solid rgba(240,180,41,0.5);
+    color: #f5d27a; border-radius: 999px; padding: 5px 12px; font-size: 0.74rem;
+    font-weight: 700; cursor: pointer;
+  }
+  .skip-ban-btn:hover { background: rgba(240,180,41,0.28); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-bar">
+    <div class="brand">
+      <h1>MLBB <span>Ranked Draft Helper</span></h1>
+      <p>Ban → Pick flow with MLBB 1-2-2-2-2-1 snake draft order · Ally lanes selectable · Enemy roles auto-detected.</p>
+    </div>
+  </div>
+
+  <div class="setup-bar">
+    <div class="setup-item">
+      <label for="rankSelect">Rank (Ban Slots)</label>
+      <select id="rankSelect">
+        <option value="3">Epic / Legend (3 bans / team)</option>
+        <option value="4" selected>Mythic / Honor (4 bans / team)</option>
+        <option value="5">Mythical Glory / Immortal (5 bans / team)</option>
+      </select>
+    </div>
+    <div class="setup-item">
+      <label for="sideSelect">Draft Side (First Pick)</label>
+      <select id="sideSelect">
+        <option value="blue" selected>Blue — Allies First Pick (We pick 1st & 9th)</option>
+        <option value="red">Red — Enemies First Pick (We get Last Pick)</option>
+      </select>
+    </div>
+    <div class="setup-item">
+      <label for="preLaneSelect">Your Lane</label>
+      <select id="preLaneSelect">
+        <option value="all">All Lanes</option>
+        <option value="EXP">EXP Lane</option>
+        <option value="Mid">Mid Lane</option>
+        <option value="Gold">Gold Lane</option>
+        <option value="Jungle">Jungle</option>
+        <option value="Roam">Roam</option>
+      </select>
+    </div>
+    <div class="setup-item">
+      <label for="preRoleSelect">Your Hero Role</label>
+      <select id="preRoleSelect">
+        <option value="all">All Roles</option>
+        <option value="Tank">Tank</option>
+        <option value="Fighter">Fighter</option>
+        <option value="Assassin">Assassin</option>
+        <option value="Mage">Mage</option>
+        <option value="Marksman">Marksman</option>
+        <option value="Support">Support</option>
+      </select>
+    </div>
+    <div class="setup-item">
+      <label for="mapSelect">Map Variant</label>
+      <select id="mapSelect">
+        <option value="broken_walls">Broken Walls</option>
+        <option value="dangerous_grass">Dangerous Grass</option>
+        <option value="flying_cloud">Flying Cloud</option>
+        <option value="expanding_rivers">Expanding Rivers</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="phase-banner" id="phaseBanner">
+    <div class="phase-badge banning" id="phaseBadge">BANNING</div>
+    <div class="phase-detail" id="phaseDetail">Click a hero below to ban for <strong>ALLY BAN 1</strong>.</div>
+    <button class="skip-ban-btn" id="skipBanBtn" style="display:none;">Skip Ban →</button>
+  </div>
+
+  <div class="draft-board">
+    <div class="team-card allies">
+      <div class="team-title"><span>Your Team (Allies)</span><span style="font-weight:400;color:var(--muted);text-transform:none;">Double-click for YOU · Assign lanes</span></div>
+      <div class="slots-row" id="allySlots"></div>
+    </div>
+    <div class="team-card enemies">
+      <div class="team-title"><span>Enemy Team</span><span style="font-weight:400;color:var(--muted);text-transform:none;">Lanes auto-detected from hero data</span></div>
+      <div class="slots-row" id="enemySlots"></div>
+    </div>
+  </div>
+
+  <div class="ban-strip">
+    <div class="ban-group">
+      <span class="ban-label">Ally Bans:</span>
+      <div id="allyBanSlots" style="display:flex;gap:5px;"></div>
+    </div>
+    <div class="ban-group">
+      <span class="ban-label">Enemy Bans:</span>
+      <div id="enemyBanSlots" style="display:flex;gap:5px;"></div>
+    </div>
+  </div>
+
+  <div class="pool-bar">
+    <div class="filter-row">
+      <span class="filter-label">Hero Role:</span>
+      <div class="chips" id="roleChips">
+        <span class="chip active" data-kind="all" data-group="role">All</span>
+        <span class="chip" data-kind="Tank" data-group="role">Tank</span>
+        <span class="chip" data-kind="Fighter" data-group="role">Fighter</span>
+        <span class="chip" data-kind="Assassin" data-group="role">Assassin</span>
+        <span class="chip" data-kind="Mage" data-group="role">Mage</span>
+        <span class="chip" data-kind="Marksman" data-group="role">Marksman</span>
+        <span class="chip" data-kind="Support" data-group="role">Support</span>
+      </div>
+    </div>
+    <div class="filter-row">
+      <span class="filter-label">Lane:</span>
+      <div class="chips" id="laneChips">
+        <span class="chip active" data-kind="all" data-group="lane">All</span>
+        <span class="chip" data-kind="EXP" data-group="lane">EXP</span>
+        <span class="chip" data-kind="Mid" data-group="lane">Mid</span>
+        <span class="chip" data-kind="Gold" data-group="lane">Gold</span>
+        <span class="chip" data-kind="Jungle" data-group="lane">Jungle</span>
+        <span class="chip" data-kind="Roam" data-group="lane">Roam</span>
+      </div>
+    </div>
+    <div class="filter-row">
+      <span class="filter-label">Playstyle:</span>
+      <div class="chips">
+        <span class="chip" data-kind="aggressive" data-group="style">Aggressive</span>
+        <span class="chip" data-kind="passive" data-group="style">Passive</span>
+        <span class="chip" data-kind="damage" data-group="output">Damage</span>
+        <span class="chip" data-kind="sustain" data-group="output">Sustain</span>
+      </div>
+      <input id="searchInput" class="setup-item" style="padding:4px 8px;font-size:0.74rem;min-width:130px;" type="search" placeholder="Search hero..." />
+      <button class="ban-add-btn" id="undoBtn" title="Undo (Ctrl+Z)">↶ Undo</button>
+      <button class="ban-add-btn" id="redoBtn" title="Redo (Ctrl+Y)">↷ Redo</button>
+      <button class="ban-add-btn" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <div class="dash-grid">
+    <div class="card-box">
+      <h3 id="recTitle">Top Recommended Picks</h3>
+      <div class="score-row">
+        <div class="score-circle even" id="scoreCircle">--</div>
+        <div id="scoreSummary" style="font-size:0.8rem;color:#cbd5e1;">Log picks to update score.</div>
+      </div>
+      <div class="pill-list" id="compositionPills"></div>
+      <div id="recList" style="display:flex;flex-direction:column;gap:6px;font-size:0.78rem;margin-top:8px;"></div>
+    </div>
+
+    <div class="card-box">
+      <h3>Map & In-Game Strategy (How to Support Your Team)</h3>
+      <ul class="tips-list" id="strategyTips"></ul>
+      <h3 style="margin-top:12px;">Enemy Threats & Pick Info</h3>
+      <div class="pill-list" id="enemyThreats"></div>
+      <h3 style="margin-top:12px;">Current Picks Info</h3>
+      <div id="picksInfo" style="display:flex;flex-direction:column;gap:4px;"></div>
+    </div>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;margin:4px 2px 6px;">
+    <h2 style="margin:0;font-size:0.88rem;" id="resultsTitle">Select Hero (Auto-fills active slot)</h2>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="compact-grid" id="grid"></div>
+</div>
+
+<script>
+const LANES = ["EXP", "Mid", "Gold", "Jungle", "Roam"];
+
+let HEROES = [];
+let HERO_BY_ID = {};
+let META_STATS = {};
+let META_INFO = { updated: null, source: "MLBBDex" };
+
+let draft = {
+  allies: Array(5).fill(null),
+  enemies: Array(5).fill(null),
+  allyLanes: ["EXP", "Mid", "Gold", "Jungle", "Roam"],
+  allyBans: Array(4).fill(null),
+  enemyBans: Array(4).fill(null),
+  youIndex: 0,
+  stepIndex: 0
+};
+
+let draftSequence = [];
+let historyStack = [];
+let redoStack = [];
+
+let toastTimer = null;
+function showToast(msg) {
+  let el = document.getElementById("toastNotice");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "toastNotice";
+    el.style.cssText = "position:fixed;bottom:20px;right:20px;z-index:999;background:#1f2937;border:1px solid #f0b429;color:#f5d27a;padding:10px 14px;border-radius:10px;font-size:0.82rem;box-shadow:0 6px 20px rgba(0,0,0,0.45);transition:opacity .2s ease;opacity:0;pointer-events:none;";
+    document.body.appendChild(el);
+  }
+  el.textContent = msg;
+  el.style.opacity = "1";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { el.style.opacity = "0"; }, 2200);
+}
+
+function cloneDraft(d) { return JSON.parse(JSON.stringify(d)); }
+
+function pushHistory() {
+  historyStack.push(cloneDraft(draft));
+  if (historyStack.length > 50) historyStack.shift();
+  redoStack = [];
+  updateUndoRedoButtons();
+}
+
+function undoDraft() {
+  if (!historyStack.length) return;
+  redoStack.push(cloneDraft(draft));
+  draft = historyStack.pop();
+  renderBoard();
+  render();
+  updateUndoRedoButtons();
+}
+
+function redoDraft() {
+  if (!redoStack.length) return;
+  historyStack.push(cloneDraft(draft));
+  draft = redoStack.pop();
+  renderBoard();
+  render();
+  updateUndoRedoButtons();
+}
+
+function updateUndoRedoButtons() {
+  const undoBtn = document.getElementById("undoBtn");
+  const redoBtn = document.getElementById("redoBtn");
+  if (!undoBtn || !redoBtn) return;
+  undoBtn.disabled = !historyStack.length;
+  redoBtn.disabled = !redoStack.length;
+  undoBtn.style.opacity = historyStack.length ? "1" : "0.4";
+  redoBtn.style.opacity = redoStack.length ? "1" : "0.4";
+}
+
+let filterState = { role: "all", lane: "all", style: null, output: null, search: "" };
+
+const MAP_GUIDES = {
+  broken_walls: {
+    name: "Broken Walls",
+    tips: [
+      "Use broken wall gaps to flank without river bush.",
+      "Ward wall breaches—enemies rotate faster."
+    ]
+  },
+  dangerous_grass: {
+    name: "Dangerous Grass",
+    tips: [
+      "Never face-check tall grass alone—use AoE or roam vision.",
+      "Roam clears bush before marksman enters."
+    ]
+  },
+  flying_cloud: {
+    name: "Flying Cloud",
+    tips: [
+      "Clear mid wave early—enemy roam collapses side lanes fast.",
+      "Group before Turtle/Lord; isolated lanes get punished."
+    ]
+  },
+  expanding_rivers: {
+    name: "Expanding Rivers",
+    tips: [
+      "Wide river favors poke/AoE mages—hold entrance with tank.",
+      "Don't chase into wide river—enemies kite and turn."
+    ]
+  }
+};
+
+const ROLE_TIPS = {
+  EXP: "Hold wave, crash then rotate Turtle/Lord; dive/zone backline in fights.",
+  Jungle: "Clear fast, contest Turtle/Lord before enemy jungle; gank Gold/Mid early.",
+  Mid: "Push mid first to rotate to river; stay behind frontline, AoE choke points.",
+  Gold: "Farm safely until core items; stay behind frontline, focus nearest target.",
+  Roam: "River vision before objectives; peel for Gold/Mid; build anti-heal as needed."
+};
+
+const LANE_MAP = { "Exp Lane": "EXP", "Mid Lane": "Mid", "Gold Lane": "Gold", "Jungle": "Jungle", "Roam": "Roam" };
+const ROLE_MAP = { tank: "Tank", fighter: "Fighter", assassin: "Assassin", mage: "Mage", marksman: "Marksman", support: "Support" };
+
+const normName = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+function normalizeHero(record, index) {
+  const d = record.data || {};
+  const h = (d.hero && d.hero.data) || d.hero || {};
+  const name = h.name || `Hero ${index + 1}`;
+  const heroId = d.hero_id || index;
+
+  const lanes = (h.roadsort || []).map(r => LANE_MAP[r?.data?.road_sort_title]).filter(Boolean);
+  const roles = (h.sortid || []).map(s => ROLE_MAP[s?.data?.sort_title?.toLowerCase()]).filter(Boolean);
+
+  const metaLane = META_STATS[name]?.lane;
+  const metaLaneMapped = LANE_MAP[metaLane] || metaLane;
+  if (metaLaneMapped && LANES.includes(metaLaneMapped)) lanes.push(metaLaneMapped);
+
+  const uniqueLanes = [...new Set(lanes)];
+  const uniqueRoles = [...new Set(roles)];
+
+  const lane = uniqueLanes[0] || "Roam";
+  const role = uniqueRoles[0] || "Fighter";
+
+  let style = "passive", output = "damage";
+  if (lane === "Jungle" || lane === "Gold") { style = "aggressive"; output = "damage"; }
+  else if (lane === "EXP") { style = "aggressive"; output = "sustain"; }
+  else if (lane === "Roam") { style = "passive"; output = "sustain"; }
+  else if (lane === "Mid") { style = "passive"; output = "damage"; }
+
+  const safe = style === "aggressive" && output === "sustain";
+
+  const rel = d.relation || {};
+  const strong = (rel.strong?.target_hero_id || []).filter(id => id);
+  const weak = (rel.weak?.target_hero_id || []).filter(id => id);
+  const assist = (rel.assist?.target_hero_id || []).filter(id => id);
+  const stats = META_STATS[name] || null;
+
+  return {
+    id: heroId, name, head: h.head || h.smallmap || "",
+    lane, laneList: uniqueLanes, role, roleList: uniqueRoles,
+    style, output, safe,
+    note: `${role} · ${uniqueLanes.join("/")}`,
+    strong, weak, assist, stats
+  };
+}
+
+function avatarHtml(hero) {
+  if (!hero) return `<span class="avatar-fallback">?</span>`;
+  const initials = hero.name.slice(0, 2).toUpperCase();
+  return hero.head
+    ? `<img src="${hero.head}" alt="${hero.name}" onerror="this.style.display='none';this.parentElement.innerHTML='<span class=&quot;avatar-fallback&quot;>${initials}</span>'" />`
+    : `<span class="avatar-fallback">${initials}</span>`;
+}
+
+async function loadMetaStats() {
+  try {
+    const res = await fetch("js/meta.json");
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const json = await res.json();
+    const raw = json.heroes || {};
+    META_STATS = {};
+    for (const [k, v] of Object.entries(raw)) {
+      META_STATS[k] = v;
+      META_STATS[normName(k)] = v;
+    }
+    META_INFO = { updated: json.updated || null, source: json.source || "MLBBDex" };
+  } catch (err) {
+    META_STATS = {};
+  }
+}
+
+async function loadHeroes() {
+  await loadMetaStats();
+  try {
+    const res = await fetch("js/heroes.json");
+    const json = await res.json();
+    const records = json?.data?.records || [];
+    HEROES = records.map(normalizeHero);
+    HERO_BY_ID = {};
+    HEROES.forEach(h => HERO_BY_ID[h.id] = h);
+  } catch (err) { console.warn(err); }
+  buildDraftSequence();
+  initBanSlots();
+  renderBoard();
+  render();
+  updateUndoRedoButtons();
+}
+
+function buildDraftSequence() {
+  const banCount = parseInt(document.getElementById("rankSelect").value, 10) || 4;
+  const seq = [];
+
+  for (let i = 0; i < banCount; i++) {
+    seq.push({ type: "ban", side: "allies", index: i });
+    seq.push({ type: "ban", side: "enemies", index: i });
+  }
+
+  const ourSide = document.getElementById("sideSelect")?.value || "blue";
+  const firstSide = ourSide === "blue" ? "allies" : "enemies";
+  const secondSide = ourSide === "blue" ? "enemies" : "allies";
+
+  const pickOrder = [
+    { side: firstSide,  index: 0 },
+    { side: secondSide, index: 0 },
+    { side: secondSide, index: 1 },
+    { side: firstSide,  index: 1 },
+    { side: firstSide,  index: 2 },
+    { side: secondSide, index: 2 },
+    { side: secondSide, index: 3 },
+    { side: firstSide,  index: 3 },
+    { side: firstSide,  index: 4 },
+    { side: secondSide, index: 4 }
+  ];
+
+  pickOrder.forEach(p => seq.push({ type: "pick", ...p }));
+
+  draftSequence = seq;
+  if (draft.stepIndex >= draftSequence.length) draft.stepIndex = draftSequence.length;
+}
+
+function getCurrentStep() {
+  return draft.stepIndex < draftSequence.length ? draftSequence[draft.stepIndex] : null;
+}
+
+function initBanSlots() {
+  const count = parseInt(document.getElementById("rankSelect").value, 10) || 4;
+  draft.allyBans = Array(count).fill(null);
+  draft.enemyBans = Array(count).fill(null);
+}
+
+function renderPhaseBanner() {
+  const badge = document.getElementById("phaseBadge");
+  const detail = document.getElementById("phaseDetail");
+  const skipBtn = document.getElementById("skipBanBtn");
+  const step = getCurrentStep();
+
+  if (!step) {
+    badge.className = "phase-badge complete";
+    badge.textContent = "DRAFT LOCKED";
+    detail.innerHTML = "All bans and picks are logged.";
+    skipBtn.style.display = "none";
+    return;
+  }
+
+  if (step.type === "ban") {
+    badge.className = "phase-badge banning";
+    badge.textContent = "BANNING PHASE";
+    const sideName = step.side === "allies" ? "ALLY" : "ENEMY";
+    detail.innerHTML = `Ban for <strong>${sideName} BAN ${step.index + 1}</strong> or skip.`;
+    skipBtn.style.display = "inline-block";
+  } else {
+    badge.className = "phase-badge picking";
+    badge.textContent = "PICKING PHASE";
+    const sideName = step.side === "allies" ? "ALLY" : "ENEMY";
+    const pickStepNumber = draftSequence.slice(0, draft.stepIndex + 1).filter(s => s.type === "pick").length;
+    let label = `${sideName} PICK ${step.index + 1} (Pick #${pickStepNumber})`;
+    if (pickStepNumber === 1) label += " — First Pick";
+    if (pickStepNumber === 10) label += " — Last Pick";
+    detail.innerHTML = `Lock <strong>${label}</strong>.`;
+    skipBtn.style.display = "none";
+  }
+}
+
+function laneSelectHtml(index, currentLane) {
+  const opts = LANES.map(l => `<option value="${l}" ${l === currentLane ? "selected" : ""}>${l}</option>`).join("");
+  return `<select class="slot-lane-select" data-side="allies" data-index="${index}">${opts}</select>`;
+}
+
+function setAllyLaneWithSwap(slotIndex, newLane) {
+  if (!newLane || !LANES.includes(newLane)) return;
+  const oldLane = draft.allyLanes[slotIndex];
+  if (oldLane === newLane) return;
+
+  const otherIndex = draft.allyLanes.findIndex((l, i) => i !== slotIndex && l === newLane);
+  if (otherIndex !== -1) draft.allyLanes[otherIndex] = oldLane;
+  draft.allyLanes[slotIndex] = newLane;
+
+  const preLaneSelect = document.getElementById("preLaneSelect");
+  if (preLaneSelect && slotIndex === draft.youIndex) {
+    preLaneSelect.value = newLane;
+    filterState.lane = newLane;
+    syncChips();
+  }
+}
+
+function renderBoard() {
+  renderPhaseBanner();
+
+  const allyEl = document.getElementById("allySlots");
+  const enemyEl = document.getElementById("enemySlots");
+  allyEl.innerHTML = ""; enemyEl.innerHTML = "";
+
+  const current = getCurrentStep();
+
+  draft.allies.forEach((heroId, i) => {
+    const hero = heroId ? HERO_BY_ID[heroId] : null;
+    const isActive = current && current.type === "pick" && current.side === "allies" && current.index === i;
+    const isYou = draft.youIndex === i;
+    const slotLane = draft.allyLanes[i] || "EXP";
+    const box = document.createElement("div");
+    box.className = "pick-box" + (isActive ? " active-slot" : "") + (isYou ? " you-slot" : "");
+    box.innerHTML = `
+      ${isYou ? '<span class="you-badge">YOU</span>' : ""}
+      <div class="avatar-wrap">${hero ? avatarHtml(hero) : '<span class="qmark">?</span>'}</div>
+      <div class="slot-name">${hero ? hero.name : "Ally " + (i + 1)}</div>
+      ${hero ? `<div class="clear-x" data-clear="allies-${i}">✕ clear</div>` : ""}
+      ${laneSelectHtml(i, slotLane)}
+    `;
+    box.onclick = (e) => {
+      if (e.target.tagName === "SELECT") return;
+      if (e.target.dataset.clear) { pushHistory(); draft.allies[i] = null; renderBoard(); render(); return; }
+      const targetIdx = draftSequence.findIndex(s => s.type === "pick" && s.side === "allies" && s.index === i);
+      if (targetIdx !== -1) { draft.stepIndex = targetIdx; renderBoard(); }
+    };
+    box.ondblclick = (e) => {
+      if (e.target.tagName === "SELECT") return;
+      pushHistory();
+      draft.youIndex = i;
+      const preLaneSelect = document.getElementById("preLaneSelect");
+      if (preLaneSelect) {
+        preLaneSelect.value = draft.allyLanes[i] || "all";
+        filterState.lane = draft.allyLanes[i] || "all";
+        syncChips();
+      }
+      renderBoard();
+      updateAnalysis();
+      render();
+    };
+    allyEl.appendChild(box);
+  });
+
+  draft.enemies.forEach((heroId, i) => {
+    const hero = heroId ? HERO_BY_ID[heroId] : null;
+    const isActive = current && current.type === "pick" && current.side === "enemies" && current.index === i;
+    const box = document.createElement("div");
+    box.className = "pick-box" + (isActive ? " active-slot" : "");
+    const laneLabel = hero ? (hero.laneList?.length ? hero.laneList.join("/") : hero.lane) : "No pick";
+    box.innerHTML = `
+      <div class="avatar-wrap">${hero ? avatarHtml(hero) : '<span class="qmark">?</span>'}</div>
+      <div class="slot-name">${hero ? hero.name : "Enemy " + (i + 1)}</div>
+      ${hero ? `<div class="clear-x" data-clear="enemies-${i}">✕ clear</div>` : ""}
+      <div class="enemy-lane-badge">${laneLabel}</div>
+    `;
+    box.onclick = (e) => {
+      if (e.target.dataset.clear) { pushHistory(); draft.enemies[i] = null; renderBoard(); render(); return; }
+      const targetIdx = draftSequence.findIndex(s => s.type === "pick" && s.side === "enemies" && s.index === i);
+      if (targetIdx !== -1) { draft.stepIndex = targetIdx; renderBoard(); }
+    };
+    enemyEl.appendChild(box);
+  });
+
+  document.querySelectorAll(".slot-lane-select").forEach(sel => {
+    sel.onchange = (e) => {
+      e.stopPropagation();
+      pushHistory();
+      const idx = parseInt(sel.dataset.index, 10);
+      setAllyLaneWithSwap(idx, sel.value);
+      renderBoard();
+      updateAnalysis();
+      render();
+    };
+  });
+
+  const allyBanEl = document.getElementById("allyBanSlots");
+  const enemyBanEl = document.getElementById("enemyBanSlots");
+  allyBanEl.innerHTML = ""; enemyBanEl.innerHTML = "";
+
+  draft.allyBans.forEach((id, i) => {
+    const h = id ? HERO_BY_ID[id] : null;
+    const isActive = current && current.type === "ban" && current.side === "allies" && current.index === i;
+    const slot = document.createElement("div");
+    slot.className = "ban-slot" + (h ? " filled" : "") + (isActive ? " active" : "");
+    slot.innerHTML = h ? avatarHtml(h) : "🚫";
+    slot.onclick = () => {
+      const targetIdx = draftSequence.findIndex(s => s.type === "ban" && s.side === "allies" && s.index === i);
+      if (targetIdx !== -1) { draft.stepIndex = targetIdx; renderBoard(); }
+    };
+    allyBanEl.appendChild(slot);
+  });
+
+  draft.enemyBans.forEach((id, i) => {
+    const h = id ? HERO_BY_ID[id] : null;
+    const isActive = current && current.type === "ban" && current.side === "enemies" && current.index === i;
+    const slot = document.createElement("div");
+    slot.className = "ban-slot" + (h ? " filled" : "") + (isActive ? " active" : "");
+    slot.innerHTML = h ? avatarHtml(h) : "🚫";
+    slot.onclick = () => {
+      const targetIdx = draftSequence.findIndex(s => s.type === "ban" && s.side === "enemies" && s.index === i);
+      if (targetIdx !== -1) { draft.stepIndex = targetIdx; renderBoard(); }
+    };
+    enemyBanEl.appendChild(slot);
+  });
+
+  updateAnalysis();
+}
+
+function getAllBannedIds() {
+  return [...new Set([...draft.allyBans, ...draft.enemyBans].filter(Boolean))];
+}
+function isUnavailableForPick(id) {
+  return draft.allies.includes(id) || draft.enemies.includes(id) || getAllBannedIds().includes(id);
+}
+
+function handleHeroClick(hero) {
+  const step = getCurrentStep();
+  if (!step) return;
+
+  if (step.type === "ban") {
+    const ownBans = step.side === "allies" ? draft.allyBans : draft.enemyBans;
+    if (ownBans.includes(hero.id)) {
+      showToast(`${hero.name} is already banned by your team.`);
+      return;
+    }
+    pushHistory();
+    ownBans[step.index] = hero.id;
+  } else {
+    if (isUnavailableForPick(hero.id)) {
+      showToast(`${hero.name} is banned or already picked.`);
+      return;
+    }
+    pushHistory();
+    if (step.side === "allies") {
+      draft.allies[step.index] = hero.id;
+      if (hero.lane) setAllyLaneWithSwap(step.index, hero.lane);
+    } else {
+      draft.enemies[step.index] = hero.id;
+    }
+  }
+
+  draft.stepIndex++;
+  renderBoard();
+  render();
+}
+
+function skipCurrentBan() {
+  const step = getCurrentStep();
+  if (!step || step.type !== "ban") return;
+  pushHistory();
+  const arr = step.side === "allies" ? draft.allyBans : draft.enemyBans;
+  arr[step.index] = null;
+  draft.stepIndex++;
+  renderBoard();
+  render();
+}
+
+function getPickTimingInfo() {
+  const myLane = draft.allyLanes[draft.youIndex] || "EXP";
+  const pickSteps = draftSequence.filter(s => s.type === "pick");
+  const myPickStepIdx = pickSteps.findIndex(s => s.side === "allies" && s.index === draft.youIndex);
+
+  const currentStep = getCurrentStep();
+  const currentPickNum = currentStep && currentStep.type === "pick"
+    ? draftSequence.slice(0, draft.stepIndex + 1).filter(s => s.type === "pick").length
+    : 0;
+
+  const isFirstPick = myPickStepIdx === 0;
+
+  const enemyLaneHeroes = draft.enemies
+    .map(id => id ? HERO_BY_ID[id] : null)
+    .filter(h => h && (h.laneList || [h.lane]).includes(myLane));
+
+  const enemyLanePicked = enemyLaneHeroes.length > 0;
+
+  const enemyPickStepIdx = pickSteps.findIndex(s =>
+    s.side === "enemies" &&
+    draft.enemies[s.index] &&
+    (HERO_BY_ID[draft.enemies[s.index]]?.laneList || []).includes(myLane)
+  );
+
+  const pickingBeforeLaneEnemy = myPickStepIdx !== -1 && enemyPickStepIdx !== -1 && myPickStepIdx < enemyPickStepIdx;
+
+  return {
+    isFirstPick,
+    myPickStepIdx,
+    currentPickNum,
+    enemyLanePicked,
+    enemyLaneHeroes,
+    pickingBeforeLaneEnemy,
+    myLane
+  };
+}
+
+function updateAnalysis() {
+  const allyHeroes = draft.allies.map(id => HERO_BY_ID[id]).filter(Boolean);
+  const enemyHeroes = draft.enemies.map(id => HERO_BY_ID[id]).filter(Boolean);
+  const allyLaneSet = new Set(draft.allyLanes.filter((_, i) => draft.allies[i]));
+  const enemyIds = enemyHeroes.map(h => h.id);
+
+  const checks = [];
+  LANES.forEach(l => {
+    if (!allyLaneSet.has(l) && allyHeroes.length < 5) checks.push({ label: `Need ${l}`, warn: true });
+  });
+  if (allyHeroes.length === 5 && checks.length === 0) checks.push({ label: "Balanced 5-lane composition", good: true });
+
+  document.getElementById("compositionPills").innerHTML = checks.length
+    ? checks.map(c => `<span class="pill ${c.warn ? "warn" : "good"}">${c.label}</span>`).join("")
+    : `<span class="pill">Log ally picks to see lane needs</span>`;
+
+  let score = 50;
+  const allyCounterScore = allyHeroes.reduce((sum, h) => sum + h.strong.filter(id => enemyIds.includes(id)).length * 8, 0);
+  const enemyCounterScore = enemyHeroes.reduce((sum, h) => sum + h.strong.filter(id => draft.allies.includes(id)).length * 8, 0);
+  score += allyCounterScore - enemyCounterScore + Math.min(allyLaneSet.size * 6, 30) - Math.min((5 - allyLaneSet.size) * 5, 25);
+  score = Math.max(5, Math.min(95, Math.round(score)));
+
+  const sc = document.getElementById("scoreCircle");
+  sc.textContent = `${score}%`;
+  sc.className = "score-circle " + (score >= 60 ? "good" : score >= 45 ? "even" : "bad");
+  document.getElementById("scoreSummary").innerHTML =
+    `<strong>${score >= 60 ? "Favourable" : score >= 45 ? "Even" : "Tough"}</strong> — Counter edge +${allyCounterScore}/-${enemyCounterScore}. Lanes covered: ${allyLaneSet.size}/5.`;
+
+  const currentStep = getCurrentStep();
+  const recTitleEl = document.getElementById("recTitle");
+  if (currentStep && currentStep.type === "ban") {
+    recTitleEl.textContent = "Top Priority Bans (High Ban% / Tier)";
+  } else if (currentStep && currentStep.type === "pick") {
+    recTitleEl.textContent = "Top Recommended Picks (Live)";
+  } else {
+    recTitleEl.textContent = "Top Recommended Picks";
+  }
+
+  const isBanPhase = currentStep && currentStep.type === "ban";
+  const ownBanList = isBanPhase
+    ? (currentStep.side === "allies" ? draft.allyBans : draft.enemyBans)
+    : [];
+
+  const myLane = draft.allyLanes[draft.youIndex] || "EXP";
+  const activeLaneFilter = filterState.lane !== "all" ? filterState.lane : (document.getElementById("preLaneSelect").value !== "all" ? document.getElementById("preLaneSelect").value : myLane);
+
+  const candidates = HEROES.filter(h => {
+    if (draft.allies.includes(h.id) || draft.enemies.includes(h.id)) return false;
+    if (isBanPhase) {
+      if (ownBanList.includes(h.id)) return false;
+    } else {
+      if (getAllBannedIds().includes(h.id)) return false;
+    }
+    return true;
+  });
+
+  const tierBonus = { S: 12, A: 8, B: 4, C: 0, D: -4 };
+  const timing = getPickTimingInfo();
+
+  const scored = candidates.map(h => {
+    const counterIds = enemyIds.filter(id => h.strong.includes(id));
+    let s = counterIds.length * 25;
+
+    const fillsMissingLane = (h.laneList || [h.lane]).some(l => !allyLaneSet.has(l));
+    if (fillsMissingLane) s += 18;
+
+    // Strong lane fit bonus so Gold selections actually surface Gold heroes
+    const fitsActiveLane = !isBanPhase && (h.laneList || [h.lane]).includes(activeLaneFilter);
+    if (fitsActiveLane) s += 35;
+    else if (!isBanPhase) s -= 20;
+
+    if (h.safe) s += 4;
+    if (h.stats?.winRate) s += (h.stats.winRate - 50) * 2;
+    if (h.stats?.tier && tierBonus[h.stats.tier] != null) s += tierBonus[h.stats.tier];
+
+    if (currentStep && currentStep.type === "ban") {
+      s = (h.stats?.banRate || 0) * 0.6 + (h.stats?.tier === "S" ? 35 : h.stats?.tier === "A" ? 20 : 5);
+    }
+
+    if (timing.isFirstPick || (timing.pickingBeforeLaneEnemy && !timing.enemyLanePicked)) {
+      const flexBonus = Math.min((h.laneList?.length || 1) - 1, 3) * 8;
+      const counterRisk = (h.weak?.length || 0) * 4;
+      s += flexBonus - counterRisk;
+    }
+
+    const normScore = Math.max(0.30, Math.min(0.99, 0.45 + s / 120)).toFixed(2);
+    return {
+      hero: h, s, normScore,
+      counters: counterIds.length,
+      counterNames: counterIds.map(id => HERO_BY_ID[id]?.name).filter(Boolean),
+      fillsMissingLane,
+      fitsActiveLane
+    };
+  }).sort((a, b) => b.s - a.s).slice(0, 5);
+
+  document.getElementById("recList").innerHTML = scored.map((item, idx) => {
+    const h = item.hero;
+    const wr = h.stats?.winRate;
+    const br = h.stats?.banRate;
+    const laneFit = (h.laneList || [h.lane]).includes(activeLaneFilter) ? 100 : 65;
+    const teamFit = 55 + (h.safe ? 15 : 0) + (item.fillsMissingLane ? 15 : 0);
+    const reasons = [];
+    item.counterNames.slice(0, 2).forEach(cn => reasons.push(`beats ${cn}`));
+    const missingLanes = (h.laneList || [h.lane]).filter(l => !allyLaneSet.has(l));
+    if (missingLanes.length) reasons.push(`fills ${missingLanes.join("/")}`);
+    if (currentStep && currentStep.type === "ban" && br >= 30) reasons.push(`BAN ${br.toFixed(0)}%`);
+    if (item.fitsActiveLane) reasons.push(`${activeLaneFilter} fit`);
+
+    return `
+      <div class="rec-card">
+        <div class="rec-top">
+          <div class="rec-left">
+            <span style="color:var(--muted);width:14px;">${idx + 1}</span>
+            <div class="avatar-wrap" style="width:26px;height:26px;">${avatarHtml(h)}</div>
+            <strong>${h.name}</strong>
+            <span class="hero-role" style="font-size:0.6rem;">${h.role} · ${(h.laneList || [h.lane]).join("/")}</span>
+          </div>
+          <span class="rec-score">${item.normScore}</span>
+        </div>
+        <div class="rec-bars">
+          <span>${activeLaneFilter}</span>
+          <div class="bar-wrap"><div class="bar-fill" style="width:${laneFit}%"></div></div>
+          <span>${laneFit}%</span>
+          <span>team</span>
+          <div class="bar-wrap"><div class="bar-fill team" style="width:${Math.min(100, teamFit)}%"></div></div>
+          <span>${Math.min(100, teamFit)}%</span>
+        </div>
+        <div class="rec-reasons">
+          ${reasons.map(r => `<span class="reason-tag">${r}</span>`).join("")}
+          ${wr != null ? `<span class="reason-tag" style="background:rgba(240,180,41,0.15);color:#f5d27a;">WR ${wr.toFixed(1)}%</span>` : ""}
+        </div>
+      </div>
+    `;
+  }).join("") || `<span class="pill">No available heroes</span>`;
+
+  const laneToEnemies = {};
+  enemyHeroes.forEach(e => {
+    (e.laneList?.length ? e.laneList : [e.lane]).forEach(l => {
+      if (!laneToEnemies[l]) laneToEnemies[l] = [];
+      laneToEnemies[l].push(e);
+    });
+  });
+
+  const flexWarnings = Object.entries(laneToEnemies)
+    .filter(([_, arr]) => arr.length > 1)
+    .map(([lane, arr]) => `${lane}: ${arr.map(x => x.name).join(" / ")}`);
+
+  document.getElementById("enemyThreats").innerHTML = enemyHeroes.length
+    ? enemyHeroes.map(e => {
+        const c = HEROES.filter(h => !isUnavailableForPick(h.id) && h.strong.includes(e.id)).slice(0, 2).map(x => x.name);
+        const lanes = (e.laneList?.length ? e.laneList : [e.lane]).join("/");
+        return `<span class="pill danger">⚠ ${e.name} (${lanes}): ${c.join(", ") || "no direct counter"}</span>`;
+      }).join("") +
+      (flexWarnings.length ? flexWarnings.map(w => `<span class="pill warn">Flex lane → ${w}</span>`).join("") : "")
+    : `<span class="pill">No enemy picks yet</span>`;
+
+  const picksInfoEl = document.getElementById("picksInfo");
+  const allPicks = [];
+  draft.allies.forEach((id, i) => { if (id) allPicks.push({ side: "Ally " + (i + 1), hero: HERO_BY_ID[id], lane: draft.allyLanes[i] }); });
+  draft.enemies.forEach((id, i) => { if (id) allPicks.push({ side: "Enemy " + (i + 1), hero: HERO_BY_ID[id], lane: (HERO_BY_ID[id]?.laneList || [HERO_BY_ID[id]?.lane]).filter(Boolean).join("/") }); });
+
+  picksInfoEl.innerHTML = allPicks.length
+    ? allPicks.map(p => {
+        const h = p.hero;
+        const wr = h.stats?.winRate != null ? `WR ${h.stats.winRate.toFixed(1)}%` : "";
+        const br = h.stats?.banRate != null ? `BAN ${h.stats.banRate.toFixed(0)}%` : "";
+        return `
+          <div class="pick-info-card">
+            <div><strong>${p.side}: ${h.name}</strong> (${h.role} · ${p.lane}) ${wr ? `· ${wr}` : ""} ${br ? `· ${br}` : ""}</div>
+          </div>
+        `;
+      }).join("")
+    : `<span class="pill">No picks yet</span>`;
+
+  // CONCISE, ACTIONABLE STRATEGY PANEL
+  const mapInfo = MAP_GUIDES[document.getElementById("mapSelect").value];
+  const myId = draft.allies[draft.youIndex];
+  const myHero = myId ? HERO_BY_ID[myId] : null;
+
+  const tips = [];
+
+  // 1. Timing + Role action
+  if (timing.isFirstPick) {
+    tips.push(`<strong>FIRST PICK:</strong> Pick a safe/flex hero (low counter risk).`);
+  } else if (timing.enemyLanePicked) {
+    const names = timing.enemyLaneHeroes.map(e => e.name).join(", ");
+    tips.push(`<strong>COUNTER WINDOW:</strong> Enemy ${myLane} is ${names} — pick a direct counter.`);
+  } else if (timing.pickingBeforeLaneEnemy) {
+    tips.push(`<strong>EARLY ${myLane}:</strong> You pick before enemy ${myLane} — avoid hard-countered heroes.`);
+  }
+
+  // 2. Lane objective (1 line)
+  tips.push(`<strong>${myLane} GAME PLAN:</strong> ${ROLE_TIPS[myLane] || ""}`);
+
+  // 3. Map reminder (max 2 lines)
+  tips.push(`<strong>${mapInfo.name}:</strong> ${mapInfo.tips.join(" ")}`);
+
+  // 4. Enemy matchup if my hero picked
+  if (myHero && enemyHeroes.length) {
+    const laneOpps = enemyHeroes.filter(e => (e.laneList || [e.lane]).includes(myLane));
+    if (laneOpps.length) {
+      const summary = laneOpps.map(o =>
+        `${o.name}: ${myHero.strong.includes(o.id) ? "you counter" : myHero.weak.includes(o.id) ? "they counter you" : "even"}`
+      ).join(" · ");
+      tips.push(`<strong>Lane Matchup:</strong> ${summary}`);
+    }
+    const targets = enemyHeroes.filter(e => myHero.strong.includes(e.id)).map(e => e.name);
+    const threats = enemyHeroes.filter(e => myHero.weak.includes(e.id)).map(e => e.name);
+    if (targets.length) tips.push(`<strong>Focus:</strong> ${targets.join(", ")}`);
+    if (threats.length) tips.push(`<strong>Avoid:</strong> ${threats.join(", ")}`);
+  }
+
+  document.getElementById("strategyTips").innerHTML = tips.map(t => `<li>${t}</li>`).join("");
+}
+
+document.getElementById("rankSelect").addEventListener("change", () => {
+  pushHistory();
+  draft.stepIndex = 0;
+  buildDraftSequence();
+  initBanSlots();
+  renderBoard();
+  render();
+});
+
+document.getElementById("sideSelect").addEventListener("change", () => {
+  pushHistory();
+  draft.stepIndex = 0;
+  buildDraftSequence();
+  initBanSlots();
+  renderBoard();
+  render();
+});
+
+document.getElementById("preLaneSelect").addEventListener("change", (e) => {
+  const val = e.target.value;
+  if (val !== "all") {
+    pushHistory();
+    setAllyLaneWithSwap(draft.youIndex, val);
+    filterState.lane = val;
+    renderBoard();
+  } else {
+    filterState.lane = "all";
+  }
+  syncChips();
+  render();
+  updateAnalysis();
+});
+
+document.getElementById("preRoleSelect").addEventListener("change", (e) => { filterState.role = e.target.value; syncChips(); render(); updateAnalysis(); });
+document.getElementById("mapSelect").addEventListener("change", () => updateAnalysis());
+document.getElementById("skipBanBtn").onclick = skipCurrentBan;
+
+document.querySelectorAll(".chip").forEach(chip => {
+  chip.onclick = () => {
+    const g = chip.dataset.group, k = chip.dataset.kind;
+    if (g === "role") filterState.role = k;
+    else if (g === "lane") filterState.lane = k;
+    else if (g === "style") filterState.style = filterState.style === k ? null : k;
+    else if (g === "output") filterState.output = filterState.output === k ? null : k;
+    syncChips(); render(); updateAnalysis();
+  };
+});
+
+document.getElementById("searchInput").addEventListener("input", e => { filterState.search = e.target.value.trim().toLowerCase(); render(); });
+
+function syncChips() {
+  document.querySelectorAll(".chip").forEach(chip => {
+    const g = chip.dataset.group, k = chip.dataset.kind;
+    chip.classList.toggle("active",
+      (g === "role" && (filterState.role === k || (filterState.role === "all" && k === "all"))) ||
+      (g === "lane" && (filterState.lane === k || (filterState.lane === "all" && k === "all"))) ||
+      (g === "style" && filterState.style === k) ||
+      (g === "output" && filterState.output === k));
+  });
+}
+
+document.getElementById("resetBtn").onclick = () => {
+  pushHistory();
+  document.getElementById("rankSelect").value = "4";
+  document.getElementById("sideSelect").value = "blue";
+  draft = {
+    allies: Array(5).fill(null),
+    enemies: Array(5).fill(null),
+    allyLanes: ["EXP", "Mid", "Gold", "Jungle", "Roam"],
+    allyBans: Array(4).fill(null),
+    enemyBans: Array(4).fill(null),
+    youIndex: 0,
+    stepIndex: 0
+  };
+  filterState = { role: "all", lane: "all", style: null, output: null, search: "" };
+  document.getElementById("searchInput").value = "";
+  document.getElementById("preLaneSelect").value = "all";
+  document.getElementById("preRoleSelect").value = "all";
+  buildDraftSequence();
+  initBanSlots();
+  renderBoard(); syncChips(); render(); updateAnalysis();
+};
+
+document.getElementById("undoBtn").onclick = undoDraft;
+document.getElementById("redoBtn").onclick = redoDraft;
+
+document.addEventListener("keydown", (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z" && !e.shiftKey) {
+    e.preventDefault();
+    undoDraft();
+  } else if (
+    ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") ||
+    ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "z")
+  ) {
+    e.preventDefault();
+    redoDraft();
+  }
+});
+
+function render() {
+  const grid = document.getElementById("grid");
+  const enemyIds = draft.enemies.filter(Boolean);
+  const currentStep = getCurrentStep();
+  const isBanPhase = currentStep && currentStep.type === "ban";
+
+  const ownBanList = isBanPhase
+    ? (currentStep.side === "allies" ? draft.allyBans : draft.enemyBans)
+    : [];
+
+  const filtered = HEROES.filter(h => {
+    if (draft.allies.includes(h.id) || draft.enemies.includes(h.id)) return false;
+
+    if (isBanPhase) {
+      if (ownBanList.includes(h.id)) return false;
+    } else {
+      if (getAllBannedIds().includes(h.id)) return false;
+    }
+
+    if (filterState.role !== "all" && !(h.roleList || [h.role]).includes(filterState.role)) return false;
+    if (filterState.lane !== "all" && !(h.laneList || [h.lane]).includes(filterState.lane)) return false;
+    if (filterState.style && h.style !== filterState.style) return false;
+    if (filterState.output && h.output !== filterState.output) return false;
+    if (filterState.search && !h.name.toLowerCase().includes(filterState.search)) return false;
+    return true;
+  });
+
+  filtered.sort((a, b) => {
+    const aCounter = enemyIds.length && a.strong.some(id => enemyIds.includes(id)) ? 1 : 0;
+    const bCounter = enemyIds.length && b.strong.some(id => enemyIds.includes(id)) ? 1 : 0;
+    if (bCounter !== aCounter) return bCounter - aCounter;
+    return String(a.name || "").localeCompare(String(b.name || ""));
+  });
+
+  grid.innerHTML = "";
+  if (!filtered.length) {
+    grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:30px;color:var(--muted);">No available heroes match these filters.</div>`;
+  } else {
+    filtered.forEach(h => {
+      const isCounter = enemyIds.length && h.strong.some(id => enemyIds.includes(id));
+      const card = document.createElement("div");
+      card.className = "hero-mini" + (isCounter ? " top-counter" : "");
+      const wr = h.stats?.winRate;
+      const br = h.stats?.banRate;
+      const tier = h.stats?.tier;
+      const bannedByEnemy = isBanPhase && draft.enemyBans.includes(h.id);
+      const bannedByAlly = isBanPhase && draft.allyBans.includes(h.id);
+      const laneLabel = (h.laneList || [h.lane]).join("/");
+
+      card.innerHTML = `
+        <div class="avatar-wrap">${avatarHtml(h)}</div>
+        <div class="mini-name">${h.name}</div>
+        <div class="mini-role">${h.role} · ${laneLabel}</div>
+        <div class="mini-badges">
+          ${isCounter ? '<span class="mini-badge counter">counter</span>' : ""}
+          ${tier ? `<span class="mini-badge tier">${tier}</span>` : ""}
+          ${wr != null ? `<span class="mini-badge wr">${wr.toFixed(1)}%</span>` : ""}
+          ${br != null && br >= 20 ? `<span class="mini-badge ban">BAN ${br.toFixed(0)}%</span>` : ""}
+          ${bannedByEnemy ? '<span class="mini-badge ban">enemy banned</span>' : ""}
+          ${bannedByAlly ? '<span class="mini-badge ban">ally banned</span>' : ""}
+        </div>
+      `;
+      card.onclick = () => handleHeroClick(h);
+      grid.appendChild(card);
+    });
+  }
+  const dateStr = META_INFO.updated ? new Date(META_INFO.updated).toLocaleDateString() : "no meta";
+  const unavailableCount = new Set([...draft.allies, ...draft.enemies, ...getAllBannedIds()].filter(Boolean)).size;
+  document.getElementById("count").textContent =
+    `${filtered.length} available · ${unavailableCount} taken/banned · loaded ${HEROES.length} · meta ${dateStr}`;
+}
+
+loadHeroes();
+</script>
+</body>
+</html>

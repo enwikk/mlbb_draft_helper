@@ -1,0 +1,17 @@
+{
+  "name": "mlbb-draft",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "update-meta": "node js/update-meta.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mlbb-sdk": "^2.1.0"
+  }
+}
