@@ -187,7 +187,12 @@ function matchHeroNames(text){
 }
 function renderScreenshotResults(){
   const box=$("screenshotResults");
-  if(!screenshotMatches.length){box.innerHTML='<div class="import-empty"><strong>No hero names detected.</strong><p>This screenshot shows hero portraits without readable names. You can still use the preview while entering the picks manually.</p></div>';$("applyScreenshotBtn").disabled=true;return;}
+  if(!screenshotMatches.length){
+    const groups=[['allyBans','Ally bans',5],['enemyBans','Enemy bans',5],['allies','Ally picks',5],['enemies','Enemy picks',5]];
+    const options='<option value="">— Empty / skip —</option>'+HEROES.map(h=>`<option value="${esc(h.id)}">${esc(h.name)} · ${esc(h.role)} · ${esc(h.lane)}</option>`).join('');
+    box.innerHTML='<div class="import-empty"><strong>No hero names detected.</strong><p>Assign any visible portraits below, then apply the reviewed draft. This manual step helps us collect training examples for automatic recognition.</p></div>'+groups.map(([key,label,count])=>`<fieldset class="manual-import-group"><legend>${label}</legend>${Array.from({length:count},(_,i)=>`<label>${label} ${i+1}<select data-manual-side="${key}" data-manual-index="${i}">${options}</select></label>`).join('')}</fieldset>`).join('');
+    $("applyScreenshotBtn").disabled=false;return;
+  }
   box.innerHTML='<p class="import-help">Detected names are matched against the hero catalogue. Choose a destination for each match.</p>'+screenshotMatches.map((m,i)=>`<label class="import-match"><span>${esc(m.hero.name)} <small>${esc(m.hero.role)} · ${esc(m.hero.lane)}</small></span><select data-import-index="${i}"><option value="skip">Skip</option><option value="ally-${draft.allies.findIndex(x=>x==null)}">Ally next open slot</option><option value="enemy-${draft.enemies.findIndex(x=>x==null)}">Enemy next open slot</option></select></label>`).join('');
   $("applyScreenshotBtn").disabled=false;
 }
@@ -221,6 +226,7 @@ document.addEventListener("paste",e=>{
 });
 $("applyScreenshotBtn").onclick=e=>{
   e.preventDefault();pushHistory();
+  document.querySelectorAll("[data-manual-side]").forEach(select=>{const side=select.dataset.manualSide,index=Number(select.dataset.manualIndex);if(select.value&&draft[side])draft[side][index]=select.value;});
   document.querySelectorAll("[data-import-index]").forEach(select=>{const [side,index]=select.value.split("-");const match=screenshotMatches[Number(select.dataset.importIndex)];const i=Number(index);if(match&&side&&Number.isInteger(i)&&i>=0){draft[side][i]=match.hero.id;}});
   renderAll();$("screenshotDialog").close();showToast("Detected heroes applied. Review the draft board.");
 };
