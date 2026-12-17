@@ -5,7 +5,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const normName = s => String(s ?? "").toLowerCase().replace(/[^a-z0-9]/g,"");
 const tierPoints = {S:12,A:8,B:4,C:0,D:-4};
 const STRATEGY_FIELDS = ["frontline","engage","cc","peel","sustain","burst","scaling","objective"];
-let HEROES = [], HERO_BY_ID = new Map(), META_STATS = {}, META_INFO = {};
+let HEROES = [], HERO_BY_ID = new Map(), META_STATS = {}, META_INFO = {}, SKIN_REFERENCES = [];
 let loadState = "loading", metaError = false, draftSequence = [], historyStack = [], redoStack = [];
 let selectedStepIndex = null, activeTab = "active", lastPhase = null, toastTimer;
 const initialSettings = () => ({format:"tournament",rank:"4",side:"blue",lane:"all",role:"all",map:"revealing_wisps"});
@@ -107,13 +107,14 @@ function normalizeHero(record) {
     stats:stats?{...stats,winRate:parseRate(stats.winRate),banRate:parseRate(stats.banRate),pickRate:parseRate(stats.pickRate),tier:Object.hasOwn(tierPoints,String(stats.tier||"").toUpperCase())?String(stats.tier).toUpperCase():null}:null};
 }
 async function loadHeroes(){
-  const [meta,heroes]=await Promise.allSettled(["js/meta.json","js/heroes.json"].map(async url=>{
+  const [meta,heroes,skins]=await Promise.allSettled(["js/meta.json","js/heroes.json","js/skin-index.json"].map(async url=>{
     const r=await fetch(url); if(!r.ok)throw new Error(url+" HTTP "+r.status); return r.json();
   }));
   if(meta.status==="fulfilled" && meta.value?.heroes && typeof meta.value.heroes==="object"){
     for(const [name,stats] of Object.entries(meta.value.heroes)){if(stats && typeof stats==="object")META_STATS[normName(name)]=stats;}
     META_INFO=meta.value;
   } else metaError=true;
+  if(skins.status==="fulfilled"&&Array.isArray(skins.value?.skins))SKIN_REFERENCES=skins.value.skins.filter(s=>s?.hero&&s?.image);
   try {
     if(heroes.status!=="fulfilled")throw heroes.reason;
     const records=heroes.value?.data?.records;
@@ -124,7 +125,7 @@ async function loadHeroes(){
     loadState="ready";
   }catch(error){console.warn(error);loadState="error";}
   const date=new Date(META_INFO.updated||"");
-  $("metaStatus").textContent=loadState==="error"?"Hero catalogue unavailable":`${HEROES.length} heroes · ${metaError?"Meta unavailable":Number.isNaN(date.valueOf())?"Meta date unknown":"Meta "+date.toLocaleDateString()}`;
+  $("metaStatus").textContent=loadState==="error"?"Hero catalogue unavailable":`${HEROES.length} heroes · ${SKIN_REFERENCES.length} skin refs · ${metaError?"Meta unavailable":Number.isNaN(date.valueOf())?"Meta date unknown":"Meta "+date.toLocaleDateString()}`;
   $("dataNotice").hidden=loadState==="ready"&&!metaError;
   $("dataNotice").textContent=loadState==="error"?"Cannot load js/heroes.json. Keep your original hero catalogue and serve the project over HTTP.":metaError?"Meta stats unavailable. Matchup and lane advice still works; win, pick and ban rates are omitted.":"";
   renderAll();
