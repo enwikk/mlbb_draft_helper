@@ -450,6 +450,22 @@ function teamSynergy(team){
   }
   return pairs;
 }
+function renderStrategyPlaybook(allies,enemies,map){
+  const allyProfile=profile(allies);
+  const carries=allies.filter(h=>strategyValue(h,"scaling")||["Marksman","Mage"].some(r=>h.roleList.includes(r))).map(h=>h.name);
+  const frontline=allies.filter(h=>strategyValue(h,"frontline")).map(h=>h.name);
+  const engage=allies.filter(h=>strategyValue(h,"engage")).map(h=>h.name);
+  const enemyDive=enemies.filter(h=>strategyValue(h,"burst")||strategyValue(h,"engage")).map(h=>h.name);
+  const enemyScale=enemies.filter(h=>strategyValue(h,"scaling")).map(h=>h.name);
+  const lane=draft.allyLanes[draft.youIndex],myHero=heroAt(draft.allies[draft.youIndex]);
+  const enemyLane=enemies.filter(h=>h.laneList.includes(lane)).map(h=>h.name);
+  $("strategyWinCondition").textContent=allies.length?`${carries.length?`Keep ${carries.slice(0,2).join(" and ")} alive as your main damage source. `:"Create a numbers advantage through picks and wave control. "}${frontline.length?`Use ${frontline.slice(0,2).join(" and ")} to occupy space while damage follows.`:"Your team has limited frontline, so avoid blind 5v5 engagements."}`:"Log your team’s heroes to generate a composition-specific win condition.";
+  $("strategyOpening").textContent=`${map.phases[0]} ${allies.length?"Mid should secure the first rotation, while Roam provides river information before any deep invade.":"Once picks are logged, assign the first rotation around your strongest lane priority."}`;
+  $("strategyObjective").textContent=`${map.phases[1]} Before Turtle or Lord: push mid, show at least one side wave, place vision on the approach, and arrive together. ${allyProfile.objective.yes?"Your composition has tools to contest objectives if lanes are pushed first.":"Do not start the objective without lane priority; trade a turret or wave instead of entering late."}`;
+  $("strategyTeamfight").textContent=engage.length?`${engage.slice(0,2).join(" and ")} should start only when your backline is in range. ${allyProfile.peel.yes?"Keep one peel or control tool for the enemy diver; carries hit the nearest safe target.":"Do not split from your damage dealers after engaging."}`:`Do not force a blind 5v5. Poke, clear waves, and wait for an enemy to step into vision before committing.`;
+  $("strategyAvoid").textContent=enemyDive.length?`Respect ${enemyDive.slice(0,3).join(", ")} as catch or burst threats: avoid isolated side lanes and save escape or peel tools for their engage.`:enemyScale.length?`The enemy can scale through ${enemyScale.slice(0,3).join(", ")}. Do not give free waves; pressure their weaker side before the second major objective.`:"Avoid staggered rotations, late arrivals, and chasing beyond the next safe line of vision.";
+  $("strategyRole").textContent=`${ROLE_TIPS[lane]||"Stay with the team’s current win condition and rotate after securing lane priority."}${myHero?` You are on ${myHero.name}.`:""}${enemyLane.length?` Possible ${lane} opponents: ${enemyLane.join(", ")}.`:""}`;
+}
 function renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map){
   const complete=allies.length===5&&enemies.length===5,box=$("postDraftSummary");
   box.hidden=!complete;
@@ -530,6 +546,7 @@ function renderAdvisor(){
     if(counters.length)tips.push("<strong>Listed favorable matchups:</strong> "+counters.map(h=>esc(h.name)).join(", "));
   }else if(!myHero)tips.push("<strong>Before locking:</strong> use the teammate and active-pick tabs to cover unfilled lanes.");
   $("strategyTips").innerHTML=tips.map(s=>"<li>"+s+"</li>").join("");
+  renderStrategyPlaybook(allies,enemies,map);
   renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map);
 }
 function renderCatalogue(){

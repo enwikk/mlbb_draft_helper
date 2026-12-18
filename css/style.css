@@ -587,6 +587,11 @@ h3 {
 .phase-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:7px; }
 .phase-cards article > span { color:var(--gold); font-size:10px; font-weight:800; letter-spacing:.06em; }
 .phase-cards p { margin-top:4px; }
+.strategy-playbook { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:12px; }
+.strategy-playbook article { border:1px solid #2b4054; background:#142131; border-radius:7px; padding:10px; }
+.strategy-playbook h4 { color:#e8edf5; font-size:12px; margin-bottom:5px; }
+.strategy-playbook p { color:var(--muted); font-size:12px; line-height:1.45; }
+@media(max-width:600px) { .strategy-playbook { grid-template-columns:1fr; } }
 .summary-disclaimer { margin-top:9px; color:#7f8da0; font-size:10px; }
 
 .panel-heading {
