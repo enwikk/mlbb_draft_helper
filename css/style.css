@@ -1144,6 +1144,8 @@ body.tooltip-suppressed [data-tooltip]::after { opacity:0 !important; pointer-ev
   gap:7px;
 }
 
+.hero-scroll { min-width:0; }
+
 .hero-mini {
   position:relative;
   display:flex;
@@ -1295,6 +1297,8 @@ footer {
 }
 
 @media(max-width:820px) {
+  .hero-selection-section { max-height:none; overflow:visible; }
+  .hero-scroll { max-height:min(560px,60vh); overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain; scrollbar-gutter:stable; padding:2px 3px 4px 0; border-top:1px solid var(--line); }
   .arena-top-bar {
     grid-template-columns:repeat(2,minmax(0,1fr));
   }
@@ -1377,19 +1381,18 @@ footer {
   .hero-mini .avatar-wrap { width:42px; height:42px; }
   .post-draft-summary { padding:10px; }
   .hero-selection-section {
-    max-height:min(720px,calc(100dvh - 150px));
+    max-height:none;
+    overflow:visible;
+  }
+  .hero-scroll {
+    max-height:min(520px,55vh);
     overflow-y:auto;
+    overflow-x:hidden;
     overscroll-behavior:contain;
     scrollbar-gutter:stable;
+    padding:2px 3px 4px 0;
+    border-top:1px solid var(--line);
   }
-  .hero-selection-header,
-  .pool-bar {
-    position:sticky;
-    z-index:4;
-    background:var(--panel);
-  }
-  .hero-selection-header { top:-10px; padding-top:10px; }
-  .pool-bar { top:48px; padding-top:5px; padding-bottom:6px; }
   .draft-center .advisor-header {
     position:sticky;
     top:0;
