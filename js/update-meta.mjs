@@ -86,6 +86,20 @@ async function fetchMlbbdexCatalogue() {
   return catalogue
 }
 
+async function fetchPhilippinesProStats() {
+  try {
+    const r = await fetch('https://arena.fastapicloud.dev/api/esports/ph/statistics/heroes')
+    if (!r.ok) throw new Error(`HTTP ${r.status}`)
+    const j = await r.json()
+    const heroes = extractArray(j?.heroes ?? j?.data ?? j)
+    console.log(`Philippines Pro hero statistics: ${heroes.length} records`)
+    return heroes
+  } catch (err) {
+    console.warn('Philippines Pro rankings failed:', err.message)
+    return []
+  }
+}
+
 /* Skin image manifest generation removed with the screenshot importer.
 async function fetchMlbbdexSkins(catalogue) {
   const skins = []
@@ -136,6 +150,9 @@ async function updateMeta() {
   const meta = {
     updated: new Date().toISOString(),
     source: 'Rone Arena (mlbb-sdk) + MLBBDex API',
+    scopeLabel: 'Global Ranked',
+    scopeNote: 'Global Mythic ranked data over the last 7 days; not Philippines-only data.',
+    scope: 'global_ranked',
     rank: 'mythic',
     days: 7,
     heroes: {}
@@ -179,6 +196,45 @@ async function updateMeta() {
 
   fs.writeFileSync('js/meta.json', JSON.stringify(meta, null, 2))
   console.log(`Saved meta.json for ${Object.keys(meta.heroes).length} heroes.`)
+
+  // PH Pro is a separate profile: current Philippine professional-league season,
+  // not Philippine ranked-server data. Pick/ban rates are shares of all recorded
+  // professional picks/bans because the endpoint provides counts.
+  const phRecords = await fetchPhilippinesProStats()
+  if (phRecords.length) {
+    const totalPicks = phRecords.reduce((sum, row) => sum + Number(row?.picks || 0), 0)
+    const totalBans = phRecords.reduce((sum, row) => sum + Number(row?.bans || 0), 0)
+    const phMeta = {
+      updated: new Date().toISOString(),
+      source: 'Rone Arena Philippines professional league statistics',
+      scopeLabel: 'Philippines Pro',
+      scopeNote: 'PH professional-league season data; not Philippine ranked-server data.',
+      scope: 'ph_pro',
+      rank: null,
+      days: null,
+      heroes: {}
+    }
+    for (const row of phRecords) {
+      const rawName = row?.hero?.name || row?.name
+      if (!rawName) continue
+      const name = catalogueByLower[norm(rawName)] || rawName
+      const picks = Number(row.picks || 0), bans = Number(row.bans || 0), wins = Number(row.wins || 0)
+      phMeta.heroes[name] = {
+        winRate: picks > 0 ? numberOrNull(row.win_rate) : null,
+        pickRate: picks > 0 && totalPicks ? picks / totalPicks * 100 : null,
+        banRate: bans > 0 && totalBans ? bans / totalBans * 100 : null,
+        picks, bans, wins
+      }
+    }
+    for (const [name, h] of Object.entries(catalogue)) {
+      if (!phMeta.heroes[name]) phMeta.heroes[name] = {}
+      phMeta.heroes[name].role = h.role || null
+      phMeta.heroes[name].lane = h.lane || null
+      phMeta.heroes[name].slug = h.slug || null
+    }
+    fs.writeFileSync('js/meta-ph-pro.json', JSON.stringify(phMeta, null, 2))
+    console.log(`Saved meta-ph-pro.json for ${Object.keys(phMeta.heroes).length} heroes.`)
+  }
 }
 
 updateMeta().catch(err => {

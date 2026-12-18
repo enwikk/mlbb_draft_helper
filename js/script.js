@@ -8,7 +8,7 @@ const STRATEGY_FIELDS = ["frontline","engage","cc","peel","sustain","burst","sca
 let HEROES = [], HERO_BY_ID = new Map(), META_STATS = {}, META_INFO = {};
 let loadState = "loading", metaError = false, draftSequence = [], historyStack = [], redoStack = [];
 let selectedStepIndex = null, activeTab = "active", lastPhase = null, toastTimer;
-const initialSettings = () => ({format:"tournament",rank:"4",side:"blue",lane:"all",role:"all",map:"revealing_wisps"});
+const initialSettings = () => ({format:"tournament",rank:"4",side:"blue",lane:"all",role:"all",map:"revealing_wisps",metaProfile:"global"});
 const freshDraft = (settings=initialSettings()) => ({
   allies:Array(5).fill(null),enemies:Array(5).fill(null),allyLanes:[...LANES],
   allyBans:Array(settings.format==="tournament"?5:Number(settings.rank)).fill(null),enemyBans:Array(settings.format==="tournament"?5:Number(settings.rank)).fill(null),
@@ -107,8 +107,10 @@ function normalizeHero(record) {
     stats:stats?{...stats,winRate:parseRate(stats.winRate),banRate:parseRate(stats.banRate),pickRate:parseRate(stats.pickRate),tier:Object.hasOwn(tierPoints,String(stats.tier||"").toUpperCase())?String(stats.tier).toUpperCase():null}:null};
 }
 async function loadHeroes(){
-  const [meta,heroes]=await Promise.allSettled(["js/meta.json","js/heroes.json"].map(async url=>{
-    const r=await fetch(url); if(!r.ok)throw new Error(url+" HTTP "+r.status); return r.json();
+  META_STATS={};META_INFO={};HERO_BY_ID=new Map();HEROES=[];metaError=false;
+  const metaPath=draft.settings.metaProfile==="ph_pro"?"js/meta-ph-pro.json":"js/meta.json";
+  const [meta,heroes]=await Promise.allSettled([metaPath,"js/heroes.json"].map(async url=>{
+    const r=await fetch(`${url}?v=${Date.now()}`,{cache:"no-store"}); if(!r.ok)throw new Error(url+" HTTP "+r.status); return r.json();
   }));
   if(meta.status==="fulfilled" && meta.value?.heroes && typeof meta.value.heroes==="object"){
     for(const [name,stats] of Object.entries(meta.value.heroes)){if(stats && typeof stats==="object")META_STATS[normName(name)]=stats;}
@@ -124,9 +126,9 @@ async function loadHeroes(){
     loadState="ready";
   }catch(error){console.warn(error);loadState="error";}
   const date=new Date(META_INFO.updated||"");
-  $("metaStatus").textContent=loadState==="error"?"Hero catalogue unavailable":`${HEROES.length} heroes · ${metaError?"Meta unavailable":Number.isNaN(date.valueOf())?"Meta date unknown":"Meta "+date.toLocaleDateString()}`;
+  $("metaStatus").textContent=loadState==="error"?"Hero catalogue unavailable":`${HEROES.length} heroes · ${metaError?"Meta unavailable":META_INFO.scopeLabel||"Meta"} · ${Number.isNaN(date.valueOf())?"date unknown":date.toLocaleDateString()}`;
   $("dataNotice").hidden=loadState==="ready"&&!metaError;
-  $("dataNotice").textContent=loadState==="error"?"Cannot load js/heroes.json. Keep your original hero catalogue and serve the project over HTTP.":metaError?"Meta stats unavailable. Matchup and lane advice still works; win, pick and ban rates are omitted.":"";
+  $("dataNotice").textContent=loadState==="error"?"Cannot load js/heroes.json. Keep your original hero catalogue and serve the project over HTTP.":metaError?"Meta stats unavailable. Matchup and lane advice still works; win, pick and ban rates are omitted.":META_INFO.scopeNote||"";
   renderAll();
 }
 function buildDraftSequence(){
@@ -583,7 +585,7 @@ function hasMetricData(key){
 }
 function syncControls(){
   const s=draft.settings;
-  for(const [id,key] of Object.entries({formatSelect:"format",rankSelect:"rank",sideSelect:"side",preLaneSelect:"lane",preRoleSelect:"role",mapSelect:"map"}))$(id).value=s[key];
+  for(const [id,key] of Object.entries({formatSelect:"format",rankSelect:"rank",sideSelect:"side",preLaneSelect:"lane",preRoleSelect:"role",mapSelect:"map",metaProfileSelect:"metaProfile"}))$(id).value=s[key];
   $("rankSelect").disabled=s.format==="tournament";
   ["winRate","banRate","pickRate","tier"].forEach(key=>{
     const option=$("sortSelect").querySelector(`option[value="${key}"]`);
@@ -606,7 +608,7 @@ function coachFacts(){
   const recommendations=step?ranked(step,true).slice(0,5).map(x=>({hero:x.hero.name,score:Math.round(x.score),reasons:x.reasons.map(r=>r.label)})):[];
   const needs=[...document.querySelectorAll("#compositionPills .pill")].map(x=>x.textContent.trim());
   const currentAction=step?.type==="ban"?(step.side==="allies"?"Your team is banning one hero from the enemy pool.":"The enemy team is banning; record it and prepare for the next ally action."):step?.type==="pick"?(step.side==="allies"?"Your team is selecting a hero for the listed ally slot.":"The enemy team is selecting a hero; prepare a response, but do not treat it as your pick."):"Draft complete; summarize the final matchup.";
-  return {draft:{format:draft.settings.format,rank:draft.settings.rank,firstPick:draft.settings.side,map:map.name,currentStep:step?`${step.side} ${step.type} ${step.index+1}`:"complete",currentAction},allies:allies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),enemies:enemies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),teamNeeds:needs,topCandidates:recommendations,mapGuidance:map.tips};
+  return {meta:{scope:META_INFO.scopeLabel||"Unknown",note:META_INFO.scopeNote||""},draft:{format:draft.settings.format,rank:draft.settings.rank,firstPick:draft.settings.side,map:map.name,currentStep:step?`${step.side} ${step.type} ${step.index+1}`:"complete",currentAction},allies:allies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),enemies:enemies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),teamNeeds:needs,topCandidates:recommendations,mapGuidance:map.tips};
 }
 async function loadAIEngine(){
   if(aiEngine)return aiEngine;
@@ -643,7 +645,7 @@ async function runAICoach(){
     const engine=await loadAIEngine(),facts=coachFacts();
     status.textContent="Analyzing the current draft locally…";
     const response=await engine.chat.completions.create({messages:[
-      {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. A ban by allies means YOUR TEAM is banning a hero from the ENEMY pool; it does not mean banning an ally. If a phase is incomplete or information is missing, say so and do not fill gaps with generic claims. Mention hero names only when they appear in the supplied facts. Give concise, specific advice with exactly these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. During ban phase, explain why the listed priority ban matters. During pick phase, recommend only from the listed candidates. This is advice, not a guaranteed win prediction."},
+      {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Always state the meta scope when discussing statistical strength. Philippines Pro means professional league data, not Philippine ranked-server data. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. A ban by allies means YOUR TEAM is banning a hero from the ENEMY pool; it does not mean banning an ally. If a phase is incomplete or information is missing, say so and do not fill gaps with generic claims. Mention hero names only when they appear in the supplied facts. Give concise, specific advice with exactly these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. During ban phase, explain why the listed priority ban matters. During pick phase, recommend only from the listed candidates. This is advice, not a guaranteed win prediction."},
       {role:"user",content:JSON.stringify(facts)}
     ],temperature:.2,max_tokens:420});
     const answer=response.choices?.[0]?.message?.content||"The local coach returned no advice.";
@@ -662,13 +664,13 @@ async function runAICoach(){
 $("aiCoachBtn").onclick=runAICoach;
 $("aiCoachClose").onclick=()=>$("aiCoachDialog").close();
 $("aiCoachRun").onclick=runAICoach;
-for(const [id,key] of Object.entries({formatSelect:"format",rankSelect:"rank",sideSelect:"side",preLaneSelect:"lane",preRoleSelect:"role",mapSelect:"map"})){
+for(const [id,key] of Object.entries({formatSelect:"format",rankSelect:"rank",sideSelect:"side",preLaneSelect:"lane",preRoleSelect:"role",mapSelect:"map",metaProfileSelect:"metaProfile"})){
   $(id).onchange=e=>{
     const value=e.target.value;if(value===draft.settings[key])return;
     if((key==="format"||key==="rank"||key==="side")&&draftSequence.some(isLogged)&&!confirm("Changing draft rules starts a new draft. Continue?")){syncControls();return;}
     pushHistory();
     if(key==="format"||key==="rank"||key==="side"){const settings={...draft.settings,[key]:value};draft=freshDraft(settings);if(settings.lane!=="all")setLane(draft.youIndex,settings.lane);selectedStepIndex=null;buildDraftSequence();}
-    else{draft.settings[key]=value;if(key==="lane"&&value!=="all")setLane(draft.youIndex,value);}
+    else{draft.settings[key]=value;if(key==="lane"&&value!=="all")setLane(draft.youIndex,value);if(key==="metaProfile"){renderAll();loadHeroes();return;}}
     renderAll();
   };
 }
