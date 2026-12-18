@@ -601,7 +601,9 @@ async function loadAIEngine(){
     const engine=await webllm.CreateMLCEngine(AI_MODEL,{initProgressCallback:report=>{
       const progress=$("aiCoachProgress"),bar=$("aiCoachProgressBar");progress.hidden=false;
       const value=Number.isFinite(report?.progress)?Math.round(report.progress*100):0;bar.style.width=value+"%";
-      $("aiCoachStatus").textContent=report?.text||"Loading local AI model…";
+      const message=report?.text||"Loading local AI model…";
+      $("aiCoachStatus").textContent=message;
+      $("aiCoachInlineStatus").textContent=message;
     }});
     aiEngine=engine;return engine;
   })();
@@ -615,7 +617,11 @@ function publishAICoach(text,status){
 }
 async function runAICoach(){
   const output=$("aiCoachOutput"),status=$("aiCoachStatus"),button=$("aiCoachRun");
-  button.disabled=true;output.textContent="Preparing a grounded draft read…";
+  const trigger=$("aiCoachBtn");
+  button.disabled=true;trigger.disabled=true;$("aiCoachInline").hidden=false;
+  $("aiCoachInlineOutput").textContent="The AI coach is preparing a background analysis. You can continue the draft.";
+  $("aiCoachInlineStatus").textContent="Loading in background…";
+  output.textContent="Preparing a grounded draft read…";
   try{
     const engine=await loadAIEngine(),facts=coachFacts();
     status.textContent="Analyzing the current draft locally…";
@@ -634,9 +640,9 @@ async function runAICoach(){
     output.textContent=message;
     status.textContent="Use the standard draft advisor on this device.";
     publishAICoach(message,"Standard draft advisor · AI unavailable");
-  }finally{button.disabled=false;$("aiCoachProgress").hidden=true;}
+  }finally{button.disabled=false;trigger.disabled=false;$("aiCoachProgress").hidden=true;}
 }
-$("aiCoachBtn").onclick=()=>{$("aiCoachDialog").showModal();};
+$("aiCoachBtn").onclick=runAICoach;
 $("aiCoachClose").onclick=()=>$("aiCoachDialog").close();
 $("aiCoachRun").onclick=runAICoach;
 for(const [id,key] of Object.entries({formatSelect:"format",rankSelect:"rank",sideSelect:"side",preLaneSelect:"lane",preRoleSelect:"role",mapSelect:"map"})){
