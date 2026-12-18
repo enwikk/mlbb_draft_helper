@@ -475,6 +475,14 @@ function heroTooltipText(hero){
   }
   return lines.join("\n");
 }
+function heroTooltipHtml(hero){
+  const stats=hero.stats||{},patch=stats.patch;
+  const lane=hero.laneList?.join("/")||"Unknown lane";
+  const winRate=stats.winRate!=null?`${formatRate(stats.winRate)}%`:"N/A";
+  const banRate=stats.banRate!=null?`${formatRate(stats.banRate)}%`:"N/A";
+  const update=patch?.type?`<div class="hero-tooltip-update ${esc(patch.type)}"><div class="hero-tooltip-update-head"><span>${esc(patchInfoLabel(patch.type))}</span><span>Patch ${esc(patch.patch||"Recent")}</span></div><p>${esc(patch.summary||"Balance change recorded.")}</p></div>`:"";
+  return `<div class="hero-tooltip" role="tooltip"><strong class="hero-tooltip-name">${esc(hero.name)}</strong><span class="hero-tooltip-meta">${esc(hero.role)} · ${esc(lane)}</span><div class="hero-tooltip-stats"><span>WR <b>${winRate}</b></span><span>Ban <b>${banRate}</b></span></div>${update}</div>`;
+}
 function teamSynergy(team){
   const pairs=[];
   for(let i=0;i<team.length;i++)for(let j=i+1;j<team.length;j++){
@@ -601,11 +609,9 @@ function renderCatalogue(){
   visible.forEach(h=>{
     const reason=unavailableReason(h,step),rec=strictTop.get(h.id),score=rankMap.get(h.id),card=document.createElement("button"); const alreadyBanned=step?.type==="ban"&&allBanned().has(h.id);
     card.type="button";card.className="hero-mini"+(reason?" is-unavailable":"")+(rec?" recommended":"");
-    const moveTooltip=()=>{if(card.title){card.dataset.tooltip=card.title.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)%/g,(_,label,value)=>`${label} ${formatRate(value)}%`);card.removeAttribute("title");}};
-    card.addEventListener("mouseenter",moveTooltip);card.addEventListener("focus",moveTooltip);
     card.disabled=!!reason||!step;
-    card.title=heroTooltipText(h);
-    card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div>${reason?`<span class="unavailable-label">${esc(reason)}</span>`:""}<div class="mini-name">${esc(h.name)}</div><div class="mini-role">${esc(h.role)} · ${esc(h.laneList.join("/")||"?")}</div><div class="mini-badges">${rec?`<span class="mini-badge recommended">#${rec}</span>`:""}${patchBadge(h)}${alreadyBanned&&!reason?'<span class="mini-badge ban">Logged ban</span>':""}${h.stats?.tier?`<span class="mini-badge tier">${esc(h.stats.tier)}</span>`:""}${h.stats?.winRate!=null?`<span class="mini-badge">WR ${h.stats.winRate.toFixed(1)}%</span>`:""}${step?.type==="ban"&&h.stats?.banRate!=null?`<span class="mini-badge ban">BAN ${h.stats.banRate.toFixed(0)}%</span>`:""}</div>`;
+    card.setAttribute("aria-label",heroTooltipText(h));
+    card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div>${reason?`<span class="unavailable-label">${esc(reason)}</span>`:""}<div class="mini-name">${esc(h.name)}</div><div class="mini-role">${esc(h.role)} · ${esc(h.laneList.join("/")||"?")}</div><div class="mini-badges">${rec?`<span class="mini-badge recommended">#${rec}</span>`:""}${patchBadge(h)}${alreadyBanned&&!reason?'<span class="mini-badge ban">Logged ban</span>':""}${h.stats?.tier?`<span class="mini-badge tier">${esc(h.stats.tier)}</span>`:""}${h.stats?.winRate!=null?`<span class="mini-badge">WR ${h.stats.winRate.toFixed(1)}%</span>`:""}${step?.type==="ban"&&h.stats?.banRate!=null?`<span class="mini-badge ban">BAN ${h.stats.banRate.toFixed(0)}%</span>`:""}</div>${heroTooltipHtml(h)}`;
     card.querySelectorAll(".mini-badge").forEach(b=>{b.textContent=b.textContent.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)%?/,(_,label,value)=>`${label} ${formatRate(value)}%`);});
     card.onclick=()=>handleHeroClick(h);$("grid").append(card);
   });
@@ -746,8 +752,8 @@ new MutationObserver(mutations=>mutations.forEach(m=>{
 let touchTooltipTimer=null;
 document.addEventListener("pointerdown",event=>{
   if(event.pointerType!=="touch")return;
-  document.querySelectorAll("[data-tooltip].tooltip-open").forEach(el=>el.classList.remove("tooltip-open"));
-  const target=event.target.closest?.("[data-tooltip]");
+  document.querySelectorAll("[data-tooltip].tooltip-open,.hero-mini.tooltip-open,.ban-slot.tooltip-open").forEach(el=>el.classList.remove("tooltip-open"));
+  const target=event.target.closest?.(".hero-mini,.ban-slot,[data-tooltip]");
   if(!target)return;
   clearTimeout(touchTooltipTimer);
   touchTooltipTimer=setTimeout(()=>target.classList.add("tooltip-open"),350);
@@ -755,6 +761,6 @@ document.addEventListener("pointerdown",event=>{
 document.addEventListener("pointerup",event=>{if(event.pointerType==="touch")clearTimeout(touchTooltipTimer);});
 document.addEventListener("pointercancel",()=>clearTimeout(touchTooltipTimer));
 document.addEventListener("contextmenu",event=>{
-  if(event.pointerType==="touch"&&event.target.closest?.("[data-tooltip]"))event.preventDefault();
+  if(event.pointerType==="touch"&&event.target.closest?.(".hero-mini,.ban-slot,[data-tooltip]"))event.preventDefault();
 });
 buildDraftSequence();renderAll();loadHeroes();

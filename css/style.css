@@ -291,6 +291,45 @@ h3 {
 .hero-mini[data-tooltip]::after { bottom:calc(100% + 8px); }
 .patch-indicator { pointer-events:none; }
 
+.hero-tooltip {
+  position:absolute;
+  z-index:60;
+  left:50%;
+  bottom:calc(100% + 8px);
+  width:min(286px,calc(100vw - 28px));
+  padding:11px 12px;
+  border:1px solid rgba(133,190,226,.48);
+  border-radius:12px;
+  background:linear-gradient(135deg,rgba(24,49,72,.98),rgba(9,19,33,.99));
+  box-shadow:0 16px 34px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.12),inset 3px 0 0 #6ed8c0;
+  color:#edf7ff;
+  text-align:left;
+  opacity:0;
+  pointer-events:none;
+  transform:translate(-50%,7px) scale(.97);
+  transform-origin:bottom center;
+  transition:opacity .16s ease,transform .16s ease;
+}
+
+.hero-mini:hover .hero-tooltip,
+.hero-mini:focus-visible .hero-tooltip,
+.hero-mini.tooltip-open .hero-tooltip {
+  opacity:1;
+  transform:translate(-50%,0) scale(1);
+}
+
+.hero-tooltip-name,.hero-tooltip-meta { display:block; }
+.hero-tooltip-name { font-size:12px; line-height:1.2; }
+.hero-tooltip-meta { margin-top:2px; color:#b9cce0; font-size:10px; }
+.hero-tooltip-stats { display:flex; gap:6px; margin-top:8px; }
+.hero-tooltip-stats span { padding:3px 6px; border:1px solid #3b5873; border-radius:6px; background:#172a40; color:#a9bdd1; font-size:10px; }
+.hero-tooltip-stats b { color:#f0f7ff; font-weight:750; }
+.hero-tooltip-update { margin-top:8px; padding-top:7px; border-top:1px solid rgba(159,188,216,.2); }
+.hero-tooltip-update-head { display:flex; align-items:center; justify-content:space-between; gap:8px; color:#f1d489; font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:.04em; }
+.hero-tooltip-update.buff .hero-tooltip-update-head { color:#79dfb7; }
+.hero-tooltip-update.nerf .hero-tooltip-update-head { color:#ff9bad; }
+.hero-tooltip-update p { margin:4px 0 0; color:#d8e5f2; font-size:10px; line-height:1.38; }
+
 @media(max-width:600px) {
   [data-tooltip]::after {
     width:min(285px,calc(100vw - 18px));
@@ -313,6 +352,19 @@ h3 {
   .ban-slot[data-tooltip]:hover::after,
   .ban-slot[data-tooltip]:focus-visible::after,
   .ban-slot[data-tooltip].tooltip-open::after {
+    transform:translate(0,0) scale(1);
+  }
+
+  .hero-tooltip {
+    left:0;
+    width:min(235px,calc(100vw - 24px));
+    transform:translate(0,7px) scale(.97);
+    transform-origin:bottom left;
+  }
+
+  .hero-mini:hover .hero-tooltip,
+  .hero-mini:focus-visible .hero-tooltip,
+  .hero-mini.tooltip-open .hero-tooltip {
     transform:translate(0,0) scale(1);
   }
 }
