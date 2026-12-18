@@ -649,11 +649,11 @@ const MOBILE_AI_MODEL="SmolLM2-360M-Instruct-q4f32_1-MLC";
 const isMobileDevice=()=>/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||Math.min(screen.width,screen.height)<=600;
 function coachFacts(){
   const step=getCurrentStep(),allies=teamHeroes("allies"),enemies=teamHeroes("enemies"),map=MAP_GUIDES[draft.settings.map];
-  const recommendations=step?ranked(step,true).slice(0,5).map(x=>({hero:x.hero.name,score:Math.round(x.score),reasons:x.reasons.map(r=>r.label)})):[];
-  const needs=[...document.querySelectorAll("#compositionPills .pill")].map(x=>x.textContent.trim());
+  const recommendations=step?ranked(step,true).slice(0,3).map(x=>({hero:x.hero.name,score:Math.round(x.score),reasons:x.reasons.slice(0,2).map(r=>r.label.slice(0,90))})):[];
+  const needs=[...document.querySelectorAll("#compositionPills .pill")].map(x=>x.textContent.trim()).slice(0,8);
   const currentAction=step?.type==="ban"?(step.side==="allies"?"Your team is banning one hero from the enemy pool.":"The enemy team is banning; record it and prepare for the next ally action."):step?.type==="pick"?(step.side==="allies"?"Your team is selecting a hero for the listed ally slot.":"The enemy team is selecting a hero; prepare a response, but do not treat it as your pick."):"Draft complete; summarize the final matchup.";
-  const recentPatches=(META_INFO.patches||[]).slice(0,2).map(p=>({version:p.version,date:p.date,heroes:p.heroes||[]}));
-  return {meta:{scope:META_INFO.scopeLabel||"Unknown",note:META_INFO.scopeNote||"",patches:recentPatches},draft:{format:draft.settings.format,rank:draft.settings.rank,firstPick:draft.settings.side,map:map.name,currentStep:step?`${step.side} ${step.type} ${step.index+1}`:"complete",currentAction},allies:allies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),enemies:enemies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),teamNeeds:needs,topCandidates:recommendations,mapGuidance:map.tips};
+  const recentPatches=(META_INFO.patches||[]).slice(0,1).map(p=>({version:p.version,date:p.date,heroes:(p.heroes||[]).slice(0,8).map(h=>({name:h.name,type:h.type,summary:(h.summary||"").slice(0,140)}))}));
+  return {meta:{scope:META_INFO.scopeLabel||"Unknown",note:(META_INFO.scopeNote||"").slice(0,180),patches:recentPatches},draft:{format:draft.settings.format,rank:draft.settings.rank,firstPick:draft.settings.side,map:map.name,currentStep:step?`${step.side} ${step.type} ${step.index+1}`:"complete",currentAction},allies:allies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),enemies:enemies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),teamNeeds:needs,topCandidates:recommendations,mapGuidance:(map.tips||[]).slice(0,3).map(t=>t.slice(0,140))};
 }
 async function loadAIEngine(){
   if(aiEngine)return aiEngine;
