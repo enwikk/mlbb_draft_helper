@@ -330,6 +330,39 @@ h3 {
 .hero-mini.tooltip-right.tooltip-below:hover .hero-tooltip,
 .hero-mini.tooltip-right.tooltip-below:focus-visible .hero-tooltip,
 .hero-mini.tooltip-right.tooltip-below.tooltip-open .hero-tooltip { transform:translate(0,0) scale(1); }
+/* Edge-aware tooltip positions. The default is centered; these variants keep the card inside the viewport. */
+.hero-mini.tooltip-left .hero-tooltip,
+[data-tooltip].tooltip-left::after { left:0; right:auto; transform:translate(0,7px) scale(.97); transform-origin:bottom left; }
+.hero-mini.tooltip-left:hover .hero-tooltip,
+.hero-mini.tooltip-left:focus-visible .hero-tooltip,
+.hero-mini.tooltip-left.tooltip-open .hero-tooltip,
+[data-tooltip].tooltip-left:hover::after,
+[data-tooltip].tooltip-left:focus-visible::after,
+[data-tooltip].tooltip-left.tooltip-open::after { transform:translate(0,0) scale(1); }
+.hero-mini.tooltip-left.tooltip-below .hero-tooltip,
+[data-tooltip].tooltip-left.tooltip-below::after { transform:translate(0,7px) scale(.97); transform-origin:top left; }
+.hero-mini.tooltip-left.tooltip-below:hover .hero-tooltip,
+.hero-mini.tooltip-left.tooltip-below:focus-visible .hero-tooltip,
+.hero-mini.tooltip-left.tooltip-below.tooltip-open .hero-tooltip,
+[data-tooltip].tooltip-left.tooltip-below:hover::after,
+[data-tooltip].tooltip-left.tooltip-below:focus-visible::after,
+[data-tooltip].tooltip-left.tooltip-below.tooltip-open::after { transform:translate(0,0) scale(1); }
+.hero-mini.tooltip-right .hero-tooltip,
+[data-tooltip].tooltip-right::after { left:auto; right:0; transform:translate(0,7px) scale(.97); transform-origin:bottom right; }
+.hero-mini.tooltip-right:hover .hero-tooltip,
+.hero-mini.tooltip-right:focus-visible .hero-tooltip,
+.hero-mini.tooltip-right.tooltip-open .hero-tooltip,
+[data-tooltip].tooltip-right:hover::after,
+[data-tooltip].tooltip-right:focus-visible::after,
+[data-tooltip].tooltip-right.tooltip-open::after { transform:translate(0,0) scale(1); }
+.hero-mini.tooltip-right.tooltip-below .hero-tooltip,
+[data-tooltip].tooltip-right.tooltip-below::after { transform:translate(0,7px) scale(.97); transform-origin:top right; }
+.hero-mini.tooltip-right.tooltip-below:hover .hero-tooltip,
+.hero-mini.tooltip-right.tooltip-below:focus-visible .hero-tooltip,
+.hero-mini.tooltip-right.tooltip-below.tooltip-open .hero-tooltip,
+[data-tooltip].tooltip-right.tooltip-below:hover::after,
+[data-tooltip].tooltip-right.tooltip-below:focus-visible::after,
+[data-tooltip].tooltip-right.tooltip-below.tooltip-open::after { transform:translate(0,0) scale(1); }
 body.tooltip-suppressed .hero-tooltip,
 body.tooltip-suppressed [data-tooltip]::after { opacity:0 !important; pointer-events:none !important; }
 
@@ -1577,4 +1610,10 @@ footer {
 @media (max-width:760px) {
   .summary-grid, .phase-cards { grid-template-columns:1fr; }
 }
+
+/* Final edge clamps override the compact/mobile defaults above. */
+.hero-mini.tooltip-left .hero-tooltip,
+[data-tooltip].tooltip-left::after { left:0 !important; right:auto !important; }
+.hero-mini.tooltip-right .hero-tooltip,
+[data-tooltip].tooltip-right::after { left:auto !important; right:0 !important; }
 

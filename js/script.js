@@ -889,20 +889,30 @@ function suppressTooltips(){
 }
 function positionHeroTooltip(card){
   if(!card)return;
-  const roomRight=window.innerWidth-card.getBoundingClientRect().left;
+  const rect=card.getBoundingClientRect();
   const tooltipWidth=window.innerWidth<=600?235:286;
-  const scrollBox=card.closest(".hero-scroll"),cardRect=card.getBoundingClientRect(),scrollRect=scrollBox?.getBoundingClientRect();
-  card.classList.toggle("tooltip-right",roomRight<tooltipWidth+20);
-  card.classList.toggle("tooltip-below",Boolean(scrollRect&&cardRect.top-scrollRect.top<180));
+  const scrollBox=card.closest(".hero-scroll"),scrollRect=scrollBox?.getBoundingClientRect();
+  const edgeGap=12,center=rect.left+rect.width/2;
+  card.classList.remove("tooltip-left","tooltip-right");
+  if(center<tooltipWidth/2+edgeGap)card.classList.add("tooltip-left");
+  else if(window.innerWidth-center<tooltipWidth/2+edgeGap)card.classList.add("tooltip-right");
+  card.classList.toggle("tooltip-below",Boolean(scrollRect&&rect.top-scrollRect.top<180));
 }
-document.addEventListener("pointerover",event=>{if(Date.now()>=tooltipSuppressedUntil)positionHeroTooltip(event.target.closest?.(".hero-mini"));});
-document.addEventListener("focusin",event=>positionHeroTooltip(event.target.closest?.(".hero-mini")));
+function positionGenericTooltip(element){
+  if(!element)return;
+  const rect=element.getBoundingClientRect(),tooltipWidth=window.innerWidth<=600?235:310,edgeGap=12,center=rect.left+rect.width/2;
+  element.classList.remove("tooltip-left","tooltip-right");
+  if(center<tooltipWidth/2+edgeGap)element.classList.add("tooltip-left");
+  else if(window.innerWidth-center<tooltipWidth/2+edgeGap)element.classList.add("tooltip-right");
+}
+document.addEventListener("pointerover",event=>{if(Date.now()<tooltipSuppressedUntil)return;positionHeroTooltip(event.target.closest?.(".hero-mini"));positionGenericTooltip(event.target.closest?.("[data-tooltip]"));});
+document.addEventListener("focusin",event=>{positionHeroTooltip(event.target.closest?.(".hero-mini"));positionGenericTooltip(event.target.closest?.("[data-tooltip]"));});
 document.addEventListener("pointerdown",event=>{
   if(event.pointerType!=="touch")return;
   document.querySelectorAll("[data-tooltip].tooltip-open,.hero-mini.tooltip-open,.ban-slot.tooltip-open").forEach(el=>el.classList.remove("tooltip-open"));
   const target=event.target.closest?.(".hero-mini,.ban-slot,[data-tooltip]");
   if(!target)return;
-  positionHeroTooltip(target.closest?.(".hero-mini"));
+  positionHeroTooltip(target.closest?.(".hero-mini"));positionGenericTooltip(target.closest?.("[data-tooltip]"));
   clearTimeout(touchTooltipTimer);
   touchTooltipTimer=setTimeout(()=>target.classList.add("tooltip-open"),350);
 });
