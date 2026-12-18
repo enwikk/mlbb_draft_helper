@@ -690,12 +690,20 @@ async function runAICoach(){
   $("aiCoachInlineStatus").textContent="Loading in background…";
   output.textContent="Preparing a grounded draft read…";
   try{
-    const engine=await loadAIEngine(),facts=coachFacts();
+    let engine=await loadAIEngine(),facts=coachFacts();
     status.textContent="Analyzing the current draft locally…";
-    const response=await engine.chat.completions.create({messages:[
+    const request=()=>engine.chat.completions.create({messages:[
       {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Always state the meta scope when discussing statistical strength. Philippines Pro means professional league data, not Philippine ranked-server data. Patch labels are official balance-change signals, not proof that a hero is automatically strong; weigh them together with current statistics, synergy, counters, lane fit, and map. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. A ban by allies means YOUR TEAM is banning a hero from the ENEMY pool; it does not mean banning an ally. If a phase is incomplete or information is missing, say so and do not fill gaps with generic claims. Mention hero names only when they appear in the supplied facts. Give concise, specific advice with exactly these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. During ban phase, explain why the listed priority ban matters. During pick phase, recommend only from the listed candidates. This is advice, not a guaranteed win prediction."},
       {role:"user",content:JSON.stringify(facts)}
     ],temperature:.2,max_tokens:420});
+    let response;
+    try{response=await request();}catch(error){
+      if(!/disposed|device lost|device.*destroyed/i.test(error?.message||""))throw error;
+      aiEngine=null;
+      status.textContent="Recovering the mobile AI engine…";
+      engine=await loadAIEngine();
+      response=await request();
+    }
     const answer=response.choices?.[0]?.message?.content||"The local coach returned no advice.";
     output.textContent=answer;
     status.textContent="Generated locally on this device.";
