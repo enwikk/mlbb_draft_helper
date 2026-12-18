@@ -540,8 +540,7 @@ function renderStrategyPlaybook(allies,enemies,map){
 }
 function renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map){
   const complete=allies.length===5&&enemies.length===5,box=$("postDraftSummary");
-  box.hidden=!complete;
-  if(!complete)return;
+  box.hidden=false;
   const net=allyEdge-enemyEdge, allyProfile=profile(allies), enemyProfile=profile(enemies);
   const allyMetrics=powerMetrics(allies,enemies,"allies"),enemyMetrics=powerMetrics(enemies,allies,"enemies");
   const weights={lane:.2,objective:.15,synergy:.1,teamfight:.2,mapControl:.15,winTiming:.1,counter:.1};
@@ -553,7 +552,7 @@ function renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map){
   renderPowerScorecard(allyMetrics,enemyMetrics);
   $("summaryEdge").textContent=scoreDelta>0?`+${scoreDelta} SCORE`:scoreDelta<0?`${scoreDelta} SCORE`:"EVEN";
   $("summaryEdge").className="summary-edge "+(scoreDelta>0?"positive":scoreDelta<0?"negative":"even");
-  $("summaryVerdict").textContent=`${edgeText}. Score is based on listed counters, synergies, and composition tools—not a guaranteed match win probability.`;
+  $("summaryVerdict").textContent=`${complete?edgeText:"Draft DNA updates as picks are logged."} Score is based on listed counters, synergies, and composition tools—not a guaranteed match win probability.`;
   const hasFrontline=allyProfile.frontline.yes>0||allyProfile.engage.yes>0;
   const hasScale=allyProfile.scaling.yes>0;
   const allyPlan=hasFrontline?"Use your frontline to start or zone fights, then let your damage dealers hit the nearest safe target.":"Avoid blind 5v5 starts. Trade waves and objectives until you can create a numbers advantage or catch an isolated target.";
@@ -840,4 +839,5 @@ document.addEventListener("pointercancel",()=>clearTimeout(touchTooltipTimer));
 document.addEventListener("contextmenu",event=>{
   if(event.pointerType==="touch"&&event.target.closest?.(".hero-mini,.ban-slot,[data-tooltip]"))event.preventDefault();
 });
+$("dnaMount").append($("postDraftSummary"));
 buildDraftSequence();renderAll();loadHeroes();

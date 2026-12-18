@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MLBB Draft Desk</title>
-  <link rel="stylesheet" href="css/style.css?v=20261218-scorecard3">
-  <script src="js/script.js?v=20261218-scorecard3" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261218-dna-tab1">
+  <script src="js/script.js?v=20261218-dna-tab1" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -81,6 +81,7 @@
           <button type="button" role="tab" id="tab-team" aria-controls="panel-team" aria-selected="false" data-tab="team">Teammates</button>
           <button type="button" role="tab" id="tab-threats" aria-controls="panel-threats" aria-selected="false" data-tab="threats">Counters</button>
           <button type="button" role="tab" id="tab-strategy" aria-controls="panel-strategy" aria-selected="false" data-tab="strategy">Strategy</button>
+          <button type="button" role="tab" id="tab-dna" aria-controls="panel-dna" aria-selected="false" data-tab="dna">Draft DNA</button>
         </div>
         <section id="panel-active" role="tabpanel" aria-labelledby="tab-active" class="advisor-panel">
           <div class="panel-heading"><h3 id="recTitle">Top priority bans</h3><span id="recHint" class="subtle"></span></div>
@@ -130,6 +131,9 @@
             <div class="phase-plan"><h4 id="summaryMapTitle"></h4><div id="summaryPhases" class="phase-cards"></div></div>
             <p class="summary-disclaimer">This is a rules-based draft read, not a guaranteed win probability. Re-check lanes and builds in loading screen.</p>
           </section>
+        </section>
+        <section id="panel-dna" role="tabpanel" aria-labelledby="tab-dna" class="advisor-panel" hidden>
+          <div id="dnaMount"></div>
         </section>
         <div class="composition-strip">
           <div class="panel-heading"><h3>Team needs</h3><span id="scoreSummary" class="subtle">Waiting for picks</span></div>
