@@ -503,8 +503,10 @@ function powerMetrics(team,opponent,side){
   return {
     lane,
     objective:1+p.objective.yes+p.frontline.yes*.35,
+    mapControl:1+p.objective.yes+p.engage.yes*.65+p.cc.yes*.35,
     synergy:1+teamSynergy(team).length,
     teamfight:1+p.frontline.yes+p.engage.yes*.8+p.cc.yes*.55+p.peel.yes*.55,
+    winTiming:1+p.objective.yes*.55+p.engage.yes*.45+p.scaling.yes*.8,
     scaling:1+p.scaling.yes,
     counter:1+counters*1.5
   };
@@ -514,7 +516,7 @@ function percentagePair(a,b){
   return [first,100-first];
 }
 function renderPowerScorecard(allyMetrics,enemyMetrics){
-  const labels={lane:"Lane Power",objective:"Objective Power",synergy:"Synergy Power",teamfight:"Teamfight Power",scaling:"Scaling Power",counter:"Counter Power"};
+  const labels={lane:"Lane Power",teamfight:"Teamfight Power",mapControl:"Map Control",objective:"Objective Power",synergy:"Synergy Power",winTiming:"Win Timing",scaling:"Scaling Power",counter:"Counter Power"};
   $("powerScorecard").innerHTML=Object.entries(labels).map(([key,label])=>{
     const [ally,enemy]=percentagePair(allyMetrics[key],enemyMetrics[key]);
     return `<div class="power-row"><div class="power-row-head"><strong>${label}</strong><span><b class="ally-text">Your ${ally}%</b><b class="enemy-text">Enemy ${enemy}%</b></span></div><div class="power-meter"><span class="ally-fill" style="width:${ally}%"></span><span class="enemy-fill" style="width:${enemy}%"></span></div></div>`;
@@ -542,7 +544,7 @@ function renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map){
   if(!complete)return;
   const net=allyEdge-enemyEdge, allyProfile=profile(allies), enemyProfile=profile(enemies);
   const allyMetrics=powerMetrics(allies,enemies,"allies"),enemyMetrics=powerMetrics(enemies,allies,"enemies");
-  const weights={lane:.25,objective:.2,synergy:.15,teamfight:.2,scaling:.1,counter:.1};
+  const weights={lane:.2,objective:.15,synergy:.1,teamfight:.2,mapControl:.15,winTiming:.1,counter:.1};
   const allyRaw=Object.keys(weights).reduce((n,key)=>n+allyMetrics[key]*weights[key],0),enemyRaw=Object.keys(weights).reduce((n,key)=>n+enemyMetrics[key]*weights[key],0),total=allyRaw+enemyRaw;
   const allyScore=Math.round(allyRaw/total*100),enemyScore=100-allyScore,scoreDelta=allyScore-enemyScore;
   const edgeText=scoreDelta>0?`Your team leads the relative draft score by ${scoreDelta} points`:scoreDelta<0?`Enemy team leads the relative draft score by ${Math.abs(scoreDelta)} points`:"Both teams are even on the relative draft score";
