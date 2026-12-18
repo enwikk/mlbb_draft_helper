@@ -179,14 +179,14 @@ const OFFLINE_MODEL_URL = "https://huggingface.co/sansaks/mlbb-hero-vision/resol
 const OFFLINE_LABELS_URL = "https://huggingface.co/sansaks/mlbb-hero-vision/resolve/main/hero_student_labels.json";
 const CROP_LAYOUTS = {
   wide: {
-    allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
-    enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
+    allyBans: Array.from({length:5},(_,i)=>({x:.04+i*.035,y:.005,w:.03,h:.09})),
+    enemyBans: Array.from({length:5},(_,i)=>({x:.76+i*.035,y:.005,w:.03,h:.09})),
     allies: Array.from({length:5},(_,i)=>({x:.052,y:.105+i*.145,w:.065,h:.12})),
     enemies: Array.from({length:5},(_,i)=>({x:.875,y:.105+i*.145,w:.065,h:.12}))
   },
   standard: {
-    allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
-    enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
+    allyBans: Array.from({length:5},(_,i)=>({x:.04+i*.035,y:.005,w:.03,h:.09})),
+    enemyBans: Array.from({length:5},(_,i)=>({x:.76+i*.035,y:.005,w:.03,h:.09})),
     allies: Array.from({length:5},(_,i)=>({x:.052,y:.105+i*.12,w:.065,h:.12})),
     enemies: Array.from({length:5},(_,i)=>({x:.875,y:.105+i*.12,w:.065,h:.12}))
   }

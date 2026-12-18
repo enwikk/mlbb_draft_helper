@@ -1169,7 +1169,7 @@ footer {
 .manual-import-group label { display:grid; gap:3px; color:var(--muted); font-size:11px; }
 .manual-import-group select { min-width:0; min-height:34px; font-size:11px; }
 .manual-slot-label { display:flex; align-items:center; gap:6px; }
-.manual-slot-label img { width:42px; height:32px; object-fit:cover; border:1px solid var(--line); border-radius:4px; background:#020617; }
+.manual-slot-label img { width:58px; height:40px; object-fit:cover; border:1px solid var(--line); border-radius:4px; background:#020617; }
 .screenshot-actions { justify-content:flex-end; }
 @media(max-width:600px) { .screenshot-content { grid-template-columns:1fr; overflow-y:auto; } .screenshot-results { grid-template-columns:1fr; } .screenshot-preview-wrap img { max-height:38vh; } .import-match { align-items:stretch; flex-direction:column; } .import-match select { max-width:none; width:100%; min-height:40px; } .manual-import-group { grid-template-columns:1fr; } }
 
