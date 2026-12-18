@@ -88,6 +88,7 @@ function parseRate(value) {
   const n=Number(String(value).trim().replace(/%$/,""));
   return Number.isFinite(n)&&n>=0&&n<=100?n:null;
 }
+const formatRate=value=>Number(value).toFixed(2);
 function normalizeHero(record) {
   const d=record?.data||{}, h=d.hero?.data||d.hero||{};
   if(d.hero_id==null || typeof h.name!=="string" || !h.name.trim()) return null;
@@ -126,7 +127,8 @@ async function loadHeroes(){
     loadState="ready";
   }catch(error){console.warn(error);loadState="error";}
   const date=new Date(META_INFO.updated||"");
-  $("metaStatus").textContent=loadState==="error"?"Hero catalogue unavailable":`${HEROES.length} heroes · ${metaError?"Meta unavailable":META_INFO.scopeLabel||"Meta"} · ${Number.isNaN(date.valueOf())?"date unknown":date.toLocaleDateString()}`;
+  const patchLabel=META_INFO.patches?.[0]?.version?` · Patch ${META_INFO.patches[0].version}`:"";
+  $("metaStatus").textContent=loadState==="error"?"Hero catalogue unavailable":`${HEROES.length} heroes · ${metaError?"Meta unavailable":META_INFO.scopeLabel||"Meta"} · ${Number.isNaN(date.valueOf())?"date unknown":date.toLocaleDateString()}${patchLabel}`;
   $("dataNotice").hidden=loadState==="ready"&&!metaError;
   $("dataNotice").textContent=loadState==="error"?"Cannot load js/heroes.json. Keep your original hero catalogue and serve the project over HTTP.":metaError?"Meta stats unavailable. Matchup and lane advice still works; win, pick and ban rates are omitted.":META_INFO.scopeNote||"";
   renderAll();
@@ -402,9 +404,14 @@ function candidateScore(hero,{side="allies",lane=null,replaceIndex=-1,step=null,
   const peers=draft[side].map((id,i)=>i===replaceIndex&&!ban?null:heroAt(id)).filter(Boolean),opponents=teamHeroes(opposite);
   let score=0,reasons=[];
   const add=(value,label,kind="")=>{score+=value;if(label)reasons.push({label,kind});};
+  const patchInfo=hero.stats?.patch;
+  if(patchInfo?.type){
+    const impact=Number(patchInfo.impact)||0;
+    if(impact)add(impact,`${patchInfo.patch||"Recent patch"} ${patchInfo.type}`,"patch");
+  }
   if(ban){
     const br=hero.stats?.banRate,tr=hero.stats?.tier;
-    if(br!=null)add(br*.6,`Ban ${br.toFixed(1)}%`,"stat");
+    if(br!=null)add(br*.6,`Ban ${formatRate(br)}%`,"stat");
     if(tr)add((tierPoints[tr]||0)*2,`Tier ${tr}`,"stat");
     const threats=peers.filter(h=>hero.strong.includes(h.id)||h.weak.includes(hero.id));
     if(threats.length)add(threats.length*12,"Threatens "+threats.map(h=>h.name).slice(0,2).join(", "),"risk");
@@ -427,7 +434,7 @@ function candidateScore(hero,{side="allies",lane=null,replaceIndex=-1,step=null,
     if(types.length>=2&&types.every(x=>x==="physical")&&["magic","magical","mixed"].includes(damageType(hero)))add(6,"Adds magic damage");
     if(types.length>=2&&types.every(x=>["magic","magical"].includes(x))&&["physical","mixed"].includes(damageType(hero)))add(6,"Adds physical damage");
     if(hero.stats?.tier)add(tierPoints[hero.stats.tier]||0,"Tier "+hero.stats.tier,"stat");
-    if(hero.stats?.winRate!=null)add((hero.stats.winRate-50)*.8,`WR ${hero.stats.winRate.toFixed(1)}%`,"stat");
+    if(hero.stats?.winRate!=null)add((hero.stats.winRate-50)*.8,`WR ${formatRate(hero.stats.winRate)}%`,"stat");
     if(personal&&draft.settings.role!=="all"&&hero.roleList.includes(draft.settings.role))add(5,"Preferred role");
     if(!reasons.length)reasons.push({label:"Limited matchup data",kind:"stat"});
   }
@@ -443,6 +450,14 @@ function ranked(step,strictLane=false){
 function reasonHTML(reasons,limit=3){
   const filtered=[...reasons.filter(r=>r.kind!=="stat"),...reasons.filter(r=>r.kind==="stat")];
   return filtered.slice(0,limit).map(r=>`<span class="reason-tag ${r.kind}">${esc(r.label)}</span>`).join("");
+}
+function patchBadge(hero){
+  const patch=hero.stats?.patch;
+  if(!patch?.type)return "";
+  const arrow=patch.type==="buff"?String.fromCharCode(8593):patch.type==="nerf"?String.fromCharCode(8595):"";
+  const label=patch.type==="buff"?"Buffed":patch.type==="nerf"?"Nerfed":"Adjusted";
+  const title=`${patch.patch||"Recent patch"} · ${label}: ${patch.summary||"Balance change recorded."}`;
+  return `<span class="patch-indicator ${esc(patch.type)}" data-tooltip="${esc(title)}" tabindex="0" aria-label="${esc(title)}">${arrow} ${label}</span>`;
 }
 function teamSynergy(team){
   const pairs=[];
@@ -506,7 +521,7 @@ function renderAdvisor(){
   recommendations.slice(0,3).forEach((item,i)=>{
     const h=item.hero,card=document.createElement("div");card.className="rec-card";
     const actionLabel=step.type==="pick"&&step.side==="enemies"?"Log enemy pick":`Log ${step.type}`;
-    card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div><div class="rec-main"><div class="rec-title"><strong>${i+1}. ${esc(h.name)}</strong><span class="rec-meta">${esc(h.role)} · ${esc(h.laneList.join("/")||"Unknown lane")}</span></div><div class="rec-reasons">${reasonHTML(item.reasons)}</div></div><div class="rec-action"><span class="rec-score">${Math.round(item.score)} pts</span><button type="button">${actionLabel}</button></div>`;
+    card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div><div class="rec-main"><div class="rec-title"><strong>${i+1}. ${esc(h.name)}</strong>${patchBadge(h)}<span class="rec-meta">${esc(h.role)} · ${esc(h.laneList.join("/")||"Unknown lane")}</span></div><div class="rec-reasons">${reasonHTML(item.reasons)}</div></div><div class="rec-action"><span class="rec-score">${Math.round(item.score)} pts</span><button type="button">${actionLabel}</button></div>`;
     card.querySelector("button").onclick=()=>handleHeroClick(h);$("recList").append(card);
   });
   if(!recommendations.length)$("recList").innerHTML=`<p class="empty-state">${loadState==="loading"?"Loading heroes…":step?.type==="ban"?"No supported priority bans left. Browse the hero catalogue to log a ban.":step?"No eligible candidates with known lane fit. Browse the catalogue below.":"All slots logged."}</p>`;
@@ -523,6 +538,7 @@ function renderAdvisor(){
     return `<div class="threat-card"><strong>${esc(h.name)}</strong> <span class="subtle">· ${esc(h.laneList.join("/")||"Lane unknown")}</span><br>Listed counters: ${matches.length?matches.map(x=>esc(x.hero.name)).join(", "):"No available listed counter"}</div>`;
   }).join("")||'<p class="subtle">Log enemy heroes to reveal source-listed counters.</p>';
   $("picksInfo").innerHTML=[...allies.map(h=>({h,side:"Ally"})),...enemies.map(h=>({h,side:"Enemy"}))].map(({h,side})=>`<div class="pick-info-card"><strong>${side}: ${esc(h.name)}</strong> · ${esc(h.role)} · ${esc(h.laneList.join("/")||"Unknown")}${h.stats?.winRate!=null?" · WR "+h.stats.winRate.toFixed(1)+"%":""}</div>`).join("")||'<p class="subtle">No picks yet.</p>';
+  $("picksInfo").querySelectorAll(".pick-info-card").forEach(card=>{card.innerHTML=card.innerHTML.replace(/(WR\s+)(\d+(?:\.\d+)?)(%)/,(_,prefix,value,suffix)=>prefix+formatRate(value)+suffix);});
   const p=profile(allies),missing=LANES.filter(l=>!draft.allyLanes.some((assigned,i)=>assigned===l&&draft.allies[i]!=null));
   const needs=missing.map(l=>({label:l+" open",kind:"warn"}));
   if(!missing.length)needs.push({label:"All lanes assigned",kind:"good"});
@@ -569,8 +585,11 @@ function renderCatalogue(){
   visible.forEach(h=>{
     const reason=unavailableReason(h,step),rec=strictTop.get(h.id),score=rankMap.get(h.id),card=document.createElement("button"); const alreadyBanned=step?.type==="ban"&&allBanned().has(h.id);
     card.type="button";card.className="hero-mini"+(reason?" is-unavailable":"")+(rec?" recommended":"");
+    const moveTooltip=()=>{if(card.title){card.dataset.tooltip=card.title.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)%/g,(_,label,value)=>`${label} ${formatRate(value)}%`);card.removeAttribute("title");}};
+    card.addEventListener("mouseenter",moveTooltip);card.addEventListener("focus",moveTooltip);
     card.disabled=!!reason||!step;card.title=[h.name,h.role,h.laneList.join("/"),h.stats?.winRate!=null?"WR "+h.stats.winRate+"%":"",...(score?.reasons.map(r=>r.label)||[])].filter(Boolean).join(" · ");
-    card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div>${reason?`<span class="unavailable-label">${esc(reason)}</span>`:""}<div class="mini-name">${esc(h.name)}</div><div class="mini-role">${esc(h.role)} · ${esc(h.laneList.join("/")||"?")}</div><div class="mini-badges">${rec?`<span class="mini-badge recommended">#${rec}</span>`:""}${alreadyBanned&&!reason?'<span class="mini-badge ban">Logged ban</span>':""}${h.stats?.tier?`<span class="mini-badge tier">${esc(h.stats.tier)}</span>`:""}${h.stats?.winRate!=null?`<span class="mini-badge">WR ${h.stats.winRate.toFixed(1)}%</span>`:""}${step?.type==="ban"&&h.stats?.banRate!=null?`<span class="mini-badge ban">BAN ${h.stats.banRate.toFixed(0)}%</span>`:""}</div>`;
+    card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div>${reason?`<span class="unavailable-label">${esc(reason)}</span>`:""}<div class="mini-name">${esc(h.name)}</div><div class="mini-role">${esc(h.role)} · ${esc(h.laneList.join("/")||"?")}</div><div class="mini-badges">${rec?`<span class="mini-badge recommended">#${rec}</span>`:""}${patchBadge(h)}${alreadyBanned&&!reason?'<span class="mini-badge ban">Logged ban</span>':""}${h.stats?.tier?`<span class="mini-badge tier">${esc(h.stats.tier)}</span>`:""}${h.stats?.winRate!=null?`<span class="mini-badge">WR ${h.stats.winRate.toFixed(1)}%</span>`:""}${step?.type==="ban"&&h.stats?.banRate!=null?`<span class="mini-badge ban">BAN ${h.stats.banRate.toFixed(0)}%</span>`:""}</div>`;
+    card.querySelectorAll(".mini-badge").forEach(b=>{b.textContent=b.textContent.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)/,(_,label,value)=>`${label} ${formatRate(value)}%`);});
     card.onclick=()=>handleHeroClick(h);$("grid").append(card);
   });
   if(!visible.length)$("grid").innerHTML='<p class="empty-state">'+(loadState==="loading"?"Loading heroes…":"No heroes match the current filters.")+"</p>";
@@ -600,7 +619,7 @@ function syncControls(){
   document.querySelectorAll(".chip").forEach(b=>{const on=filterState[b.dataset.group]===b.dataset.kind;b.classList.toggle("active",on);b.setAttribute("aria-pressed",String(on));});
   $("undoBtn").disabled=!historyStack.length;$("redoBtn").disabled=!redoStack.length;
 }
-function renderAll(){syncControls();renderBoard();renderAdvisor();renderTabs();renderCatalogue();}
+function renderAll(){syncControls();renderBoard();renderAdvisor();renderTabs();renderCatalogue();upgradeTooltips();}
 let aiEngine=null, aiLoading=null;
 const AI_MODEL="Llama-3.2-1B-Instruct-q4f16_1-MLC";
 function coachFacts(){
@@ -608,7 +627,8 @@ function coachFacts(){
   const recommendations=step?ranked(step,true).slice(0,5).map(x=>({hero:x.hero.name,score:Math.round(x.score),reasons:x.reasons.map(r=>r.label)})):[];
   const needs=[...document.querySelectorAll("#compositionPills .pill")].map(x=>x.textContent.trim());
   const currentAction=step?.type==="ban"?(step.side==="allies"?"Your team is banning one hero from the enemy pool.":"The enemy team is banning; record it and prepare for the next ally action."):step?.type==="pick"?(step.side==="allies"?"Your team is selecting a hero for the listed ally slot.":"The enemy team is selecting a hero; prepare a response, but do not treat it as your pick."):"Draft complete; summarize the final matchup.";
-  return {meta:{scope:META_INFO.scopeLabel||"Unknown",note:META_INFO.scopeNote||""},draft:{format:draft.settings.format,rank:draft.settings.rank,firstPick:draft.settings.side,map:map.name,currentStep:step?`${step.side} ${step.type} ${step.index+1}`:"complete",currentAction},allies:allies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),enemies:enemies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),teamNeeds:needs,topCandidates:recommendations,mapGuidance:map.tips};
+  const recentPatches=(META_INFO.patches||[]).slice(0,2).map(p=>({version:p.version,date:p.date,heroes:p.heroes||[]}));
+  return {meta:{scope:META_INFO.scopeLabel||"Unknown",note:META_INFO.scopeNote||"",patches:recentPatches},draft:{format:draft.settings.format,rank:draft.settings.rank,firstPick:draft.settings.side,map:map.name,currentStep:step?`${step.side} ${step.type} ${step.index+1}`:"complete",currentAction},allies:allies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),enemies:enemies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),teamNeeds:needs,topCandidates:recommendations,mapGuidance:map.tips};
 }
 async function loadAIEngine(){
   if(aiEngine)return aiEngine;
@@ -645,7 +665,7 @@ async function runAICoach(){
     const engine=await loadAIEngine(),facts=coachFacts();
     status.textContent="Analyzing the current draft locally…";
     const response=await engine.chat.completions.create({messages:[
-      {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Always state the meta scope when discussing statistical strength. Philippines Pro means professional league data, not Philippine ranked-server data. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. A ban by allies means YOUR TEAM is banning a hero from the ENEMY pool; it does not mean banning an ally. If a phase is incomplete or information is missing, say so and do not fill gaps with generic claims. Mention hero names only when they appear in the supplied facts. Give concise, specific advice with exactly these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. During ban phase, explain why the listed priority ban matters. During pick phase, recommend only from the listed candidates. This is advice, not a guaranteed win prediction."},
+      {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Always state the meta scope when discussing statistical strength. Philippines Pro means professional league data, not Philippine ranked-server data. Patch labels are official balance-change signals, not proof that a hero is automatically strong; weigh them together with current statistics, synergy, counters, lane fit, and map. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. A ban by allies means YOUR TEAM is banning a hero from the ENEMY pool; it does not mean banning an ally. If a phase is incomplete or information is missing, say so and do not fill gaps with generic claims. Mention hero names only when they appear in the supplied facts. Give concise, specific advice with exactly these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. During ban phase, explain why the listed priority ban matters. During pick phase, recommend only from the listed candidates. This is advice, not a guaranteed win prediction."},
       {role:"user",content:JSON.stringify(facts)}
     ],temperature:.2,max_tokens:420});
     const answer=response.choices?.[0]?.message?.content||"The local coach returned no advice.";
@@ -693,5 +713,31 @@ document.addEventListener("keydown",e=>{
   if(e.key==="/"&&!e.ctrlKey&&!e.metaKey){e.preventDefault();$("searchInput").focus();}
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"){e.preventDefault();e.shiftKey?redoDraft():undoDraft();}
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="y"){e.preventDefault();redoDraft();}
+});
+function upgradeTooltips(root=document){
+  root.querySelectorAll("[title]").forEach(el=>{
+    const text=el.getAttribute("title");
+    if(!text)return;
+    el.dataset.tooltip=text.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)%/g,(_,label,value)=>`${label} ${formatRate(value)}%`);
+    el.removeAttribute("title");
+  });
+}
+upgradeTooltips();
+new MutationObserver(mutations=>mutations.forEach(m=>{
+  if(m.type==="attributes"&&m.attributeName==="title")upgradeTooltips(m.target.parentElement||document);
+})).observe(document.body,{subtree:true,attributes:true,attributeFilter:["title"]});
+let touchTooltipTimer=null;
+document.addEventListener("pointerdown",event=>{
+  if(event.pointerType!=="touch")return;
+  document.querySelectorAll("[data-tooltip].tooltip-open").forEach(el=>el.classList.remove("tooltip-open"));
+  const target=event.target.closest?.("[data-tooltip]");
+  if(!target)return;
+  clearTimeout(touchTooltipTimer);
+  touchTooltipTimer=setTimeout(()=>target.classList.add("tooltip-open"),350);
+});
+document.addEventListener("pointerup",event=>{if(event.pointerType==="touch")clearTimeout(touchTooltipTimer);});
+document.addEventListener("pointercancel",()=>clearTimeout(touchTooltipTimer));
+document.addEventListener("contextmenu",event=>{
+  if(event.pointerType==="touch"&&event.target.closest?.("[data-tooltip]"))event.preventDefault();
 });
 buildDraftSequence();renderAll();loadHeroes();

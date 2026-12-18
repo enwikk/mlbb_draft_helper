@@ -100,6 +100,77 @@ async function fetchPhilippinesProStats() {
   }
 }
 
+function stripHtml(value) {
+  return String(value || '')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/p>|<\/div>|<\/h[1-6]>/gi, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&gt;/gi, '>')
+    .replace(/&lt;/gi, '<')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&quot;/gi, '"')
+    .replace(/\r/g, '')
+}
+
+function patchKind(symbol, context = '') {
+  if (symbol.codePointAt?.(0) === 8593) return 'buff'
+  if (symbol.codePointAt?.(0) === 8595) return 'nerf'
+  if (symbol === '↑' || /\bbuff(?:ed)?\b/i.test(context)) return 'buff'
+  if (symbol === '↓' || /\bnerf(?:ed)?\b/i.test(context)) return 'nerf'
+  return 'adjustment'
+}
+
+async function fetchPatchNotes(catalogue) {
+  try {
+    const listResponse = await fetch('https://arena.fastapicloud.dev/api/news?channel=patch&size=5&lang=en')
+    if (!listResponse.ok) throw new Error(`patch list HTTP ${listResponse.status}`)
+    const listJson = await listResponse.json()
+    const records = extractArray(listJson?.data ?? listJson)
+    const patches = []
+    const byHero = {}
+    for (const record of records) {
+      const id = record?.id
+      const title = record?.data?.title
+      if (!id || !title) continue
+      const articleResponse = await fetch(`https://arena.fastapicloud.dev/api/news/${id}?lang=en`)
+      if (!articleResponse.ok) continue
+      const articleJson = await articleResponse.json()
+      const article = articleJson?.data?.records?.[0]?.data
+      if (!article?.body) continue
+      const text = stripHtml(article.body)
+      const patch = {
+        version: String(title).replace(/\s+PATCH NOTES.*$/i, '').trim(),
+        title,
+        date: article.start_time ? new Date(Number(article.start_time)).toISOString() : null,
+        source: `https://arena.fastapicloud.dev/api/news/${id}`,
+        heroes: []
+      }
+      for (const heroName of Object.keys(catalogue)) {
+        const escaped = heroName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+        const match = text.match(new RegExp(`\\[${escaped}\\]\\s*\\((↑|↓|~)\\)`, 'i'))
+        const marker = match || text.match(new RegExp(`\\[${escaped}\\]\\s*\\(([^)]+)\\)`, 'i'))
+        if (!marker) continue
+        const context = text.slice(Math.max(0, marker.index - 260), marker.index + 700)
+        const type = patchKind(marker[1], context)
+        const impact = type === 'buff' ? 3 : type === 'nerf' ? -3 : 0
+        const summary = text.slice(marker.index).split(/\n+/).map(line => line.trim()).filter(Boolean).slice(1, 4).join(' ').replace(/\s+/g, ' ').slice(0, 280)
+        const entry = { hero: heroName, type, impact, patch: patch.version, summary: summary || `${type} in ${patch.version}` }
+        patch.heroes.push(entry)
+        if (!byHero[heroName]) byHero[heroName] = entry
+      }
+      patches.push(patch)
+    }
+    const latest = patches[0]
+    console.log(`Patch notes: ${patches.length} patches, ${latest?.heroes?.length || 0} parsed hero changes in ${latest?.version || 'unknown'}`)
+    return { patches, byHero }
+  } catch (err) {
+    console.warn('Patch notes failed:', err.message)
+    return { patches: [], byHero: {} }
+  }
+}
+
 /* Skin image manifest generation removed with the screenshot importer.
 async function fetchMlbbdexSkins(catalogue) {
   const skins = []
@@ -147,6 +218,10 @@ async function updateMeta() {
     throw new Error('No data from either Rone Arena or MLBBDex')
   }
 
+  // 3. Official patch notes. Patch impact is intentionally a small signal;
+  // current performance and composition fit remain more important.
+  const patchData = await fetchPatchNotes(catalogue)
+
   const meta = {
     updated: new Date().toISOString(),
     source: 'Rone Arena (mlbb-sdk) + MLBBDex API',
@@ -164,7 +239,7 @@ async function updateMeta() {
     catalogueByLower[norm(name)] = name
   }
 
-  // 3. Merge ranking stats (win/pick/ban/tier)
+  // 4. Merge ranking stats (win/pick/ban/tier)
   for (const r of records) {
     const row = r?.data && typeof r.data === 'object' ? r.data : r
     // mlbb-sdk returns HeroRankStat as main_hero.data.name.
@@ -182,17 +257,20 @@ async function updateMeta() {
     if (row.tier) meta.heroes[name].tier = row.tier
   }
 
-  // 4. Merge catalogue roles/lanes/slug (and direct rates if present)
+  // 5. Merge catalogue roles/lanes/slug (and direct rates if present)
   for (const [name, h] of Object.entries(catalogue)) {
     if (!meta.heroes[name]) meta.heroes[name] = {}
     meta.heroes[name].role = h.role || meta.heroes[name].role || null
     meta.heroes[name].lane = h.lane || meta.heroes[name].lane || null
     meta.heroes[name].slug = h.slug || meta.heroes[name].slug || null
+    if (patchData.byHero[name]) meta.heroes[name].patch = patchData.byHero[name]
     if (meta.heroes[name].winRate == null && h.winRate != null) meta.heroes[name].winRate = rateOrNull(h.winRate)
     if (meta.heroes[name].pickRate == null && h.pickRate != null) meta.heroes[name].pickRate = rateOrNull(h.pickRate)
     if (meta.heroes[name].banRate == null && h.banRate != null) meta.heroes[name].banRate = rateOrNull(h.banRate)
     if (!meta.heroes[name].tier && h.tier) meta.heroes[name].tier = h.tier
   }
+
+  meta.patches = patchData.patches
 
   fs.writeFileSync('js/meta.json', JSON.stringify(meta, null, 2))
   console.log(`Saved meta.json for ${Object.keys(meta.heroes).length} heroes.`)
@@ -225,13 +303,16 @@ async function updateMeta() {
         banRate: bans > 0 && totalBans ? bans / totalBans * 100 : null,
         picks, bans, wins
       }
+      if (patchData.byHero[name]) phMeta.heroes[name].patch = patchData.byHero[name]
     }
     for (const [name, h] of Object.entries(catalogue)) {
       if (!phMeta.heroes[name]) phMeta.heroes[name] = {}
       phMeta.heroes[name].role = h.role || null
       phMeta.heroes[name].lane = h.lane || null
       phMeta.heroes[name].slug = h.slug || null
+      if (patchData.byHero[name]) phMeta.heroes[name].patch = patchData.byHero[name]
     }
+    phMeta.patches = patchData.patches
     fs.writeFileSync('js/meta-ph-pro.json', JSON.stringify(phMeta, null, 2))
     console.log(`Saved meta-ph-pro.json for ${Object.keys(phMeta.heroes).length} heroes.`)
   }

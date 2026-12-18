@@ -242,6 +242,51 @@ h3 {
   overflow:hidden;
 }
 
+[data-tooltip]::after {
+  content:attr(data-tooltip);
+  position:absolute;
+  z-index:50;
+  left:50%;
+  bottom:calc(100% + 10px);
+  width:min(300px,calc(100vw - 28px));
+  max-height:160px;
+  overflow:auto;
+  padding:10px 12px 10px 14px;
+  border:1px solid rgba(133,190,226,.42);
+  border-radius:11px;
+  background:linear-gradient(135deg,rgba(24,49,72,.96),rgba(9,19,33,.97));
+  color:#edf7ff;
+  box-shadow:0 14px 32px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.12),inset 3px 0 0 #6ed8c0;
+  backdrop-filter:blur(14px) saturate(135%);
+  -webkit-backdrop-filter:blur(14px) saturate(135%);
+  font-size:11px;
+  font-weight:550;
+  letter-spacing:.01em;
+  line-height:1.45;
+  text-align:left;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  pointer-events:none;
+  opacity:0;
+  transform:translate(-50%,7px) scale(.97);
+  transform-origin:bottom center;
+  transition:opacity .16s ease,transform .16s ease;
+}
+
+[data-tooltip] {
+  touch-action:manipulation;
+}
+
+[data-tooltip]:hover::after,
+[data-tooltip]:focus-visible::after,
+[data-tooltip].tooltip-open::after {
+  opacity:1;
+  transform:translate(-50%,0) scale(1);
+}
+
+.hero-mini[data-tooltip]::after { bottom:calc(100% + 8px); }
+.patch-indicator[data-tooltip]::after { width:min(330px,calc(100vw - 28px)); }
+
 .enemies-ban-wing .ban-slot {
   border-color:#6f4956;
   background:#221923;
@@ -651,6 +696,21 @@ h3 {
   color:var(--muted);
 }
 
+.patch-indicator {
+  display:inline-flex;
+  align-items:center;
+  gap:2px;
+  font-size:10px;
+  font-weight:700;
+  border-radius:4px;
+  padding:1px 5px;
+  cursor:help;
+}
+
+.patch-indicator.buff { color:#a9f0c9; background:#1d4939; }
+.patch-indicator.nerf { color:#ffc0c7; background:#4a2730; }
+.patch-indicator.adjustment { color:#ecd397; background:#413824; }
+
 .rec-reasons {
   display:flex;
   gap:4px;
@@ -948,7 +1008,7 @@ h3 {
   border-radius:8px;
   padding:6px;
   font-weight:400;
-  overflow:hidden;
+  overflow:visible;
 }
 
 .hero-mini .avatar-wrap {
