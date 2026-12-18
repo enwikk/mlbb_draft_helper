@@ -205,9 +205,9 @@ function renderManualCrops(){
 }
 function inferBanCount(){
   if(!importedImage?.naturalWidth)return 5;
-  const canvas=document.createElement("canvas"),ctx=canvas.getContext("2d"),w=200,h=40;canvas.width=w;canvas.height=h;ctx.drawImage(importedImage,0,0,importedImage.naturalWidth*.34,importedImage.naturalHeight*.1,0,0,w,h);const data=ctx.getImageData(0,0,w,h).data;
-  const score=x=>{let colorful=0,total=0;for(let yy=4;yy<34;yy+=2)for(let xx=Math.round(x*w);xx<Math.round((x+.025)*w);xx+=2){const i=(yy*w+xx)*4,r=data[i]/255,g=data[i+1]/255,b=data[i+2]/255,max=Math.max(r,g,b),min=Math.min(r,g,b);if(max-min>.18&&max>.2)colorful++;total++;}return colorful/Math.max(1,total);};
-  const scores=[.12,.22,.32,.42,.52].map(score),count=scores.filter(v=>v>.18).length;return count>=3&&count<=5?count:5;
+  const canvas=document.createElement("canvas"),ctx=canvas.getContext("2d"),w=500,h=50;canvas.width=w;canvas.height=h;
+  const countClusters=(x0,x1)=>{ctx.clearRect(0,0,w,h);ctx.drawImage(importedImage,importedImage.naturalWidth*x0,0,importedImage.naturalWidth*(x1-x0),importedImage.naturalHeight*.09,0,0,w,h);const data=ctx.getImageData(0,0,w,h).data,signal=[];for(let x=0;x<w;x+=2){let hits=0,total=0;for(let y=4;y<42;y+=2){const i=(y*w+x)*4,r=data[i]/255,g=data[i+1]/255,b=data[i+2]/255,max=Math.max(r,g,b),min=Math.min(r,g,b);if(max-min>.25&&max>.28)hits++;total++;}signal.push(hits/Math.max(1,total));}let count=0,inRun=false,run=0,gap=0;for(const value of signal){if(value>.16){if(!inRun){inRun=true;run=0;count++;}run++;gap=0;}else if(inRun){gap++;if(gap>5){inRun=false;run=0;}}}return Math.max(0,Math.min(5,count));};
+  const count=Math.round((countClusters(0,.34)+countClusters(.66,1))/2);return count>=3&&count<=5?count:4;
 }
 function tensorForCrop(spec){
   const source=document.createElement("canvas"),ctx=source.getContext("2d"),pixels=new Float32Array(1*3*224*224);
