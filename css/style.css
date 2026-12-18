@@ -367,6 +367,19 @@ h3 {
   .hero-mini.tooltip-open .hero-tooltip {
     transform:translate(0,0) scale(1);
   }
+
+  .hero-mini.tooltip-right .hero-tooltip {
+    left:auto;
+    right:0;
+    transform:translate(0,7px) scale(.97);
+    transform-origin:bottom right;
+  }
+
+  .hero-mini.tooltip-right:hover .hero-tooltip,
+  .hero-mini.tooltip-right:focus-visible .hero-tooltip,
+  .hero-mini.tooltip-right.tooltip-open .hero-tooltip {
+    transform:translate(0,0) scale(1);
+  }
 }
 
 .enemies-ban-wing .ban-slot {

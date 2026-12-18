@@ -750,11 +750,19 @@ new MutationObserver(mutations=>mutations.forEach(m=>{
   if(m.type==="attributes"&&m.attributeName==="title")upgradeTooltips(m.target.parentElement||document);
 })).observe(document.body,{subtree:true,attributes:true,attributeFilter:["title"]});
 let touchTooltipTimer=null;
+function positionHeroTooltip(card){
+  if(!card)return;
+  const roomRight=window.innerWidth-card.getBoundingClientRect().left;
+  card.classList.toggle("tooltip-right",roomRight<255);
+}
+document.addEventListener("pointerover",event=>positionHeroTooltip(event.target.closest?.(".hero-mini")));
+document.addEventListener("focusin",event=>positionHeroTooltip(event.target.closest?.(".hero-mini")));
 document.addEventListener("pointerdown",event=>{
   if(event.pointerType!=="touch")return;
   document.querySelectorAll("[data-tooltip].tooltip-open,.hero-mini.tooltip-open,.ban-slot.tooltip-open").forEach(el=>el.classList.remove("tooltip-open"));
   const target=event.target.closest?.(".hero-mini,.ban-slot,[data-tooltip]");
   if(!target)return;
+  positionHeroTooltip(target.closest?.(".hero-mini"));
   clearTimeout(touchTooltipTimer);
   touchTooltipTimer=setTimeout(()=>target.classList.add("tooltip-open"),350);
 });
