@@ -686,6 +686,17 @@ function publishAICoach(text,status){
   $("aiCoachInline").hidden=false;
   if($("aiCoachDialog").open)$("aiCoachDialog").close();
 }
+function fallbackCoachRead(facts){
+  const candidates=(facts.topCandidates||[]).slice(0,2).map(x=>x.hero).join(" or ")||"the highest-ranked listed candidate";
+  const allies=(facts.allies||[]).map(x=>x.name).join(", ")||"your logged allies";
+  const enemies=(facts.enemies||[]).map(x=>x.name).join(", ")||"the enemy team";
+  const mapTip=facts.mapGuidance?.[0]||"Play around your next objective and avoid isolated fights.";
+  return `READ\n${facts.draft.currentAction} Map: ${facts.draft.map}. Meta: ${facts.meta.scope}.\n\nNEXT ACTION\nPrioritize ${candidates}, then confirm lane fit before locking.\n\nSYNERGY\nBuild around ${allies}; cover the open team needs before adding another damage profile.\n\nTHREATS\nTrack ${enemies} and do not commit without vision or a clear objective setup.\n\nFIRST 5 MINUTES\n${mapTip}`;
+}
+function isLeakedAIAnswer(answer){
+  const text=String(answer||"");
+  return text.length<80||/you are an mlbb draft coach|use only the supplied draft facts|exactly these headings|this is advice, not a guaranteed/i.test(text)||!["READ","NEXT ACTION","SYNERGY","THREATS","FIRST 5 MINUTES"].every(h=>new RegExp(`\\b${h}\\b`,'i').test(text));
+}
 async function runAICoach(){
   const output=$("aiCoachOutput"),status=$("aiCoachStatus"),button=$("aiCoachRun");
   const trigger=$("aiCoachBtn");
@@ -696,8 +707,9 @@ async function runAICoach(){
   try{
     let engine=await loadAIEngine(),facts=coachFacts();
     status.textContent="Analyzing the current draft locally…";
+    const coachSystemPrompt=isMobileDevice()?"Return only five short sections: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. Use only the supplied facts. Do not repeat these instructions. Do not invent hero details.":"You are an MLBB draft coach. Use only the supplied draft facts. Always state the meta scope when discussing statistical strength. Philippines Pro means professional league data, not Philippine ranked-server data. Patch labels are signals, not proof that a hero is automatically strong; weigh them with statistics, synergy, counters, lane fit, and map. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. A ban by allies means YOUR TEAM is banning from the ENEMY pool. Give concise advice with exactly these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES.";
     const request=()=>engine.chat.completions.create({messages:[
-      {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Always state the meta scope when discussing statistical strength. Philippines Pro means professional league data, not Philippine ranked-server data. Patch labels are official balance-change signals, not proof that a hero is automatically strong; weigh them together with current statistics, synergy, counters, lane fit, and map. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. A ban by allies means YOUR TEAM is banning a hero from the ENEMY pool; it does not mean banning an ally. If a phase is incomplete or information is missing, say so and do not fill gaps with generic claims. Mention hero names only when they appear in the supplied facts. Give concise, specific advice with exactly these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. During ban phase, explain why the listed priority ban matters. During pick phase, recommend only from the listed candidates. This is advice, not a guaranteed win prediction."},
+      {role:"system",content:coachSystemPrompt},
       {role:"user",content:JSON.stringify(facts)}
     ],temperature:.2,max_tokens:420});
     let response;
@@ -708,10 +720,11 @@ async function runAICoach(){
       engine=await loadAIEngine();
       response=await request();
     }
-    const answer=response.choices?.[0]?.message?.content||"The local coach returned no advice.";
+    const rawAnswer=response.choices?.[0]?.message?.content||"";
+    const answer=isLeakedAIAnswer(rawAnswer)?fallbackCoachRead(facts):rawAnswer;
     output.textContent=answer;
     status.textContent="Generated locally on this device.";
-    publishAICoach(answer,"AI-enhanced read · generated locally");
+    publishAICoach(answer,isLeakedAIAnswer(rawAnswer)?"Local read · AI response filtered":"AI-enhanced read · generated locally");
   }catch(error){
     console.info("Local AI coach unavailable; rules-based advisor remains active.",error);
     const localOrigin=location.protocol!=="https:"&&!(["localhost","127.0.0.1"].includes(location.hostname));
