@@ -373,7 +373,24 @@ function renderBoard(){
     $(ally?"allyBanCount":"enemyBanCount").textContent=bans.filter((_,i)=>isLogged({type:"ban",side,index:i})).length+"/"+bans.length;
   }
 }
-function strategyValue(hero,key){const v=hero.stats?.strategy?.[key]??hero.stats?.[key];return v===true||v===1||v==="true"?true:v===false||v===0||v==="false"?false:null;}
+function strategyValue(hero,key){
+  const v=hero.stats?.strategy?.[key]??hero.stats?.[key];
+  if(v===true||v===1||v==="true")return true;
+  if(v===false||v===0||v==="false")return false;
+  const roles=new Set((hero.roleList||[hero.role]).map(r=>String(r).toLowerCase()));
+  const lane=hero.laneList||[];
+  const derived={
+    frontline:roles.has("tank")||roles.has("fighter"),
+    engage:roles.has("tank")||roles.has("fighter")||roles.has("support")&&lane.includes("Roam"),
+    cc:roles.has("tank")||roles.has("support")||roles.has("mage"),
+    peel:roles.has("tank")||roles.has("support"),
+    sustain:roles.has("tank")||roles.has("fighter")||roles.has("support"),
+    burst:roles.has("assassin")||roles.has("mage"),
+    scaling:roles.has("marksman")||roles.has("mage")||roles.has("assassin"),
+    objective:roles.has("marksman")||roles.has("fighter")||lane.includes("Jungle")
+  };
+  return Object.hasOwn(derived,key)?derived[key]:null;
+}
 function damageType(h){return String(h.stats?.strategy?.damageType??h.stats?.damageType??"").toLowerCase();}
 function profile(team){
   return Object.fromEntries(STRATEGY_FIELDS.map(k=>[k,{yes:team.filter(h=>strategyValue(h,k)===true).length,known:team.filter(h=>strategyValue(h,k)!==null).length}]));
@@ -397,10 +414,13 @@ function candidateScore(hero,{side="allies",lane=null,replaceIndex=-1,step=null,
     if(counters.length)add(counters.length*20,"Counters "+counters.map(h=>h.name).slice(0,2).join(", "));
     if(risks.length)add(-risks.length*12,"Risk: "+risks.map(h=>h.name).slice(0,2).join(", "),"risk");
     const allies=peers.filter(h=>hero.assist.includes(h.id)||h.assist.includes(hero.id));
-    if(allies.length)add(allies.length*8,"Synergy: "+allies.map(h=>h.name).slice(0,2).join(", "));
+    if(allies.length)add(allies.length*12,"Synergy: "+allies.map(h=>h.name).slice(0,2).join(", "));
+    const missingCapabilities=["frontline","engage","cc","peel","sustain","burst","scaling","objective"].filter(field=>{
+      const p=profile(peers);return p[field].known===peers.length&&p[field].yes===0&&strategyValue(hero,field)===true;
+    });
+    if(missingCapabilities.length)add(Math.min(18,missingCapabilities.length*4),"Fills "+missingCapabilities.slice(0,2).join(" + "));
     if(peers.length<2&&hero.laneList.length>1)add(Math.min(8,(hero.laneList.length-1)*4),"Flex pick");
     const p=profile(peers);
-    for(const field of ["frontline","engage","cc","peel","objective"]){if(peers.length&&p[field].known===peers.length&&p[field].yes===0&&strategyValue(hero,field)===true)add(5,"Adds "+field);}
     const types=peers.map(damageType);
     if(types.length>=2&&types.every(x=>x==="physical")&&["magic","magical","mixed"].includes(damageType(hero)))add(6,"Adds magic damage");
     if(types.length>=2&&types.every(x=>["magic","magical"].includes(x))&&["physical","mixed"].includes(damageType(hero)))add(6,"Adds physical damage");
@@ -422,6 +442,14 @@ function reasonHTML(reasons,limit=3){
   const filtered=[...reasons.filter(r=>r.kind!=="stat"),...reasons.filter(r=>r.kind==="stat")];
   return filtered.slice(0,limit).map(r=>`<span class="reason-tag ${r.kind}">${esc(r.label)}</span>`).join("");
 }
+function teamSynergy(team){
+  const pairs=[];
+  for(let i=0;i<team.length;i++)for(let j=i+1;j<team.length;j++){
+    const a=team[i],b=team[j];
+    if(a.assist.includes(b.id)||b.assist.includes(a.id))pairs.push(`${a.name} + ${b.name}`);
+  }
+  return pairs;
+}
 function renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map){
   const complete=allies.length===5&&enemies.length===5,box=$("postDraftSummary");
   box.hidden=!complete;
@@ -435,6 +463,8 @@ function renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map){
   const hasScale=allyProfile.scaling.yes>0;
   const allyPlan=hasFrontline?"Use your frontline to start or zone fights, then let your damage dealers hit the nearest safe target.":"Avoid blind 5v5 starts. Trade waves and objectives until you can create a numbers advantage or catch an isolated target.";
   $("summaryWinCondition").textContent=hasScale?allyPlan+" Your scaling gives you permission to play for clean Lord setups instead of forcing early fights.":allyPlan+" Look to create an early tempo lead before the enemy’s late-game tools come online.";
+  const synergies=teamSynergy(allies), allyNeeds=["frontline","engage","cc","peel","objective"].filter(k=>allyProfile[k].yes===0);
+  $("summarySynergy").textContent=synergies.length?`Registered combinations: ${synergies.slice(0,3).join(", ")}. Prioritize fights where those heroes can connect their abilities.`:allyNeeds.length?`No direct pair synergy is listed. Play around your strongest role interaction and avoid isolated fights; the main gaps are ${allyNeeds.slice(0,2).join(" and ")}.`:"No direct pair synergy is listed. Use disciplined front-to-back positioning and fight around your clearest engage.";
   const counterRows=enemies.map(enemy=>{
     const counters=allies.filter(ally=>ally.strong.includes(enemy.id)||ally.weak.includes(enemy.id));
     return {enemy,counters};
