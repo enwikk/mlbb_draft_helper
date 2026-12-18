@@ -8,7 +8,7 @@ const STRATEGY_FIELDS = ["frontline","engage","cc","peel","sustain","burst","sca
 let HEROES = [], HERO_BY_ID = new Map(), META_STATS = {}, META_INFO = {};
 let loadState = "loading", metaError = false, draftSequence = [], historyStack = [], redoStack = [];
 let selectedStepIndex = null, activeTab = "active", lastPhase = null, toastTimer;
-const initialSettings = () => ({format:"tournament",rank:"4",side:"blue",lane:"all",role:"all",map:"revealing_wisps",metaProfile:"global"});
+const initialSettings = () => ({format:"ranked",rank:"4",side:"blue",lane:"all",role:"all",map:"revealing_wisps",metaProfile:"global"});
 const freshDraft = (settings=initialSettings()) => ({
   allies:Array(5).fill(null),enemies:Array(5).fill(null),allyLanes:[...LANES],
   allyBans:Array(settings.format==="tournament"?5:Number(settings.rank)).fill(null),enemyBans:Array(settings.format==="tournament"?5:Number(settings.rank)).fill(null),
