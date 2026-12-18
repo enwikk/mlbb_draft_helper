@@ -173,6 +173,7 @@ function setLane(index,lane){
 const heroAt=id=>HERO_BY_ID.get(id);
 let screenshotMatches = [];
 let importedImage = null;
+let importedScreenshotHash = "", learnedImport = {};
 const IMPORT_CROPS = {
   allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
   enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
@@ -188,6 +189,11 @@ function renderManualCrops(){
     canvas.width=Math.max(1,sw);canvas.height=Math.max(1,sh);ctx.clearRect(0,0,sw,sh);ctx.drawImage(importedImage,sx,sy,sw,sh,0,0,sw,sh);img.src=canvas.toDataURL("image/jpeg",.8);
   });
 }
+async function screenshotHash(file){
+  try{const bytes=await file.arrayBuffer(),digest=await crypto.subtle.digest("SHA-256",bytes);return [...new Uint8Array(digest)].map(v=>v.toString(16).padStart(2,"0")).join("");}catch{return "";}
+}
+function learnedKey(hash){return hash?`mlbb-draft-learning:${hash}`:"";}
+function loadLearnedImport(hash){try{const raw=hash&&localStorage.getItem(learnedKey(hash));return raw?JSON.parse(raw):{};}catch{return {};}}
 async function loadScreenshotOCR(){
   if(window.Tesseract)return window.Tesseract;
   await new Promise((resolve,reject)=>{const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js";s.onload=resolve;s.onerror=reject;document.head.appendChild(s);});
@@ -206,7 +212,7 @@ function renderScreenshotResults(){
   if(!screenshotMatches.length){
     const groups=[['allyBans','Ally bans',5],['enemyBans','Enemy bans',5],['allies','Ally picks',5],['enemies','Enemy picks',5]];
     const options='<option value="">— Empty / skip —</option>'+[...HEROES].sort((a,b)=>a.name.localeCompare(b.name)).map(h=>`<option value="${esc(h.id)}">${esc(h.name)} · ${esc(h.role)} · ${esc(h.lane)}</option>`).join('');
-    box.innerHTML='<div class="import-empty"><strong>No hero names detected.</strong><p>Review the cropped portrait beside each slot, then choose the matching hero. This free workflow avoids sending screenshots to a paid service.</p></div>'+groups.map(([key,label,count])=>`<fieldset class="manual-import-group"><legend>${label}</legend>${Array.from({length:count},(_,i)=>`<label><span class="manual-slot-label"><img data-crop-side="${key}" data-crop-index="${i}" alt="${label} ${i+1} portrait">${label} ${i+1}</span><select data-manual-side="${key}" data-manual-index="${i}">${options}</select></label>`).join('')}</fieldset>`).join('');
+    box.innerHTML='<div class="import-empty"><strong>No hero names detected.</strong><p>Review the cropped portrait beside each slot, then choose the matching hero. Corrections for this exact screenshot are saved locally for the next upload.</p></div>'+groups.map(([key,label,count])=>`<fieldset class="manual-import-group"><legend>${label}</legend>${Array.from({length:count},(_,i)=>{const selected=learnedImport[`${key}:${i}`]||"";return `<label><span class="manual-slot-label"><img data-crop-side="${key}" data-crop-index="${i}" alt="${label} ${i+1} portrait">${label} ${i+1}</span><select data-manual-side="${key}" data-manual-index="${i}">${options.replace(`value="${selected}"`,`value="${selected}" selected`)}</select></label>`}).join('')}</fieldset>`).join('');
     renderManualCrops();
     $("applyScreenshotBtn").disabled=false;return;
   }
@@ -216,7 +222,7 @@ function renderScreenshotResults(){
 async function importScreenshot(file){
   if(!file||loadState!=="ready")return;
   const dialog=$("screenshotDialog"), preview=$("screenshotPreview"), status=$("screenshotStatus");
-  importedImage=new Image();importedImage.onload=renderManualCrops;importedImage.src=URL.createObjectURL(file);preview.src=importedImage.src;screenshotMatches=[];renderScreenshotResults();dialog.showModal();status.textContent="Reading visible text…";
+  importedScreenshotHash=await screenshotHash(file);learnedImport=loadLearnedImport(importedScreenshotHash);importedImage=new Image();importedImage.onload=renderManualCrops;importedImage.src=URL.createObjectURL(file);preview.src=importedImage.src;screenshotMatches=[];renderScreenshotResults();dialog.showModal();status.textContent=Object.keys(learnedImport).length?"Previous corrections loaded. Review before applying.":"Reading visible text…";
   try{
     const T=await loadScreenshotOCR(), result=await T.recognize(file,"eng",{logger:m=>{if(m.status&&m.progress)status.textContent=`Reading screenshot… ${Math.round(m.progress*100)}%`;}});
     screenshotMatches=matchHeroNames(result.data.text).map(hero=>({hero}));renderScreenshotResults();status.textContent=screenshotMatches.length?"Review the detected heroes before applying.":"No hero names were readable.";
@@ -244,7 +250,8 @@ document.addEventListener("paste",e=>{
 });
 $("applyScreenshotBtn").onclick=e=>{
   e.preventDefault();pushHistory();
-  document.querySelectorAll("[data-manual-side]").forEach(select=>{const side=select.dataset.manualSide,index=Number(select.dataset.manualIndex);if(select.value&&draft[side])draft[side][index]=select.value;});
+  const corrections={};document.querySelectorAll("[data-manual-side]").forEach(select=>{const side=select.dataset.manualSide,index=Number(select.dataset.manualIndex);if(select.value){corrections[`${side}:${index}`]=select.value;if(draft[side])draft[side][index]=select.value;}});
+  if(importedScreenshotHash)try{localStorage.setItem(learnedKey(importedScreenshotHash),JSON.stringify(corrections));}catch{}
   document.querySelectorAll("[data-import-index]").forEach(select=>{const [side,index]=select.value.split("-");const match=screenshotMatches[Number(select.dataset.importIndex)];const i=Number(index);if(match&&side&&Number.isInteger(i)&&i>=0){draft[side][i]=match.hero.id;}});
   renderAll();$("screenshotDialog").close();showToast("Detected heroes applied. Review the draft board.");
 };
