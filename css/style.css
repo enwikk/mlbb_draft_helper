@@ -117,6 +117,18 @@ h3 {
   gap:6px;
   flex-wrap:wrap;
 }
+.header-actions #aiCoachBtn { color:#f1d58b; border-color:#6a583a; background:#2a251c; }
+.ai-coach-dialog { width:min(680px,calc(100vw - 24px)); max-width:680px; padding:0; border:1px solid #6a583a; border-radius:12px; background:var(--panel); color:var(--text); }
+.ai-coach-dialog::backdrop { background:rgba(2,6,23,.78); }
+.ai-coach-panel { padding:16px; }
+.ai-coach-heading,.ai-coach-actions { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.ai-coach-heading h2 { color:var(--gold); font-size:17px; }
+.ai-coach-heading p { color:var(--muted); font-size:12px; margin-top:3px; }
+.ai-coach-output { min-height:180px; max-height:52vh; overflow:auto; margin:14px 0; padding:12px; border:1px solid var(--line); border-radius:8px; background:#0c1522; white-space:pre-wrap; color:#dce6f2; font-size:13px; line-height:1.55; }
+.ai-coach-progress { height:6px; margin-top:12px; overflow:hidden; border-radius:9px; background:#24354a; }
+.ai-coach-progress div { width:0; height:100%; background:var(--gold); transition:width .2s ease; }
+.ai-coach-actions { justify-content:flex-start; }
+@media(max-width:600px) { .header-actions #aiCoachBtn { flex:1; } .ai-coach-dialog { max-height:calc(100vh - 24px); } .ai-coach-panel { padding:12px; } .ai-coach-actions { align-items:stretch; flex-direction:column; } }
 
 .quiet-danger {
   color:#ffc0c7;

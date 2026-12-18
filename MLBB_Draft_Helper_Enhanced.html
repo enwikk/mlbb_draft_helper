@@ -15,6 +15,7 @@
       <p>Ranked draft assistant <span class="dot">·</span> <span id="metaStatus">Loading hero data…</span></p>
     </div>
     <div class="header-actions">
+      <button id="aiCoachBtn" type="button" title="Run the optional local AI draft coach">AI coach</button>
       <button id="undoBtn" title="Undo (Ctrl+Z)" type="button" disabled>↶ Undo</button>
       <button id="redoBtn" title="Redo (Ctrl+Y)" type="button" disabled>↷ Redo</button>
       <button id="resetBtn" type="button" class="quiet-danger">Reset draft</button>
@@ -123,6 +124,14 @@
       </aside>
     </div>
   </section>
+  <dialog id="aiCoachDialog" class="ai-coach-dialog">
+    <div class="ai-coach-panel">
+      <div class="ai-coach-heading"><div><h2>Local AI draft coach</h2><p id="aiCoachStatus">Runs on your device. The first use downloads the model.</p></div><button id="aiCoachClose" type="button">Close</button></div>
+      <div id="aiCoachProgress" class="ai-coach-progress" hidden><div id="aiCoachProgressBar"></div></div>
+      <div id="aiCoachOutput" class="ai-coach-output"><p>Ask the coach for a grounded read of the current draft.</p></div>
+      <div class="ai-coach-actions"><button id="aiCoachRun" type="button">Analyze current draft</button><span class="subtle">Optional · uses WebGPU when available</span></div>
+    </div>
+  </dialog>
   <section class="hero-selection-section" aria-label="Hero catalogue">
     <div class="hero-selection-header">
       <div><h2 id="resultsTitle">Hero selection</h2><p id="selectionTarget">Choose a hero to log the active slot.</p></div>

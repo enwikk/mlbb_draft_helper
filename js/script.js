@@ -581,6 +581,49 @@ function syncControls(){
   $("undoBtn").disabled=!historyStack.length;$("redoBtn").disabled=!redoStack.length;
 }
 function renderAll(){syncControls();renderBoard();renderAdvisor();renderTabs();renderCatalogue();}
+let aiEngine=null, aiLoading=null;
+const AI_MODEL="Llama-3.2-1B-Instruct-q4f16_1-MLC";
+function coachFacts(){
+  const step=getCurrentStep(),allies=teamHeroes("allies"),enemies=teamHeroes("enemies"),map=MAP_GUIDES[draft.settings.map];
+  const recommendations=step?ranked(step,true).slice(0,5).map(x=>({hero:x.hero.name,score:Math.round(x.score),reasons:x.reasons.map(r=>r.label)})):[];
+  const needs=[...document.querySelectorAll("#compositionPills .pill")].map(x=>x.textContent.trim());
+  return {draft:{format:draft.settings.format,rank:draft.settings.rank,firstPick:draft.settings.side,map:map.name,currentStep:step?`${step.side} ${step.type} ${step.index+1}`:"complete"},allies:allies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),enemies:enemies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),teamNeeds:needs,topCandidates:recommendations,mapGuidance:map.tips};
+}
+async function loadAIEngine(){
+  if(aiEngine)return aiEngine;
+  if(aiLoading)return aiLoading;
+  if(!navigator.gpu)throw new Error("WebGPU is unavailable in this browser or device.");
+  aiLoading=(async()=>{
+    const webllm=await import("https://esm.run/@mlc-ai/web-llm");
+    const engine=await webllm.CreateMLCEngine(AI_MODEL,{initProgressCallback:report=>{
+      const progress=$("aiCoachProgress"),bar=$("aiCoachProgressBar");progress.hidden=false;
+      const value=Number.isFinite(report?.progress)?Math.round(report.progress*100):0;bar.style.width=value+"%";
+      $("aiCoachStatus").textContent=report?.text||"Loading local AI model…";
+    }});
+    aiEngine=engine;return engine;
+  })();
+  try{return await aiLoading;}finally{aiLoading=null;}
+}
+async function runAICoach(){
+  const output=$("aiCoachOutput"),status=$("aiCoachStatus"),button=$("aiCoachRun");
+  button.disabled=true;output.textContent="Preparing a grounded draft read…";
+  try{
+    const engine=await loadAIEngine(),facts=coachFacts();
+    status.textContent="Analyzing the current draft locally…";
+    const response=await engine.chat.completions.create({messages:[
+      {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. If information is missing, say unknown. Give concise actionable advice with these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. Recommendations must respect the listed top candidates and team needs. This is advice, not a guaranteed win prediction."},
+      {role:"user",content:JSON.stringify(facts)}
+    ],temperature:.2,max_tokens:420});
+    output.textContent=response.choices?.[0]?.message?.content||"The local coach returned no advice.";
+    status.textContent="Generated locally on this device.";
+  }catch(error){
+    output.textContent="Local AI is unavailable right now. The rules-based advisor remains active.\n\n"+error.message;
+    status.textContent="AI unavailable — no API key or payment is required.";
+  }finally{button.disabled=false;$("aiCoachProgress").hidden=true;}
+}
+$("aiCoachBtn").onclick=()=>{$("aiCoachDialog").showModal();};
+$("aiCoachClose").onclick=()=>$("aiCoachDialog").close();
+$("aiCoachRun").onclick=runAICoach;
 for(const [id,key] of Object.entries({formatSelect:"format",rankSelect:"rank",sideSelect:"side",preLaneSelect:"lane",preRoleSelect:"role",mapSelect:"map"})){
   $(id).onchange=e=>{
     const value=e.target.value;if(value===draft.settings[key])return;
