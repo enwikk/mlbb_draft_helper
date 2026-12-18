@@ -644,8 +644,8 @@ function syncControls(){
 }
 function renderAll(){syncControls();renderBoard();renderAdvisor();renderTabs();renderCatalogue();upgradeTooltips();}
 let aiEngine=null, aiLoading=null;
-const AI_MODEL="Llama-3.2-1B-Instruct-q4f16_1-MLC";
-const MOBILE_AI_MODEL="SmolLM2-360M-Instruct-q4f32_1-MLC";
+const AI_MODELS=["Llama-3.2-1B-Instruct-q4f32_1-MLC","SmolLM2-360M-Instruct-q4f32_1-MLC"];
+const MOBILE_AI_MODELS=["SmolLM2-135M-Instruct-q0f16-MLC","SmolLM2-360M-Instruct-q4f32_1-MLC"];
 const isMobileDevice=()=>/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||Math.min(screen.width,screen.height)<=600;
 function coachFacts(){
   const step=getCurrentStep(),allies=teamHeroes("allies"),enemies=teamHeroes("enemies"),map=MAP_GUIDES[draft.settings.map];
@@ -660,17 +660,23 @@ async function loadAIEngine(){
   if(aiLoading)return aiLoading;
   if(location.protocol!=="https:"&&!(["localhost","127.0.0.1"].includes(location.hostname)))throw new Error("This local address is not a secure WebGPU origin. Open the app at http://localhost:3000 or use the deployed HTTPS URL.");
   if(!navigator.gpu)throw new Error("WebGPU is unavailable in this browser or device.");
-  const model=isMobileDevice()?MOBILE_AI_MODEL:AI_MODEL;
+  const models=isMobileDevice()?MOBILE_AI_MODELS:AI_MODELS;
   aiLoading=(async()=>{
     const webllm=await import("https://esm.run/@mlc-ai/web-llm");
-    const engine=await webllm.CreateMLCEngine(model,{initProgressCallback:report=>{
-      const progress=$("aiCoachProgress"),bar=$("aiCoachProgressBar");progress.hidden=false;
-      const value=Number.isFinite(report?.progress)?Math.round(report.progress*100):0;bar.style.width=value+"%";
-      const message=report?.text||`Loading ${isMobileDevice()?"lightweight mobile":"local"} AI model…`;
-      $("aiCoachStatus").textContent=message;
-      $("aiCoachInlineStatus").textContent=message;
-    }});
-    aiEngine=engine;return engine;
+    let lastError;
+    for(const model of models){
+      try{
+        const engine=await webllm.CreateMLCEngine(model,{initProgressCallback:report=>{
+          const progress=$("aiCoachProgress"),bar=$("aiCoachProgressBar");progress.hidden=false;
+          const value=Number.isFinite(report?.progress)?Math.round(report.progress*100):0;bar.style.width=value+"%";
+          const message=report?.text||`Loading ${isMobileDevice()?"lightweight mobile":"local"} AI model…`;
+          $("aiCoachStatus").textContent=message;
+          $("aiCoachInlineStatus").textContent=message;
+        }});
+        aiEngine=engine;return engine;
+      }catch(error){lastError=error;}
+    }
+    throw lastError||new Error("No compatible local AI model could be initialized.");
   })();
   try{return await aiLoading;}finally{aiLoading=null;}
 }
