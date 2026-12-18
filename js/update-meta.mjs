@@ -160,7 +160,8 @@ async function fetchPatchNotes(catalogue) {
         const context = text.slice(Math.max(0, marker.index - 260), marker.index + 700)
         const type = patchKind(marker[1], context)
         const impact = type === 'buff' ? 3 : type === 'nerf' ? -3 : 0
-        const summary = text.slice(marker.index).split(/\n+/).map(line => line.trim()).filter(Boolean).slice(1, 4).join(' ').replace(/\s+/g, ' ').slice(0, 280)
+        const rawSummary = text.slice(marker.index).split(/\n+/).map(line => line.trim()).filter(Boolean).slice(1, 4).join(' ').replace(/\s+/g, ' ')
+        const summary = (rawSummary.match(/^.*?[.!?](?:\s|$)/)?.[0] || rawSummary).slice(0, 180).trim()
         const entry = { hero: heroName, type, impact, patch: patch.version, summary: summary || `${type} in ${patch.version}` }
         patch.heroes.push(entry)
         if (id === latestRecordId && !byHero[heroName]) byHero[heroName] = entry
