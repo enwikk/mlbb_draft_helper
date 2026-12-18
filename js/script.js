@@ -617,8 +617,9 @@ async function runAICoach(){
     output.textContent=response.choices?.[0]?.message?.content||"The local coach returned no advice.";
     status.textContent="Generated locally on this device.";
   }catch(error){
-    output.textContent="Local AI is unavailable right now. The rules-based advisor remains active.\n\n"+error.message;
-    status.textContent="AI unavailable — no API key or payment is required.";
+    console.info("Local AI coach unavailable; rules-based advisor remains active.",error);
+    output.textContent="The local coach is not available on this device right now. You can continue using the draft advisor below.";
+    status.textContent="Draft advisor is ready to use.";
   }finally{button.disabled=false;$("aiCoachProgress").hidden=true;}
 }
 $("aiCoachBtn").onclick=()=>{$("aiCoachDialog").showModal();};
