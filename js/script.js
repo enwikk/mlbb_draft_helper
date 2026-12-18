@@ -181,14 +181,14 @@ const CROP_LAYOUTS = {
   wide: {
     allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
     enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
-    allies: Array.from({length:5},(_,i)=>({x:.045,y:.105+i*.145,w:.085,h:.12})),
-    enemies: Array.from({length:5},(_,i)=>({x:.86,y:.105+i*.145,w:.085,h:.12}))
+    allies: Array.from({length:5},(_,i)=>({x:.052,y:.105+i*.145,w:.065,h:.12})),
+    enemies: Array.from({length:5},(_,i)=>({x:.875,y:.105+i*.145,w:.065,h:.12}))
   },
   standard: {
     allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
     enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
-    allies: Array.from({length:5},(_,i)=>({x:.045,y:.105+i*.12,w:.085,h:.12})),
-    enemies: Array.from({length:5},(_,i)=>({x:.86,y:.105+i*.12,w:.085,h:.12}))
+    allies: Array.from({length:5},(_,i)=>({x:.052,y:.105+i*.12,w:.065,h:.12})),
+    enemies: Array.from({length:5},(_,i)=>({x:.875,y:.105+i*.12,w:.065,h:.12}))
   }
 };
 function importCrops(){return importedImage&&importedImage.naturalWidth/importedImage.naturalHeight>2.15?CROP_LAYOUTS.wide:CROP_LAYOUTS.standard;}
