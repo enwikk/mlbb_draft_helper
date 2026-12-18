@@ -1154,8 +1154,8 @@ footer {
 .screenshot-heading h2 { margin:0; font-size:18px; }
 .screenshot-heading p { margin:4px 0 0; color:var(--muted); font-size:12px; }
 .dialog-close { min-height:36px; }
-.screenshot-content { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr); gap:14px; margin:14px 0; }
-.screenshot-preview-wrap { min-height:180px; display:grid; place-items:center; overflow:hidden; border:1px solid var(--line); border-radius:8px; background:#020617; }
+.screenshot-content { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr); gap:14px; margin:14px 0; align-items:start; }
+.screenshot-preview-wrap { min-height:180px; height:auto; align-self:start; display:grid; place-items:center; overflow:hidden; border:1px solid var(--line); border-radius:8px; background:#020617; }
 .screenshot-preview-wrap img { display:block; max-width:100%; max-height:58vh; object-fit:contain; }
 .screenshot-results { display:grid; align-content:start; gap:8px; }
 .import-help,.import-empty { margin:0; padding:10px; border:1px dashed var(--line); border-radius:8px; color:var(--muted); font-size:12px; }
