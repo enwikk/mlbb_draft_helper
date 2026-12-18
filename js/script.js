@@ -8,7 +8,8 @@ const STRATEGY_FIELDS = ["frontline","engage","cc","peel","sustain","burst","sca
 let HEROES = [], HERO_BY_ID = new Map(), META_STATS = {}, META_INFO = {};
 let loadState = "loading", metaError = false, draftSequence = [], historyStack = [], redoStack = [];
 let selectedStepIndex = null, activeTab = "active", lastPhase = null, toastTimer;
-let compactView=(()=>{try{const saved=localStorage.getItem("mlbb-compact-view");return saved===null?window.matchMedia?.("(max-width:600px)").matches:saved==="true";}catch{return false;}})();
+let compactView=window.matchMedia?.("(max-width:600px)").matches||false;
+let compactViewOverride=false;
 const initialSettings = () => ({format:"tournament",rank:"4",side:"blue",lane:"all",role:"all",map:"revealing_wisps",metaProfile:"global"});
 const freshDraft = (settings=initialSettings()) => ({
   allies:Array(5).fill(null),enemies:Array(5).fill(null),allyLanes:[...LANES],
@@ -801,7 +802,7 @@ document.querySelectorAll("[data-tab]").forEach(b=>{
   b.onclick=()=>{activeTab=b.dataset.tab;renderTabs();};
   b.onkeydown=e=>{if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;e.preventDefault();const tabs=[...document.querySelectorAll("[data-tab]")],i=tabs.indexOf(b),next=e.key==="Home"?0:e.key==="End"?tabs.length-1:(i+(e.key==="ArrowRight"?1:-1)+tabs.length)%tabs.length;activeTab=tabs[next].dataset.tab;renderTabs();tabs[next].focus();};
 });
-$("compactViewBtn").onclick=()=>{compactView=!compactView;try{localStorage.setItem("mlbb-compact-view",String(compactView));}catch{}syncCompactView();};
+$("compactViewBtn").onclick=()=>{compactViewOverride=true;compactView=!compactView;syncCompactView();};
 document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{const g=b.dataset.group,k=b.dataset.kind;filterState[g]=["style","output"].includes(g)&&filterState[g]===k?null:k;syncControls();renderCatalogue();});
 $("searchInput").oninput=e=>{filterState.search=e.target.value;renderCatalogue();};
 $("sortSelect").onchange=e=>{filterState.sort=e.target.value;renderCatalogue();};
@@ -855,4 +856,6 @@ document.addEventListener("contextmenu",event=>{
   if(event.pointerType==="touch"&&event.target.closest?.(".hero-mini,.ban-slot,[data-tooltip]"))event.preventDefault();
 });
 $("dnaMount").append($("postDraftSummary"));
+const compactMedia=window.matchMedia?.("(max-width:600px)");
+compactMedia?.addEventListener?.("change",event=>{if(!compactViewOverride){compactView=event.matches;syncCompactView();}});
 syncCompactView();buildDraftSequence();renderAll();loadHeroes();
