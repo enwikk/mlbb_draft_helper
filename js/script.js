@@ -491,6 +491,12 @@ function teamSynergy(team){
   }
   return pairs;
 }
+function draftScore(team,opponent){
+  const p=profile(team),counter=team.reduce((n,h)=>n+opponent.filter(e=>h.strong.includes(e.id)||e.weak.includes(h.id)).length,0);
+  const synergy=teamSynergy(team).length;
+  const tools=["frontline","engage","cc","peel","objective","scaling"].reduce((n,key)=>n+(p[key].yes>0?1:0),0);
+  return 50+counter*4+synergy*2+tools*2;
+}
 function renderStrategyPlaybook(allies,enemies,map){
   const allyProfile=profile(allies);
   const carries=allies.filter(h=>strategyValue(h,"scaling")||["Marksman","Mage"].some(r=>h.roleList.includes(r))).map(h=>h.name);
@@ -512,10 +518,14 @@ function renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map){
   box.hidden=!complete;
   if(!complete)return;
   const net=allyEdge-enemyEdge, allyProfile=profile(allies), enemyProfile=profile(enemies);
-  const edgeText=net>0?`Your team has the matchup edge (+${net})`:net<0?`Enemy team has the matchup edge (${net})`:"The matchup is even on listed counters";
-  $("summaryEdge").textContent=net>0?`+${net} EDGE`:net<0?`${net} EDGE`:"EVEN";
-  $("summaryEdge").className="summary-edge "+(net>0?"positive":net<0?"negative":"even");
-  $("summaryVerdict").textContent=`${edgeText}. Convert it through objectives and lane assignments; listed relationships are directional signals, not a win probability.`;
+  const allyRaw=draftScore(allies,enemies),enemyRaw=draftScore(enemies,allies),total=allyRaw+enemyRaw;
+  const allyScore=Math.round(allyRaw/total*100),enemyScore=100-allyScore,scoreDelta=allyScore-enemyScore;
+  const edgeText=scoreDelta>0?`Your team leads the relative draft score by ${scoreDelta} points`:scoreDelta<0?`Enemy team leads the relative draft score by ${Math.abs(scoreDelta)} points`:"Both teams are even on the relative draft score";
+  $("allyDraftScore").textContent=allyScore+"%";$("enemyDraftScore").textContent=enemyScore+"%";
+  $("allyScoreMeter").style.width=allyScore+"%";$("enemyScoreMeter").style.width=enemyScore+"%";
+  $("summaryEdge").textContent=scoreDelta>0?`+${scoreDelta} SCORE`:scoreDelta<0?`${scoreDelta} SCORE`:"EVEN";
+  $("summaryEdge").className="summary-edge "+(scoreDelta>0?"positive":scoreDelta<0?"negative":"even");
+  $("summaryVerdict").textContent=`${edgeText}. Score is based on listed counters, synergies, and composition tools—not a guaranteed match win probability.`;
   const hasFrontline=allyProfile.frontline.yes>0||allyProfile.engage.yes>0;
   const hasScale=allyProfile.scaling.yes>0;
   const allyPlan=hasFrontline?"Use your frontline to start or zone fights, then let your damage dealers hit the nearest safe target.":"Avoid blind 5v5 starts. Trade waves and objectives until you can create a numbers advantage or catch an isolated target.";
