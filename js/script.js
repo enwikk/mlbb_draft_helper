@@ -52,6 +52,40 @@ const MAP_GUIDES = {
   }
 };
 
+const MAP_HERO_FIT = {
+  golden_turret: {
+    specialists: new Set(["Popol and Kupa", "Bane", "Sun", "Masha", "Zilong"]),
+    score(hero) {
+      const roles=new Set(hero.roleList||[]),lanes=new Set(hero.laneList||[]);
+      let value=0;
+      if(this.specialists.has(hero.name))value+=10;
+      if(strategyValue(hero,"objective"))value+=4;
+      if(roles.has("Marksman")&&lanes.has("Gold"))value+=4;
+      if((roles.has("Fighter")||roles.has("Tank"))&&(lanes.has("EXP")||lanes.has("Jungle")))value+=2;
+      return value;
+    },
+    reason(hero){return this.specialists.has(hero.name)?"Siege specialist":"Turret pressure";}
+  },
+  healing_turtle: {
+    score(hero){let value=0;if(strategyValue(hero,"sustain"))value+=5;if(strategyValue(hero,"frontline"))value+=3;if(strategyValue(hero,"cc"))value+=2;return value;},
+    reason(){return "Sustain and zone control";}
+  },
+  revealing_wisps: {
+    score(hero){let value=0;if(strategyValue(hero,"cc"))value+=3;if(strategyValue(hero,"engage"))value+=3;if(strategyValue(hero,"burst"))value+=2;if((hero.roleList||[]).includes("Support")&&(hero.laneList||[]).includes("Roam"))value+=2;return value;},
+    reason(){return "Scouting and pick pressure";}
+  },
+  flying_cloud: {
+    score(hero){let value=0;if(strategyValue(hero,"engage"))value+=4;if(strategyValue(hero,"cc"))value+=2;if(strategyValue(hero,"burst"))value+=2;if((hero.laneList||[]).includes("Mid"))value+=2;return value;},
+    reason(){return "Rotation and collapse fit";}
+  }
+};
+function mapHeroFit(hero,mapKey){
+  const fit=MAP_HERO_FIT[mapKey];
+  if(!fit)return {score:0,label:""};
+  const score=fit.score(hero);
+  return {score,label:score>0?fit.reason(hero):""};
+}
+
 const ROLE_TIPS = {
   EXP: "Hold wave, crash then rotate Turtle or Lord; dive/zone backline in fights.",
   Jungle: "Clear fast, contest Turtle or Lord before enemy jungle; gank Gold/Mid early.",
@@ -428,6 +462,8 @@ function candidateScore(hero,{side="allies",lane=null,replaceIndex=-1,step=null,
     if(threats.length)add(threats.length*12,"Threatens "+threats.map(h=>h.name).slice(0,2).join(", "),"risk");
     if(br==null&&!tr&&!threats.length)reasons.push({label:"No ban-priority data",kind:"stat"});
   }else{
+    const mapFit=mapHeroFit(hero,draft.settings.map);
+    if(mapFit.score)add(Math.min(10,mapFit.score),mapFit.label,"map");
     if(lane){if(hero.laneList.includes(lane))add(18,lane+" fit");else if(hero.laneList.length)add(-22,"Off-lane","risk");else add(-5,"Lane unknown","risk");}
     const counters=opponents.filter(h=>hero.strong.includes(h.id)||h.weak.includes(hero.id));
     const risks=opponents.filter(h=>hero.weak.includes(h.id)||h.strong.includes(hero.id));
@@ -588,7 +624,10 @@ function renderAdvisor(){
   const lane=step?.type==="pick"&&step.side==="allies"?draft.allyLanes[step.index]:null;
   $("advisorContext").textContent=step?.type==="ban"? (step.side==="allies"?"Ban threats to your team":"Recording enemy bans · enemy perspective"):step?.type==="pick"?(step.side==="allies"?`Ally ${step.index+1} · ${lane}${step.index===draft.youIndex?" · your slot":""}`:"Enemy pick preview · predict their strongest response"):"Review both compositions";
   $("recTitle").textContent=step?.type==="ban"?"Top priority bans":step?.type==="pick"?(step.side==="allies"?"Top picks for your team":"Likely enemy picks / threats"):"Draft logged";
-  $("recHint").textContent=step?.type==="pick"&&step.side==="enemies"?"Prediction based on your logged heroes":"Heuristic points (not %)";
+  const metaDate=new Date(META_INFO.updated||"");
+  const evidenceDate=Number.isNaN(metaDate.valueOf())?"date unknown":metaDate.toLocaleDateString();
+  const mapName=MAP_GUIDES[draft.settings.map]?.name||"Selected map";
+  $("recHint").textContent=step?.type==="pick"&&step.side==="enemies"?`Prediction based on your logged heroes · ${mapName} · ${META_INFO.scopeLabel||"Meta"} · ${evidenceDate}`:`Heuristic points · ${mapName} · ${META_INFO.scopeLabel||"Meta"} · ${evidenceDate}`;
   $("recList").replaceChildren();
   recommendations.slice(0,3).forEach((item,i)=>{
     const h=item.hero,card=document.createElement("div");card.className="rec-card";
@@ -622,10 +661,22 @@ function renderAdvisor(){
   $("scoreCircle").textContent=allies.length&&enemies.length?(net>0?"+":"")+net+" edge":"No edge yet";
   $("scoreCircle").title="Net source-listed counter relationships; not win probability.";
   $("scoreSummary").textContent=`${allies.length}/5 allies · ${allyEdge} vs ${enemyEdge} listed counters`;
-  $("compositionAnalysis").innerHTML=STRATEGY_FIELDS.map(k=>`<span class="pill ${p[k].yes?"good":""}">${esc(k)}: ${p[k].known?p[k].yes+" positive / "+p[k].known+" known":"unknown"}</span>`).join("");
-  const simStep=draft.allies[draft.youIndex]==null?{type:"pick",side:"allies",index:draft.youIndex}:null;
-  const sim=ranked(simStep,true).slice(0,3);
-  $("simulatorTips").innerHTML=`<li>Candidate preview uses the current logged draft, not simulated future enemy responses.</li>${sim.length?`<li>Your lane candidates: ${sim.map(x=>esc(x.hero.name)+" ("+Math.round(x.score)+" pts)").join(" · ")}</li>`:""}<li>Unknown strategic tags are not treated as absent capabilities.</li>`;
+const fieldLabels={frontline:"Frontline",engage:"Engage",cc:"Crowd control",peel:"Peel",sustain:"Sustain",burst:"Burst",scaling:"Scaling",objective:"Objective pressure"};
+const knownFields=STRATEGY_FIELDS.filter(k=>p[k].known===allies.length&&allies.length>0),gaps=knownFields.filter(k=>p[k].yes===0),strengths=knownFields.filter(k=>p[k].yes>=Math.max(2,Math.ceil(allies.length*.6)));
+  const roleCounts=Object.entries(allies.reduce((out,h)=>{for(const role of h.roleList)out[role]=(out[role]||0)+1;return out},{})).sort((a,b)=>b[1]-a[1]);
+  const damageCounts=allies.reduce((out,h)=>{const type=damageType(h);if(type)out[type]=(out[type]||0)+1;return out},{});
+  const allySynergies=teamSynergy(allies);
+  const laneCoverage=LANES.map(l=>draft.allyLanes.some((assigned,i)=>assigned===l&&draft.allies[i]!=null)?l:null).filter(Boolean);
+  $("compositionAnalysis").innerHTML=`<div class="composition-insights">
+    <article><strong>Team shape</strong><p>${roleCounts.length?roleCounts.map(([role,count])=>`${esc(role)} ×${count}`).join(" · "):"No roles logged"}</p><small>${allies.length===5?"All five heroes are locked.":`${allies.length}/5 heroes logged.`}</small></article>
+  <article><strong>What works</strong><p>${strengths.length?strengths.map(k=>esc(fieldLabels[k]||k)).join(" · "):"No confirmed shared strength yet"}</p><small>${allySynergies.length?`Synergy: ${esc(allySynergies.slice(0,2).join("; "))}`:"No direct pair synergy is listed."}</small></article>
+  <article><strong>Composition gaps</strong><p class="${gaps.length?"gap-text":"good-text"}">${gaps.length?gaps.map(k=>esc(fieldLabels[k]||k)).join(" · "):"No known structural gap"}</p><small>${laneCoverage.length}/5 assigned lanes have a logged hero.</small></article>
+  <article><strong>Damage profile</strong><p>${Object.keys(damageCounts).length?Object.entries(damageCounts).map(([type,count])=>`${esc(type[0].toUpperCase()+type.slice(1))} ×${count}`).join(" · "):"Not tagged in catalogue"}</p><small>${Object.keys(damageCounts).length<2?"Damage tags are incomplete; verify whether the draft can pressure both armor and magic defense.":"Mixed damage profile."}</small></article>
+  </div>`;
+  const simStep=draft.allies[draft.youIndex]==null?{type:"pick",side:"allies",index:draft.youIndex}:{type:"pick",side:"allies",index:draft.youIndex};
+  const simPool=HEROES.filter(h=>!unavailableReason(h,simStep)&&!allies.some(a=>a.id===h.id)&&!allBanned().has(h.id));
+  const sim=simPool.map(h=>candidateScore(h,{side:"allies",lane:draft.allyLanes[draft.youIndex],replaceIndex:draft.youIndex,step:simStep,personal:true})).sort((a,b)=>b.score-a.score||a.hero.name.localeCompare(b.hero.name)).slice(0,3);
+  $("simulatorTips").innerHTML=`<li><strong>What this means:</strong> ${allies.length===5?"Your current five are locked; these are hypothetical alternatives for your marked lane, not recommendations to replace a chosen hero.":"These candidates are evaluated against the current composition and the open lane."}</li>${sim.length?`<li><strong>Best alternative candidates:</strong><div class="candidate-preview-list">${sim.map(x=>`<span class="candidate-preview"><b>${esc(x.hero.name)}</b><small>${esc(x.hero.role)} · ${esc(x.hero.laneList.join("/")||"Unknown")}</small><em>${esc(x.reasons.filter(r=>r.kind!=="stat").slice(0,2).map(r=>r.label).join(" · ")||"Best available structural fit")}</em></span>`).join("")}</div></li>`:"<li>No unused candidate has enough verified lane or composition data.</li>"}<li><strong>Data note:</strong> Unknown strategic tags are not treated as absent capabilities.</li>`;
   const myLane=draft.allyLanes[draft.youIndex],myHero=heroAt(draft.allies[draft.youIndex]),map=MAP_GUIDES[draft.settings.map],opps=enemies.filter(h=>h.laneList.includes(myLane));
   $("strategyPreview").textContent=map.name+" · "+map.tips[0];
   const tips=[`<strong>${esc(myLane)} game plan:</strong> ${esc(ROLE_TIPS[myLane])}`,`<strong>${esc(map.name)}:</strong> ${esc(map.tips.join(" "))}`];
