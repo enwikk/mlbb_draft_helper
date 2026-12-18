@@ -645,6 +645,8 @@ function syncControls(){
 function renderAll(){syncControls();renderBoard();renderAdvisor();renderTabs();renderCatalogue();upgradeTooltips();}
 let aiEngine=null, aiLoading=null;
 const AI_MODEL="Llama-3.2-1B-Instruct-q4f16_1-MLC";
+const MOBILE_AI_MODEL="SmolLM2-360M-Instruct-q4f32_1-MLC";
+const isMobileDevice=()=>/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||Math.min(screen.width,screen.height)<=600;
 function coachFacts(){
   const step=getCurrentStep(),allies=teamHeroes("allies"),enemies=teamHeroes("enemies"),map=MAP_GUIDES[draft.settings.map];
   const recommendations=step?ranked(step,true).slice(0,5).map(x=>({hero:x.hero.name,score:Math.round(x.score),reasons:x.reasons.map(r=>r.label)})):[];
@@ -658,12 +660,15 @@ async function loadAIEngine(){
   if(aiLoading)return aiLoading;
   if(location.protocol!=="https:"&&!(["localhost","127.0.0.1"].includes(location.hostname)))throw new Error("This local address is not a secure WebGPU origin. Open the app at http://localhost:3000 or use the deployed HTTPS URL.");
   if(!navigator.gpu)throw new Error("WebGPU is unavailable in this browser or device.");
+  const adapter=await navigator.gpu.requestAdapter();
+  if(!adapter)throw new Error("WebGPU is present, but Safari did not provide a usable GPU adapter.");
+  const model=isMobileDevice()?MOBILE_AI_MODEL:AI_MODEL;
   aiLoading=(async()=>{
     const webllm=await import("https://esm.run/@mlc-ai/web-llm");
-    const engine=await webllm.CreateMLCEngine(AI_MODEL,{initProgressCallback:report=>{
+    const engine=await webllm.CreateMLCEngine(model,{initProgressCallback:report=>{
       const progress=$("aiCoachProgress"),bar=$("aiCoachProgressBar");progress.hidden=false;
       const value=Number.isFinite(report?.progress)?Math.round(report.progress*100):0;bar.style.width=value+"%";
-      const message=report?.text||"Loading local AI model…";
+      const message=report?.text||`Loading ${isMobileDevice()?"lightweight mobile":"local"} AI model…`;
       $("aiCoachStatus").textContent=message;
       $("aiCoachInlineStatus").textContent=message;
     }});
@@ -698,7 +703,8 @@ async function runAICoach(){
   }catch(error){
     console.info("Local AI coach unavailable; rules-based advisor remains active.",error);
     const localOrigin=location.protocol!=="https:"&&!(["localhost","127.0.0.1"].includes(location.hostname));
-    const message=localOrigin?"This local network address cannot run the AI model because it is not HTTPS. Open http://localhost:3000 on this computer, or use the deployed HTTPS site. You can continue using the draft advisor below.":"The local coach needs a compatible browser with WebGPU. You can continue using the draft advisor below.";
+    const detail=error?.message?` (${error.message.slice(0,160)})`:"";
+    const message=localOrigin?"This local network address cannot run the AI model because it is not HTTPS. Open http://localhost:3000 on this computer, or use the deployed HTTPS site. You can continue using the draft advisor below.":`The on-device AI coach could not start${detail}. The standard draft advisor remains available.`;
     output.textContent=message;
     status.textContent="Use the standard draft advisor on this device.";
     publishAICoach(message,"Standard draft advisor · AI unavailable");
