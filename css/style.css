@@ -730,6 +730,16 @@ h3 {
 .score-meter { height:6px; margin-top:8px; overflow:hidden; border-radius:99px; background:#253548; }
 .score-meter span { display:block; height:100%; border-radius:inherit; background:#71d8b5; transition:width .25s ease; }
 .draft-score.enemy .score-meter span { background:#ff8294; }
+.power-scorecard { display:grid; gap:6px; margin-bottom:9px; padding:9px; border:1px solid #2b4054; border-radius:8px; background:#101d2c; }
+.power-row { padding:2px 0; }
+.power-row-head { display:flex; align-items:center; justify-content:space-between; gap:8px; color:#dce7f3; font-size:11px; }
+.power-row-head > span { display:flex; gap:8px; font-size:10px; font-weight:700; }
+.ally-text { color:#8fe2c3; }
+.enemy-text { color:#ff9eab; }
+.power-meter { display:flex; height:7px; margin-top:4px; overflow:hidden; border-radius:99px; background:#253548; }
+.power-meter span { display:block; height:100%; transition:width .25s ease; }
+.power-meter .ally-fill { background:#71d8b5; }
+.power-meter .enemy-fill { background:#ff8294; }
 .win-condition-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-bottom:8px; }
 .win-condition-grid article { border:1px solid #2b4054; background:#142131; border-radius:7px; padding:8px; }
 .win-condition-grid article:first-child { border-left:3px solid #71d8b5; }

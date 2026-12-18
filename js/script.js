@@ -491,11 +491,34 @@ function teamSynergy(team){
   }
   return pairs;
 }
-function draftScore(team,opponent){
-  const p=profile(team),counter=team.reduce((n,h)=>n+opponent.filter(e=>h.strong.includes(e.id)||e.weak.includes(h.id)).length,0);
-  const synergy=teamSynergy(team).length;
-  const tools=["frontline","engage","cc","peel","objective","scaling"].reduce((n,key)=>n+(p[key].yes>0?1:0),0);
-  return 50+counter*4+synergy*2+tools*2;
+function powerMetrics(team,opponent,side){
+  const p=profile(team),lanes=side==="allies"?draft.allyLanes:[];
+  const lane=team.reduce((n,h,i)=>{
+    const assigned=lanes[i];
+    const fit=assigned?(h.laneList.includes(assigned)?1:.35):(h.laneList.length ? .7 : .35);
+    const matchup=opponent.filter(e=>h.strong.includes(e.id)).length*.45-opponent.filter(e=>h.weak.includes(e.id)).length*.3;
+    return n+Math.max(.2,fit+matchup);
+  },0);
+  const counters=team.reduce((n,h)=>n+opponent.filter(e=>h.strong.includes(e.id)||e.weak.includes(h.id)).length,0);
+  return {
+    lane,
+    objective:1+p.objective.yes+p.frontline.yes*.35,
+    synergy:1+teamSynergy(team).length,
+    teamfight:1+p.frontline.yes+p.engage.yes*.8+p.cc.yes*.55+p.peel.yes*.55,
+    scaling:1+p.scaling.yes,
+    counter:1+counters*1.5
+  };
+}
+function percentagePair(a,b){
+  const total=a+b||1,first=Math.round(a/total*100);
+  return [first,100-first];
+}
+function renderPowerScorecard(allyMetrics,enemyMetrics){
+  const labels={lane:"Lane Power",objective:"Objective Power",synergy:"Synergy Power",teamfight:"Teamfight Power",scaling:"Scaling Power",counter:"Counter Power"};
+  $("powerScorecard").innerHTML=Object.entries(labels).map(([key,label])=>{
+    const [ally,enemy]=percentagePair(allyMetrics[key],enemyMetrics[key]);
+    return `<div class="power-row"><div class="power-row-head"><strong>${label}</strong><span><b class="ally-text">Your ${ally}%</b><b class="enemy-text">Enemy ${enemy}%</b></span></div><div class="power-meter"><span class="ally-fill" style="width:${ally}%"></span><span class="enemy-fill" style="width:${enemy}%"></span></div></div>`;
+  }).join("");
 }
 function renderStrategyPlaybook(allies,enemies,map){
   const allyProfile=profile(allies);
@@ -518,11 +541,14 @@ function renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map){
   box.hidden=!complete;
   if(!complete)return;
   const net=allyEdge-enemyEdge, allyProfile=profile(allies), enemyProfile=profile(enemies);
-  const allyRaw=draftScore(allies,enemies),enemyRaw=draftScore(enemies,allies),total=allyRaw+enemyRaw;
+  const allyMetrics=powerMetrics(allies,enemies,"allies"),enemyMetrics=powerMetrics(enemies,allies,"enemies");
+  const weights={lane:.25,objective:.2,synergy:.15,teamfight:.2,scaling:.1,counter:.1};
+  const allyRaw=Object.keys(weights).reduce((n,key)=>n+allyMetrics[key]*weights[key],0),enemyRaw=Object.keys(weights).reduce((n,key)=>n+enemyMetrics[key]*weights[key],0),total=allyRaw+enemyRaw;
   const allyScore=Math.round(allyRaw/total*100),enemyScore=100-allyScore,scoreDelta=allyScore-enemyScore;
   const edgeText=scoreDelta>0?`Your team leads the relative draft score by ${scoreDelta} points`:scoreDelta<0?`Enemy team leads the relative draft score by ${Math.abs(scoreDelta)} points`:"Both teams are even on the relative draft score";
   $("allyDraftScore").textContent=allyScore+"%";$("enemyDraftScore").textContent=enemyScore+"%";
   $("allyScoreMeter").style.width=allyScore+"%";$("enemyScoreMeter").style.width=enemyScore+"%";
+  renderPowerScorecard(allyMetrics,enemyMetrics);
   $("summaryEdge").textContent=scoreDelta>0?`+${scoreDelta} SCORE`:scoreDelta<0?`${scoreDelta} SCORE`:"EVEN";
   $("summaryEdge").className="summary-edge "+(scoreDelta>0?"positive":scoreDelta<0?"negative":"even");
   $("summaryVerdict").textContent=`${edgeText}. Score is based on listed counters, synergies, and composition tools—not a guaranteed match win probability.`;
