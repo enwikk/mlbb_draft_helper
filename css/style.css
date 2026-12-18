@@ -318,6 +318,13 @@ h3 {
   transform:translate(-50%,0) scale(1);
 }
 
+.hero-mini.tooltip-right .hero-tooltip { left:auto; right:0; transform:translate(0,7px) scale(.97); transform-origin:bottom right; }
+.hero-mini.tooltip-right:hover .hero-tooltip,
+.hero-mini.tooltip-right:focus-visible .hero-tooltip,
+.hero-mini.tooltip-right.tooltip-open .hero-tooltip { transform:translate(0,0) scale(1); }
+body.tooltip-suppressed .hero-tooltip,
+body.tooltip-suppressed [data-tooltip]::after { opacity:0 !important; pointer-events:none !important; }
+
 .hero-tooltip-name,.hero-tooltip-meta { display:block; }
 .hero-tooltip-name { font-size:12px; line-height:1.2; }
 .hero-tooltip-meta { margin-top:2px; color:#b9cce0; font-size:10px; }

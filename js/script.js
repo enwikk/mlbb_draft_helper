@@ -325,6 +325,7 @@ function handleHeroClick(hero){
   // Auto-align an ally slot when its default lane is not supported by the pick;
   // users can still override the lane afterwards for pro-style flex reads.
   if(step.type==="pick"&&step.side==="allies"&&hero.laneList.length&&!hero.laneList.includes(draft.allyLanes[step.index]))setLane(step.index,hero.laneList[0]);
+  suppressTooltips();
   selectedStepIndex=null;renderAll();
 }
 function clearSlot(step){pushHistory();slotArray(step)[step.index]=null;if(step.type==="ban")draft.skippedBans=draft.skippedBans.filter(k=>k!==banKey(step));selectedStepIndex=findStep(step.type,step.side,step.index);renderAll();}
@@ -818,12 +819,19 @@ new MutationObserver(mutations=>mutations.forEach(m=>{
   if(m.type==="attributes"&&m.attributeName==="title")upgradeTooltips(m.target.parentElement||document);
 })).observe(document.body,{subtree:true,attributes:true,attributeFilter:["title"]});
 let touchTooltipTimer=null;
+let tooltipSuppressedUntil=0;
+function suppressTooltips(){
+  tooltipSuppressedUntil=Date.now()+700;
+  document.body.classList.add("tooltip-suppressed");
+  window.setTimeout(()=>{if(Date.now()>=tooltipSuppressedUntil)document.body.classList.remove("tooltip-suppressed");},750);
+}
 function positionHeroTooltip(card){
   if(!card)return;
   const roomRight=window.innerWidth-card.getBoundingClientRect().left;
-  card.classList.toggle("tooltip-right",roomRight<255);
+  const tooltipWidth=window.innerWidth<=600?235:286;
+  card.classList.toggle("tooltip-right",roomRight<tooltipWidth+20);
 }
-document.addEventListener("pointerover",event=>positionHeroTooltip(event.target.closest?.(".hero-mini")));
+document.addEventListener("pointerover",event=>{if(Date.now()>=tooltipSuppressedUntil)positionHeroTooltip(event.target.closest?.(".hero-mini"));});
 document.addEventListener("focusin",event=>positionHeroTooltip(event.target.closest?.(".hero-mini")));
 document.addEventListener("pointerdown",event=>{
   if(event.pointerType!=="touch")return;
