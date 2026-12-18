@@ -336,6 +336,11 @@ body.tooltip-suppressed [data-tooltip]::after { opacity:0 !important; pointer-ev
 .hero-tooltip-update.buff .hero-tooltip-update-head { color:#79dfb7; }
 .hero-tooltip-update.nerf .hero-tooltip-update-head { color:#ff9bad; }
 .hero-tooltip-update p { margin:4px 0 0; color:#d8e5f2; font-size:10px; line-height:1.38; }
+body.compact-view .strategy-playbook,
+body.compact-view .phase-plan,
+body.compact-view .summary-grid { display:none; }
+body.compact-view .power-row:nth-child(n+4) { display:none; }
+body.compact-view .summary-disclaimer { margin-top:8px; }
 
 @media(max-width:600px) {
   [data-tooltip]::after {
