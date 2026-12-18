@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MLBB Draft Desk</title>
-  <link rel="stylesheet" href="css/style.css?v=20261218-tooltip9">
-  <script src="js/script.js?v=20261218-tooltip9" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261218-ui1">
+  <script src="js/script.js?v=20261218-ui1" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -49,6 +49,10 @@
     </label>
   </section>
   <div id="dataNotice" class="data-notice" role="status" hidden></div>
+  <section id="liveContextBar" class="live-context-bar" aria-label="Live draft status">
+    <div class="live-context-primary"><span class="live-context-kicker">LIVE DRAFT</span><strong id="livePhase">Loading…</strong><span id="liveActive">Preparing draft</span></div>
+    <div class="live-context-meta"><span id="liveMap">Revealing Wisps</span><span id="liveMeta">Global Ranked</span><span id="liveProgress">0/0</span></div>
+  </section>
   <section id="draftArena" class="draft-arena" aria-label="Draft board">
     <div class="arena-top-bar">
       <div class="arena-ban-wing allies-ban-wing">

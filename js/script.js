@@ -342,11 +342,17 @@ function renderPhase(){
   const side=s?.side==="allies"?"Ally":"Enemy";
   const lane=s?.type==="pick"&&s.side==="allies"?" · "+draft.allyLanes[s.index]:"";
   $("phaseDetail").textContent=s?`${side} ${s.type} ${s.index+1}${lane}${selectedStepIndex!=null?" (editing)":""}`:"All slots logged. Click a slot to review or edit.";
+  const livePhase=$("livePhase"),liveActive=$("liveActive"),liveMap=$("liveMap"),liveMeta=$("liveMeta"),liveProgress=$("liveProgress");
+  if(livePhase)livePhase.textContent=s?(s.type==="ban"?"Ban phase":"Pick phase"):"Draft complete";
+  if(liveActive)liveActive.textContent=s?`${side} ${s.type} ${s.index+1}${lane}`:"Review the matchup and win conditions";
+  if(liveMap)liveMap.textContent=MAP_GUIDES[draft.settings.map]?.name||draft.settings.map;
+  if(liveMeta)liveMeta.textContent=META_INFO.scopeLabel||"Meta profile";
+  if(liveProgress)liveProgress.textContent=`${logged}/${draftSequence.length}`;
   $("skipBanBtn").hidden=s?.type!=="ban";
   $("resumeBtn").hidden=selectedStepIndex==null;
   $("selectionTarget").textContent=s?`Select a hero to log ${side.toLowerCase()} ${s.type} ${s.index+1}${lane}.`:"Draft complete. Select a draft slot to edit it.";
   $("tab-active").textContent=s?.type==="ban"?"Priority bans":s?"Active pick":"Review";
-  if(s?.type!==lastPhase){activeTab="active";lastPhase=s?.type;}
+  if(s?.type!==lastPhase){activeTab=s?"active":"dna";lastPhase=s?.type;}
 }
 function renderBoard(){
   renderPhase();
@@ -545,7 +551,7 @@ function renderStrategyPlaybook(allies,enemies,map){
 }
 function renderPostDraftSummary(allies,enemies,allyEdge,enemyEdge,map){
   const complete=allies.length===5&&enemies.length===5,box=$("postDraftSummary");
-  box.hidden=false;
+  box.hidden=!complete;
   const net=allyEdge-enemyEdge, allyProfile=profile(allies), enemyProfile=profile(enemies);
   const allyMetrics=powerMetrics(allies,enemies,"allies"),enemyMetrics=powerMetrics(enemies,allies,"enemies");
   const weights={lane:.2,objective:.15,synergy:.1,teamfight:.2,mapControl:.15,winTiming:.1,counter:.1};
@@ -725,6 +731,7 @@ async function loadAIEngine(){
 function publishAICoach(text,status){
   $("aiCoachInlineOutput").textContent=text;
   $("aiCoachInlineStatus").textContent=status;
+  $("aiCoachInline").dataset.state=/unavailable|could not|failed|error/i.test(status) ? "error" : "ready";
   $("aiCoachInline").hidden=false;
   if($("aiCoachDialog").open)$("aiCoachDialog").close();
 }
@@ -774,7 +781,7 @@ async function runAICoach(){
     const message=localOrigin?"This local network address cannot run the AI model because it is not HTTPS. Open http://localhost:3000 on this computer, or use the deployed HTTPS site. You can continue using the draft advisor below.":`The on-device AI coach could not start${detail}. The standard draft advisor remains available.`;
     output.textContent=message;
     status.textContent="Use the standard draft advisor on this device.";
-    publishAICoach(message,"Standard draft advisor · AI unavailable");
+    publishAICoach("The standard Draft Helper remains active for this draft.","Standard advisor active");
   }finally{button.disabled=false;trigger.disabled=false;$("aiCoachProgress").hidden=true;}
 }
 $("aiCoachBtn").onclick=runAICoach;
