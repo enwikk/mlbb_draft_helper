@@ -833,7 +833,9 @@ function positionHeroTooltip(card){
   if(!card)return;
   const roomRight=window.innerWidth-card.getBoundingClientRect().left;
   const tooltipWidth=window.innerWidth<=600?235:286;
+  const scrollBox=card.closest(".hero-scroll"),cardRect=card.getBoundingClientRect(),scrollRect=scrollBox?.getBoundingClientRect();
   card.classList.toggle("tooltip-right",roomRight<tooltipWidth+20);
+  card.classList.toggle("tooltip-below",Boolean(scrollRect&&cardRect.top-scrollRect.top<180));
 }
 document.addEventListener("pointerover",event=>{if(Date.now()>=tooltipSuppressedUntil)positionHeroTooltip(event.target.closest?.(".hero-mini"));});
 document.addEventListener("focusin",event=>positionHeroTooltip(event.target.closest?.(".hero-mini")));

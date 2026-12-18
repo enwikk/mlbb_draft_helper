@@ -322,6 +322,14 @@ h3 {
 .hero-mini.tooltip-right:hover .hero-tooltip,
 .hero-mini.tooltip-right:focus-visible .hero-tooltip,
 .hero-mini.tooltip-right.tooltip-open .hero-tooltip { transform:translate(0,0) scale(1); }
+.hero-mini.tooltip-below .hero-tooltip { top:calc(100% + 8px); bottom:auto; transform-origin:top center; }
+.hero-mini.tooltip-below:hover .hero-tooltip,
+.hero-mini.tooltip-below:focus-visible .hero-tooltip,
+.hero-mini.tooltip-below.tooltip-open .hero-tooltip { transform:translate(-50%,0) scale(1); }
+.hero-mini.tooltip-right.tooltip-below .hero-tooltip { transform-origin:top right; }
+.hero-mini.tooltip-right.tooltip-below:hover .hero-tooltip,
+.hero-mini.tooltip-right.tooltip-below:focus-visible .hero-tooltip,
+.hero-mini.tooltip-right.tooltip-below.tooltip-open .hero-tooltip { transform:translate(0,0) scale(1); }
 body.tooltip-suppressed .hero-tooltip,
 body.tooltip-suppressed [data-tooltip]::after { opacity:0 !important; pointer-events:none !important; }
 
@@ -401,6 +409,16 @@ body.tooltip-suppressed [data-tooltip]::after { opacity:0 !important; pointer-ev
   .hero-mini.tooltip-right.tooltip-open .hero-tooltip {
     transform:translate(0,0) scale(1);
   }
+
+  .hero-mini.tooltip-below .hero-tooltip { transform:translate(0,7px) scale(.97); transform-origin:top left; }
+  .hero-mini.tooltip-below:hover .hero-tooltip,
+  .hero-mini.tooltip-below:focus-visible .hero-tooltip,
+  .hero-mini.tooltip-below.tooltip-open .hero-tooltip { transform:translate(0,0) scale(1); }
+
+  .hero-mini.tooltip-right.tooltip-below .hero-tooltip { transform:translate(0,7px) scale(.97); transform-origin:top right; }
+  .hero-mini.tooltip-right.tooltip-below:hover .hero-tooltip,
+  .hero-mini.tooltip-right.tooltip-below:focus-visible .hero-tooltip,
+  .hero-mini.tooltip-right.tooltip-below.tooltip-open .hero-tooltip { transform:translate(0,0) scale(1); }
 }
 
 .enemies-ban-wing .ban-slot {
