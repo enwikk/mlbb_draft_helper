@@ -660,8 +660,8 @@ async function loadAIEngine(){
   if(aiLoading)return aiLoading;
   if(location.protocol!=="https:"&&!(["localhost","127.0.0.1"].includes(location.hostname)))throw new Error("This local address is not a secure WebGPU origin. Open the app at http://localhost:3000 or use the deployed HTTPS URL.");
   if(!navigator.gpu)throw new Error("WebGPU is unavailable in this browser or device.");
-  const adapter=await navigator.gpu.requestAdapter();
-  if(!adapter)throw new Error("WebGPU is present, but Safari did not provide a usable GPU adapter.");
+  const adapter=await navigator.gpu.requestAdapter()||await navigator.gpu.requestAdapter({powerPreference:"high-performance"})||await navigator.gpu.requestAdapter({powerPreference:"low-power"});
+  if(!adapter)throw new Error("WebGPU is present, but this browser did not provide a usable GPU adapter. Enable hardware acceleration and restart the browser.");
   const model=isMobileDevice()?MOBILE_AI_MODEL:AI_MODEL;
   aiLoading=(async()=>{
     const webllm=await import("https://esm.run/@mlc-ai/web-llm");
