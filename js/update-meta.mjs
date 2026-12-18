@@ -109,8 +109,12 @@ function stripHtml(value) {
     .replace(/&amp;/gi, '&')
     .replace(/&gt;/gi, '>')
     .replace(/&lt;/gi, '<')
+    .replace(/&uarr;|â†‘/gi, String.fromCharCode(8593))
+    .replace(/&darr;|â†“/gi, String.fromCharCode(8595))
     .replace(/&#39;|&apos;/gi, "'")
     .replace(/&quot;/gi, '"')
+    .replace(new RegExp(String.fromCharCode(0x00e2,0x2020,0x2018), 'g'), String.fromCharCode(8593))
+    .replace(new RegExp(String.fromCharCode(0x00e2,0x2020,0x201c), 'g'), String.fromCharCode(8595))
     .replace(/\r/g, '')
 }
 
@@ -128,6 +132,7 @@ async function fetchPatchNotes(catalogue) {
     if (!listResponse.ok) throw new Error(`patch list HTTP ${listResponse.status}`)
     const listJson = await listResponse.json()
     const records = extractArray(listJson?.data ?? listJson)
+    const latestRecordId = records[0]?.id
     const patches = []
     const byHero = {}
     for (const record of records) {
@@ -158,7 +163,7 @@ async function fetchPatchNotes(catalogue) {
         const summary = text.slice(marker.index).split(/\n+/).map(line => line.trim()).filter(Boolean).slice(1, 4).join(' ').replace(/\s+/g, ' ').slice(0, 280)
         const entry = { hero: heroName, type, impact, patch: patch.version, summary: summary || `${type} in ${patch.version}` }
         patch.heroes.push(entry)
-        if (!byHero[heroName]) byHero[heroName] = entry
+        if (id === latestRecordId && !byHero[heroName]) byHero[heroName] = entry
       }
       patches.push(patch)
     }

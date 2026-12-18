@@ -286,6 +286,16 @@ h3 {
 
 .hero-mini[data-tooltip]::after { bottom:calc(100% + 8px); }
 .patch-indicator[data-tooltip]::after { width:min(330px,calc(100vw - 28px)); }
+.patch-indicator[data-tooltip] { pointer-events:none; }
+
+@media(max-width:600px) {
+  [data-tooltip]::after {
+    width:min(270px,calc(100vw - 18px));
+    max-height:130px;
+    padding:9px 10px 9px 12px;
+    font-size:10px;
+  }
+}
 
 .enemies-ban-wing .ban-slot {
   border-color:#6f4956;
