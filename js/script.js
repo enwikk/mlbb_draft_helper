@@ -458,6 +458,23 @@ function patchBadge(hero){
   const label=patch.type==="buff"?"Buffed":patch.type==="nerf"?"Nerfed":"Adjusted";
   return `<span class="patch-indicator ${esc(patch.type)}" aria-label="${esc(label)}">${arrow} ${label}</span>`;
 }
+function patchInfoLabel(type){
+  return type==="buff"?"Buffed":type==="nerf"?"Nerfed":"Adjusted";
+}
+function heroTooltipText(hero){
+  const stats=hero.stats||{},patch=stats.patch;
+  const lane=hero.laneList?.join("/")||"Unknown lane";
+  const lines=[hero.name,`${hero.role} - ${lane}`];
+  const winRate=stats.winRate!=null?`${formatRate(stats.winRate)}%`:"N/A";
+  const banRate=stats.banRate!=null?`${formatRate(stats.banRate)}%`:"N/A";
+  if(stats.winRate!=null||stats.banRate!=null)lines.push(`WR: ${winRate}  Ban: ${banRate}`);
+  if(patch?.type){
+    lines.push(`Patch: ${patch.patch||"Recent"}`);
+    lines.push(`Info: ${patchInfoLabel(patch.type)}`);
+    lines.push(`Additional info: ${patch.summary||"Balance change recorded."}`);
+  }
+  return lines.join("\n");
+}
 function teamSynergy(team){
   const pairs=[];
   for(let i=0;i<team.length;i++)for(let j=i+1;j<team.length;j++){
@@ -586,9 +603,8 @@ function renderCatalogue(){
     card.type="button";card.className="hero-mini"+(reason?" is-unavailable":"")+(rec?" recommended":"");
     const moveTooltip=()=>{if(card.title){card.dataset.tooltip=card.title.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)%/g,(_,label,value)=>`${label} ${formatRate(value)}%`);card.removeAttribute("title");}};
     card.addEventListener("mouseenter",moveTooltip);card.addEventListener("focus",moveTooltip);
-    card.disabled=!!reason||!step;card.title=[h.name,h.role,h.laneList.join("/"),h.stats?.winRate!=null?"WR "+h.stats.winRate+"%":"",...(score?.reasons.map(r=>r.label)||[])].filter(Boolean).join(" · ");
-    if(h.stats?.patch?.type)card.title+=`\n${h.stats.patch.patch||"Recent patch"} · ${h.stats.patch.type}: ${h.stats.patch.summary||"Balance change recorded."}`;
-    if(h.stats?.patch?.type)card.title=card.title.replace(new RegExp(`\\s*${h.stats.patch.patch||"Recent patch"}\\s+${h.stats.patch.type}(?=\\n|$)`,'i'),"");
+    card.disabled=!!reason||!step;
+    card.title=heroTooltipText(h);
     card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div>${reason?`<span class="unavailable-label">${esc(reason)}</span>`:""}<div class="mini-name">${esc(h.name)}</div><div class="mini-role">${esc(h.role)} · ${esc(h.laneList.join("/")||"?")}</div><div class="mini-badges">${rec?`<span class="mini-badge recommended">#${rec}</span>`:""}${patchBadge(h)}${alreadyBanned&&!reason?'<span class="mini-badge ban">Logged ban</span>':""}${h.stats?.tier?`<span class="mini-badge tier">${esc(h.stats.tier)}</span>`:""}${h.stats?.winRate!=null?`<span class="mini-badge">WR ${h.stats.winRate.toFixed(1)}%</span>`:""}${step?.type==="ban"&&h.stats?.banRate!=null?`<span class="mini-badge ban">BAN ${h.stats.banRate.toFixed(0)}%</span>`:""}</div>`;
     card.querySelectorAll(".mini-badge").forEach(b=>{b.textContent=b.textContent.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)/,(_,label,value)=>`${label} ${formatRate(value)}%`);});
     card.onclick=()=>handleHeroClick(h);$("grid").append(card);

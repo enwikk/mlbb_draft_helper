@@ -21,10 +21,14 @@
 
 html {
   scrollbar-color:#42566a var(--bg);
+  max-width:100%;
+  overflow-x:hidden;
 }
 
 body {
   margin:0;
+  max-width:100%;
+  overflow-x:hidden;
   background:var(--bg);
   color:var(--text);
   font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -248,8 +252,8 @@ h3 {
   z-index:50;
   left:50%;
   bottom:calc(100% + 10px);
-  width:min(290px,calc(100vw - 28px));
-  max-height:116px;
+  width:min(310px,calc(100vw - 28px));
+  max-height:180px;
   overflow:hidden;
   padding:10px 12px 10px 14px;
   border:1px solid rgba(133,190,226,.42);
@@ -289,8 +293,8 @@ h3 {
 
 @media(max-width:600px) {
   [data-tooltip]::after {
-    width:min(260px,calc(100vw - 18px));
-    max-height:104px;
+    width:min(285px,calc(100vw - 18px));
+    max-height:170px;
     padding:9px 10px 9px 12px;
     font-size:10px;
   }
@@ -893,6 +897,7 @@ h3 {
 }
 
 .hero-selection-section {
+  min-width:0;
   margin-top:12px;
   padding:12px;
   border:1px solid var(--line);
@@ -999,6 +1004,7 @@ h3 {
 
 .compact-grid {
   display:grid;
+  min-width:0;
   grid-template-columns:repeat(auto-fill,minmax(91px,1fr));
   gap:7px;
 }
