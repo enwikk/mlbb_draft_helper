@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MLBB Draft Desk</title>
-  <link rel="stylesheet" href="css/style.css?v=20261218-compact2">
-  <script src="js/script.js?v=20261218-compact2" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261218-phase-layout1">
+  <script src="js/script.js?v=20261218-phase-layout1" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -16,7 +16,6 @@
     </div>
     <div class="header-actions">
       <button id="aiCoachBtn" type="button" title="Run the optional local AI draft coach">AI coach</button>
-      <button id="compactViewBtn" type="button" title="Toggle compact or expanded layout">Compact</button>
       <button id="undoBtn" title="Undo (Ctrl+Z)" type="button" disabled>↶ Undo</button>
       <button id="redoBtn" title="Redo (Ctrl+Y)" type="button" disabled>↷ Redo</button>
       <button id="resetBtn" type="button" class="quiet-danger">Reset draft</button>
@@ -50,7 +49,7 @@
     </label>
   </section>
   <div id="dataNotice" class="data-notice" role="status" hidden></div>
-  <section class="draft-arena" aria-label="Draft board">
+  <section id="draftArena" class="draft-arena" aria-label="Draft board">
     <div class="arena-top-bar">
       <div class="arena-ban-wing allies-ban-wing">
         <div class="wing-ban-label">ALLY BANS <span id="allyBanCount"></span></div>

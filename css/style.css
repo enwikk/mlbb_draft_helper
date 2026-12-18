@@ -336,11 +336,20 @@ body.tooltip-suppressed [data-tooltip]::after { opacity:0 !important; pointer-ev
 .hero-tooltip-update.buff .hero-tooltip-update-head { color:#79dfb7; }
 .hero-tooltip-update.nerf .hero-tooltip-update-head { color:#ff9bad; }
 .hero-tooltip-update p { margin:4px 0 0; color:#d8e5f2; font-size:10px; line-height:1.38; }
-body.compact-view .strategy-playbook,
-body.compact-view .phase-plan,
-body.compact-view .summary-grid { display:none; }
-body.compact-view .power-row:nth-child(n+4) { display:none; }
-body.compact-view .summary-disclaimer { margin-top:8px; }
+.draft-arena.phase-pick .arena-ban-wing,
+.draft-arena.phase-done .arena-ban-wing { padding:4px 6px; }
+.draft-arena.phase-pick .wing-ban-label,
+.draft-arena.phase-done .wing-ban-label { margin-bottom:3px; font-size:9px; }
+.draft-arena.phase-pick .ban-slot,
+.draft-arena.phase-done .ban-slot { width:32px; height:32px; border-radius:6px; }
+.draft-arena.phase-pick .pick-box,
+.draft-arena.phase-done .pick-box { grid-template-columns:34px minmax(0,1fr); min-height:48px; gap:6px; padding:5px; }
+.draft-arena.phase-pick .pick-box .avatar-wrap,
+.draft-arena.phase-done .pick-box .avatar-wrap { width:34px; height:34px; }
+.draft-arena.phase-pick .slot-actions,
+.draft-arena.phase-done .slot-actions,
+.draft-arena.phase-pick .team-hint,
+.draft-arena.phase-done .team-hint { display:none; }
 
 @media(max-width:600px) {
   [data-tooltip]::after {

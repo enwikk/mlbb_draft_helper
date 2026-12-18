@@ -8,8 +8,6 @@ const STRATEGY_FIELDS = ["frontline","engage","cc","peel","sustain","burst","sca
 let HEROES = [], HERO_BY_ID = new Map(), META_STATS = {}, META_INFO = {};
 let loadState = "loading", metaError = false, draftSequence = [], historyStack = [], redoStack = [];
 let selectedStepIndex = null, activeTab = "active", lastPhase = null, toastTimer;
-let compactView=window.matchMedia?.("(max-width:600px)").matches||false;
-let compactViewOverride=false;
 const initialSettings = () => ({format:"tournament",rank:"4",side:"blue",lane:"all",role:"all",map:"revealing_wisps",metaProfile:"global"});
 const freshDraft = (settings=initialSettings()) => ({
   allies:Array(5).fill(null),enemies:Array(5).fill(null),allyLanes:[...LANES],
@@ -352,6 +350,10 @@ function renderPhase(){
 }
 function renderBoard(){
   renderPhase();
+  const currentStep=getCurrentStep(),arena=$("draftArena");
+  arena.classList.toggle("phase-ban",currentStep?.type==="ban");
+  arena.classList.toggle("phase-pick",currentStep?.type==="pick");
+  arena.classList.toggle("phase-done",!currentStep);
   for(const side of ["allies","enemies"]){
     const ally=side==="allies", box=$(ally?"allySlots":"enemySlots"),arr=draft[side],step=getCurrentStep();
     box.replaceChildren();
@@ -683,11 +685,6 @@ function syncControls(){
   $("undoBtn").disabled=!historyStack.length;$("redoBtn").disabled=!redoStack.length;
 }
 function renderAll(){syncControls();renderBoard();renderAdvisor();renderTabs();renderCatalogue();upgradeTooltips();}
-function syncCompactView(){
-  document.body.classList.toggle("compact-view",compactView);
-  const button=$("compactViewBtn");
-  if(button){button.textContent=compactView?"Expanded":"Compact";button.setAttribute("aria-pressed",String(compactView));button.title=compactView?"Show full strategy and analysis":"Use the compact live-draft layout";}
-}
 let aiEngine=null, aiLoading=null;
 const AI_MODELS=["Llama-3.2-1B-Instruct-q4f32_1-MLC","SmolLM2-360M-Instruct-q4f32_1-MLC"];
 const MOBILE_AI_MODELS=["SmolLM2-135M-Instruct-q0f16-MLC","SmolLM2-360M-Instruct-q4f32_1-MLC"];
@@ -802,7 +799,6 @@ document.querySelectorAll("[data-tab]").forEach(b=>{
   b.onclick=()=>{activeTab=b.dataset.tab;renderTabs();};
   b.onkeydown=e=>{if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;e.preventDefault();const tabs=[...document.querySelectorAll("[data-tab]")],i=tabs.indexOf(b),next=e.key==="Home"?0:e.key==="End"?tabs.length-1:(i+(e.key==="ArrowRight"?1:-1)+tabs.length)%tabs.length;activeTab=tabs[next].dataset.tab;renderTabs();tabs[next].focus();};
 });
-$("compactViewBtn").onclick=()=>{compactViewOverride=true;compactView=!compactView;syncCompactView();};
 document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{const g=b.dataset.group,k=b.dataset.kind;filterState[g]=["style","output"].includes(g)&&filterState[g]===k?null:k;syncControls();renderCatalogue();});
 $("searchInput").oninput=e=>{filterState.search=e.target.value;renderCatalogue();};
 $("sortSelect").onchange=e=>{filterState.sort=e.target.value;renderCatalogue();};
@@ -856,6 +852,4 @@ document.addEventListener("contextmenu",event=>{
   if(event.pointerType==="touch"&&event.target.closest?.(".hero-mini,.ban-slot,[data-tooltip]"))event.preventDefault();
 });
 $("dnaMount").append($("postDraftSummary"));
-const compactMedia=window.matchMedia?.("(max-width:600px)");
-compactMedia?.addEventListener?.("change",event=>{if(!compactViewOverride){compactView=event.matches;syncCompactView();}});
-syncCompactView();buildDraftSequence();renderAll();loadHeroes();
+buildDraftSequence();renderAll();loadHeroes();
