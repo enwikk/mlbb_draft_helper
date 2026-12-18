@@ -587,7 +587,8 @@ function coachFacts(){
   const step=getCurrentStep(),allies=teamHeroes("allies"),enemies=teamHeroes("enemies"),map=MAP_GUIDES[draft.settings.map];
   const recommendations=step?ranked(step,true).slice(0,5).map(x=>({hero:x.hero.name,score:Math.round(x.score),reasons:x.reasons.map(r=>r.label)})):[];
   const needs=[...document.querySelectorAll("#compositionPills .pill")].map(x=>x.textContent.trim());
-  return {draft:{format:draft.settings.format,rank:draft.settings.rank,firstPick:draft.settings.side,map:map.name,currentStep:step?`${step.side} ${step.type} ${step.index+1}`:"complete"},allies:allies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),enemies:enemies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),teamNeeds:needs,topCandidates:recommendations,mapGuidance:map.tips};
+  const currentAction=step?.type==="ban"?(step.side==="allies"?"Your team is banning one hero from the enemy pool.":"The enemy team is banning; record it and prepare for the next ally action."):step?.type==="pick"?(step.side==="allies"?"Your team is selecting a hero for the listed ally slot.":"The enemy team is selecting a hero; prepare a response, but do not treat it as your pick."):"Draft complete; summarize the final matchup.";
+  return {draft:{format:draft.settings.format,rank:draft.settings.rank,firstPick:draft.settings.side,map:map.name,currentStep:step?`${step.side} ${step.type} ${step.index+1}`:"complete",currentAction},allies:allies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),enemies:enemies.map(h=>({name:h.name,role:h.role,lanes:h.laneList})),teamNeeds:needs,topCandidates:recommendations,mapGuidance:map.tips};
 }
 async function loadAIEngine(){
   if(aiEngine)return aiEngine;
@@ -611,15 +612,15 @@ async function runAICoach(){
     const engine=await loadAIEngine(),facts=coachFacts();
     status.textContent="Analyzing the current draft locally…";
     const response=await engine.chat.completions.create({messages:[
-      {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. If information is missing, say unknown. Give concise actionable advice with these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. Recommendations must respect the listed top candidates and team needs. This is advice, not a guaranteed win prediction."},
+      {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. A ban by allies means YOUR TEAM is banning a hero from the ENEMY pool; it does not mean banning an ally. If a phase is incomplete or information is missing, say so and do not fill gaps with generic claims. Mention hero names only when they appear in the supplied facts. Give concise, specific advice with exactly these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. During ban phase, explain why the listed priority ban matters. During pick phase, recommend only from the listed candidates. This is advice, not a guaranteed win prediction."},
       {role:"user",content:JSON.stringify(facts)}
     ],temperature:.2,max_tokens:420});
     output.textContent=response.choices?.[0]?.message?.content||"The local coach returned no advice.";
     status.textContent="Generated locally on this device.";
   }catch(error){
     console.info("Local AI coach unavailable; rules-based advisor remains active.",error);
-    output.textContent="The local coach is not available on this device right now. You can continue using the draft advisor below.";
-    status.textContent="Draft advisor is ready to use.";
+    output.textContent="The local coach needs a compatible browser with WebGPU. For the best chance of support, open the deployed HTTPS site in the latest Chrome or Edge. You can continue using the draft advisor below.";
+    status.textContent="Use the standard draft advisor on this device.";
   }finally{button.disabled=false;$("aiCoachProgress").hidden=true;}
 }
 $("aiCoachBtn").onclick=()=>{$("aiCoachDialog").showModal();};
