@@ -594,6 +594,7 @@ function coachFacts(){
 async function loadAIEngine(){
   if(aiEngine)return aiEngine;
   if(aiLoading)return aiLoading;
+  if(location.protocol!=="https:"&&!(["localhost","127.0.0.1"].includes(location.hostname)))throw new Error("This local address is not a secure WebGPU origin. Open the app at http://localhost:3000 or use the deployed HTTPS URL.");
   if(!navigator.gpu)throw new Error("WebGPU is unavailable in this browser or device.");
   aiLoading=(async()=>{
     const webllm=await import("https://esm.run/@mlc-ai/web-llm");
@@ -620,7 +621,8 @@ async function runAICoach(){
     status.textContent="Generated locally on this device.";
   }catch(error){
     console.info("Local AI coach unavailable; rules-based advisor remains active.",error);
-    output.textContent="The local coach needs a compatible browser with WebGPU. For the best chance of support, open the deployed HTTPS site in the latest Chrome or Edge. You can continue using the draft advisor below.";
+    const localOrigin=location.protocol!=="https:"&&!(["localhost","127.0.0.1"].includes(location.hostname));
+    output.textContent=localOrigin?"This local network address cannot run the AI model because it is not HTTPS. Open http://localhost:3000 on this computer, or use the deployed HTTPS site. You can continue using the draft advisor below.":"The local coach needs a compatible browser with WebGPU. You can continue using the draft advisor below.";
     status.textContent="Use the standard draft advisor on this device.";
   }finally{button.disabled=false;$("aiCoachProgress").hidden=true;}
 }
