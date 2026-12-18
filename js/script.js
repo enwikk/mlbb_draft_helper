@@ -607,6 +607,12 @@ async function loadAIEngine(){
   })();
   try{return await aiLoading;}finally{aiLoading=null;}
 }
+function publishAICoach(text,status){
+  $("aiCoachInlineOutput").textContent=text;
+  $("aiCoachInlineStatus").textContent=status;
+  $("aiCoachInline").hidden=false;
+  if($("aiCoachDialog").open)$("aiCoachDialog").close();
+}
 async function runAICoach(){
   const output=$("aiCoachOutput"),status=$("aiCoachStatus"),button=$("aiCoachRun");
   button.disabled=true;output.textContent="Preparing a grounded draft read…";
@@ -617,13 +623,17 @@ async function runAICoach(){
       {role:"system",content:"You are an MLBB draft coach. Use only the supplied draft facts. Do not invent hero abilities, statistics, counters, lanes, or map mechanics. A ban by allies means YOUR TEAM is banning a hero from the ENEMY pool; it does not mean banning an ally. If a phase is incomplete or information is missing, say so and do not fill gaps with generic claims. Mention hero names only when they appear in the supplied facts. Give concise, specific advice with exactly these headings: READ, NEXT ACTION, SYNERGY, THREATS, FIRST 5 MINUTES. During ban phase, explain why the listed priority ban matters. During pick phase, recommend only from the listed candidates. This is advice, not a guaranteed win prediction."},
       {role:"user",content:JSON.stringify(facts)}
     ],temperature:.2,max_tokens:420});
-    output.textContent=response.choices?.[0]?.message?.content||"The local coach returned no advice.";
+    const answer=response.choices?.[0]?.message?.content||"The local coach returned no advice.";
+    output.textContent=answer;
     status.textContent="Generated locally on this device.";
+    publishAICoach(answer,"AI-enhanced read · generated locally");
   }catch(error){
     console.info("Local AI coach unavailable; rules-based advisor remains active.",error);
     const localOrigin=location.protocol!=="https:"&&!(["localhost","127.0.0.1"].includes(location.hostname));
-    output.textContent=localOrigin?"This local network address cannot run the AI model because it is not HTTPS. Open http://localhost:3000 on this computer, or use the deployed HTTPS site. You can continue using the draft advisor below.":"The local coach needs a compatible browser with WebGPU. You can continue using the draft advisor below.";
+    const message=localOrigin?"This local network address cannot run the AI model because it is not HTTPS. Open http://localhost:3000 on this computer, or use the deployed HTTPS site. You can continue using the draft advisor below.":"The local coach needs a compatible browser with WebGPU. You can continue using the draft advisor below.";
+    output.textContent=message;
     status.textContent="Use the standard draft advisor on this device.";
+    publishAICoach(message,"Standard draft advisor · AI unavailable");
   }finally{button.disabled=false;$("aiCoachProgress").hidden=true;}
 }
 $("aiCoachBtn").onclick=()=>{$("aiCoachDialog").showModal();};
