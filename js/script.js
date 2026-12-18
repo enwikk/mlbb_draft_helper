@@ -177,17 +177,27 @@ let importedScreenshotHash = "", learnedImport = {};
 let offlineVisionSession = null, offlineVisionLabels = null;
 const OFFLINE_MODEL_URL = "https://huggingface.co/sansaks/mlbb-hero-vision/resolve/main/hero_student_int8.onnx";
 const OFFLINE_LABELS_URL = "https://huggingface.co/sansaks/mlbb-hero-vision/resolve/main/hero_student_labels.json";
-const IMPORT_CROPS = {
-  allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
-  enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
-  allies: Array.from({length:5},(_,i)=>({x:.045,y:.105+i*.145,w:.085,h:.12})),
-  enemies: Array.from({length:5},(_,i)=>({x:.86,y:.105+i*.145,w:.085,h:.12}))
+const CROP_LAYOUTS = {
+  wide: {
+    allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
+    enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
+    allies: Array.from({length:5},(_,i)=>({x:.045,y:.105+i*.145,w:.085,h:.12})),
+    enemies: Array.from({length:5},(_,i)=>({x:.86,y:.105+i*.145,w:.085,h:.12}))
+  },
+  standard: {
+    allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
+    enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
+    allies: Array.from({length:5},(_,i)=>({x:.045,y:.105+i*.12,w:.085,h:.12})),
+    enemies: Array.from({length:5},(_,i)=>({x:.86,y:.105+i*.12,w:.085,h:.12}))
+  }
 };
+function importCrops(){return importedImage&&importedImage.naturalWidth/importedImage.naturalHeight>2.15?CROP_LAYOUTS.wide:CROP_LAYOUTS.standard;}
+const IMPORT_CROPS = CROP_LAYOUTS.standard;
 function renderManualCrops(){
   if(!importedImage?.naturalWidth)return;
   const canvas=document.createElement("canvas"),ctx=canvas.getContext("2d");
   document.querySelectorAll("[data-crop-side]").forEach(img=>{
-    const spec=IMPORT_CROPS[img.dataset.cropSide]?.[Number(img.dataset.cropIndex)];if(!spec)return;
+    const spec=importCrops()[img.dataset.cropSide]?.[Number(img.dataset.cropIndex)];if(!spec)return;
     const sx=Math.round(spec.x*importedImage.naturalWidth),sy=Math.round(spec.y*importedImage.naturalHeight),sw=Math.round(spec.w*importedImage.naturalWidth),sh=Math.round(spec.h*importedImage.naturalHeight);
     canvas.width=Math.max(1,sw);canvas.height=Math.max(1,sh);ctx.clearRect(0,0,sw,sh);ctx.drawImage(importedImage,sx,sy,sw,sh,0,0,sw,sh);img.src=canvas.toDataURL("image/jpeg",.8);
   });
@@ -209,7 +219,7 @@ async function analyzeOfflineScreenshot(){
   const status=$("screenshotStatus"),button=$("analyzeScreenshotBtn");if(!importedImage?.naturalWidth)return;
   button.disabled=true;status.textContent="Loading offline recognition model (first use is about 47 MB)…";
   try{await loadOfflineVision();const selects=[...document.querySelectorAll("[data-manual-side]")];let done=0;
-    for(const select of selects){const spec=IMPORT_CROPS[select.dataset.manualSide]?.[Number(select.dataset.manualIndex)];if(!spec)continue;const result=await offlineVisionSession.run({pixel_values:tensorForCrop(spec)});const logits=result.logits.data;let best=0;for(let i=1;i<logits.length;i++)if(logits[i]>logits[best])best=i;const label=offlineVisionLabels[best];const hero=HEROES.find(h=>normName(h.name)===normName(label));if(hero&&label!=="EMPTY_OR_UNKNOWN")select.value=hero.id;done++;}
+    for(const select of selects){const spec=importCrops()[select.dataset.manualSide]?.[Number(select.dataset.manualIndex)];if(!spec)continue;const result=await offlineVisionSession.run({pixel_values:tensorForCrop(spec)});const logits=result.logits.data;let best=0;for(let i=1;i<logits.length;i++)if(logits[i]>logits[best])best=i;const label=offlineVisionLabels[best];const hero=HEROES.find(h=>normName(h.name)===normName(label));if(hero&&label!=="EMPTY_OR_UNKNOWN")select.value=hero.id;done++;}
     status.textContent=`Offline analysis completed for ${done} portrait slots. Review the selections before applying.`;
   }catch(error){console.error(error);status.textContent=`Offline analysis failed: ${error.message}. Use the manual selections.`;}
   button.disabled=false;
