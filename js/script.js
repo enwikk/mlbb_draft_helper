@@ -456,8 +456,7 @@ function patchBadge(hero){
   if(!patch?.type)return "";
   const arrow=patch.type==="buff"?String.fromCharCode(8593):patch.type==="nerf"?String.fromCharCode(8595):"";
   const label=patch.type==="buff"?"Buffed":patch.type==="nerf"?"Nerfed":"Adjusted";
-  const title=`${patch.patch||"Recent patch"} · ${label}: ${patch.summary||"Balance change recorded."}`;
-  return `<span class="patch-indicator ${esc(patch.type)}" data-tooltip="${esc(title)}" tabindex="0" aria-label="${esc(title)}">${arrow} ${label}</span>`;
+  return `<span class="patch-indicator ${esc(patch.type)}" aria-label="${esc(label)}">${arrow} ${label}</span>`;
 }
 function teamSynergy(team){
   const pairs=[];
@@ -588,6 +587,7 @@ function renderCatalogue(){
     const moveTooltip=()=>{if(card.title){card.dataset.tooltip=card.title.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)%/g,(_,label,value)=>`${label} ${formatRate(value)}%`);card.removeAttribute("title");}};
     card.addEventListener("mouseenter",moveTooltip);card.addEventListener("focus",moveTooltip);
     card.disabled=!!reason||!step;card.title=[h.name,h.role,h.laneList.join("/"),h.stats?.winRate!=null?"WR "+h.stats.winRate+"%":"",...(score?.reasons.map(r=>r.label)||[])].filter(Boolean).join(" · ");
+    if(h.stats?.patch?.type)card.title+=` · ${h.stats.patch.patch||"Recent patch"} ${h.stats.patch.type}: ${h.stats.patch.summary||"Balance change recorded."}`;
     card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div>${reason?`<span class="unavailable-label">${esc(reason)}</span>`:""}<div class="mini-name">${esc(h.name)}</div><div class="mini-role">${esc(h.role)} · ${esc(h.laneList.join("/")||"?")}</div><div class="mini-badges">${rec?`<span class="mini-badge recommended">#${rec}</span>`:""}${patchBadge(h)}${alreadyBanned&&!reason?'<span class="mini-badge ban">Logged ban</span>':""}${h.stats?.tier?`<span class="mini-badge tier">${esc(h.stats.tier)}</span>`:""}${h.stats?.winRate!=null?`<span class="mini-badge">WR ${h.stats.winRate.toFixed(1)}%</span>`:""}${step?.type==="ban"&&h.stats?.banRate!=null?`<span class="mini-badge ban">BAN ${h.stats.banRate.toFixed(0)}%</span>`:""}</div>`;
     card.querySelectorAll(".mini-badge").forEach(b=>{b.textContent=b.textContent.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)/,(_,label,value)=>`${label} ${formatRate(value)}%`);});
     card.onclick=()=>handleHeroClick(h);$("grid").append(card);

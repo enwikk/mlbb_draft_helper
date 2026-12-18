@@ -285,8 +285,7 @@ h3 {
 }
 
 .hero-mini[data-tooltip]::after { bottom:calc(100% + 8px); }
-.patch-indicator[data-tooltip]::after { width:min(330px,calc(100vw - 28px)); }
-.patch-indicator[data-tooltip] { pointer-events:none; }
+.patch-indicator { pointer-events:none; }
 
 @media(max-width:600px) {
   [data-tooltip]::after {
