@@ -174,6 +174,7 @@ const heroAt=id=>HERO_BY_ID.get(id);
 let screenshotMatches = [];
 let importedImage = null;
 let importedScreenshotHash = "", learnedImport = {};
+let detectedBanCount = 5;
 let offlineVisionSession = null, offlineVisionLabels = null;
 const OFFLINE_MODEL_URL = "https://huggingface.co/sansaks/mlbb-hero-vision/resolve/main/hero_student_int8.onnx";
 const OFFLINE_LABELS_URL = "https://huggingface.co/sansaks/mlbb-hero-vision/resolve/main/hero_student_labels.json";
@@ -201,6 +202,12 @@ function renderManualCrops(){
     const sx=Math.round(spec.x*importedImage.naturalWidth),sy=Math.round(spec.y*importedImage.naturalHeight),sw=Math.round(spec.w*importedImage.naturalWidth),sh=Math.round(spec.h*importedImage.naturalHeight);
     canvas.width=Math.max(1,sw);canvas.height=Math.max(1,sh);ctx.clearRect(0,0,sw,sh);ctx.drawImage(importedImage,sx,sy,sw,sh,0,0,sw,sh);img.src=canvas.toDataURL("image/jpeg",.8);
   });
+}
+function inferBanCount(){
+  if(!importedImage?.naturalWidth)return 5;
+  const canvas=document.createElement("canvas"),ctx=canvas.getContext("2d"),w=200,h=40;canvas.width=w;canvas.height=h;ctx.drawImage(importedImage,0,0,importedImage.naturalWidth*.34,importedImage.naturalHeight*.1,0,0,w,h);const data=ctx.getImageData(0,0,w,h).data;
+  const score=x=>{let colorful=0,total=0;for(let yy=4;yy<34;yy+=2)for(let xx=Math.round(x*w);xx<Math.round((x+.025)*w);xx+=2){const i=(yy*w+xx)*4,r=data[i]/255,g=data[i+1]/255,b=data[i+2]/255,max=Math.max(r,g,b),min=Math.min(r,g,b);if(max-min>.18&&max>.2)colorful++;total++;}return colorful/Math.max(1,total);};
+  const scores=[.12,.22,.32,.42,.52].map(score),count=scores.filter(v=>v>.18).length;return count>=3&&count<=5?count:5;
 }
 function tensorForCrop(spec){
   const source=document.createElement("canvas"),ctx=source.getContext("2d"),pixels=new Float32Array(1*3*224*224);
@@ -245,7 +252,7 @@ function matchHeroNames(text){
 function renderScreenshotResults(){
   const box=$("screenshotResults");
   if(!screenshotMatches.length){
-    const groups=[['allyBans','Ally bans',5],['enemyBans','Enemy bans',5],['allies','Ally picks',5],['enemies','Enemy picks',5]];
+    const groups=[['allyBans',`Ally bans (${detectedBanCount} detected)`,detectedBanCount],['enemyBans',`Enemy bans (${detectedBanCount} detected)`,detectedBanCount],['allies','Ally picks',5],['enemies','Enemy picks',5]];
     const options='<option value="">— Empty / skip —</option>'+[...HEROES].sort((a,b)=>a.name.localeCompare(b.name)).map(h=>`<option value="${esc(h.id)}">${esc(h.name)} · ${esc(h.role)} · ${esc(h.lane)}</option>`).join('');
     box.innerHTML='<div class="import-empty"><strong>No hero names detected.</strong><p>Review the cropped portrait beside each slot, then choose the matching hero. Corrections for this exact screenshot are saved locally for the next upload.</p></div>'+groups.map(([key,label,count])=>`<fieldset class="manual-import-group"><legend>${label}</legend>${Array.from({length:count},(_,i)=>{const selected=learnedImport[`${key}:${i}`]||"";return `<label><span class="manual-slot-label"><img data-crop-side="${key}" data-crop-index="${i}" alt="${label} ${i+1} portrait">${label} ${i+1}</span><select data-manual-side="${key}" data-manual-index="${i}">${options.replace(`value="${selected}"`,`value="${selected}" selected`)}</select></label>`}).join('')}</fieldset>`).join('');
     renderManualCrops();
@@ -257,7 +264,7 @@ function renderScreenshotResults(){
 async function importScreenshot(file){
   if(!file||loadState!=="ready")return;
   const dialog=$("screenshotDialog"), preview=$("screenshotPreview"), status=$("screenshotStatus");
-  importedScreenshotHash=await screenshotHash(file);learnedImport=loadLearnedImport(importedScreenshotHash);importedImage=new Image();importedImage.onload=renderManualCrops;importedImage.src=URL.createObjectURL(file);preview.src=importedImage.src;screenshotMatches=[];renderScreenshotResults();dialog.showModal();status.textContent=Object.keys(learnedImport).length?"Previous corrections loaded. Review before applying.":"Reading visible text…";
+  importedScreenshotHash=await screenshotHash(file);learnedImport=loadLearnedImport(importedScreenshotHash);importedImage=new Image();importedImage.onload=()=>{detectedBanCount=inferBanCount();renderManualCrops();renderScreenshotResults();};importedImage.src=URL.createObjectURL(file);preview.src=importedImage.src;screenshotMatches=[];renderScreenshotResults();dialog.showModal();status.textContent=Object.keys(learnedImport).length?"Previous corrections loaded. Review before applying.":"Reading visible text…";
   try{
     const T=await loadScreenshotOCR(), result=await T.recognize(file,"eng",{logger:m=>{if(m.status&&m.progress)status.textContent=`Reading screenshot… ${Math.round(m.progress*100)}%`;}});
     screenshotMatches=matchHeroNames(result.data.text).map(hero=>({hero}));renderScreenshotResults();status.textContent=screenshotMatches.length?"Review the detected heroes before applying.":"No hero names were readable.";
