@@ -481,13 +481,14 @@ function renderAdvisor(){
     !allBanned().has(x.hero.id) && (x.hero.stats?.banRate!=null || x.hero.stats?.tier || x.reasons.some(r=>r.kind==="risk"))
   ):rank;
   const lane=step?.type==="pick"&&step.side==="allies"?draft.allyLanes[step.index]:null;
-  $("advisorContext").textContent=step?.type==="ban"? (step.side==="allies"?"Ban threats to your team":"Recording enemy bans · enemy perspective"):step?.type==="pick"?(step.side==="allies"?`Ally ${step.index+1} · ${lane}${step.index===draft.youIndex?" · your slot":""}`:"Recording enemy pick · possible opponent choices"):"Review both compositions";
-  $("recTitle").textContent=step?.type==="ban"?"Top priority bans":step?.type==="pick"?"Top picks for this slot":"Draft logged";
-  $("recHint").textContent=step?"Heuristic points (not %)":"Click a slot to edit";
+  $("advisorContext").textContent=step?.type==="ban"? (step.side==="allies"?"Ban threats to your team":"Recording enemy bans · enemy perspective"):step?.type==="pick"?(step.side==="allies"?`Ally ${step.index+1} · ${lane}${step.index===draft.youIndex?" · your slot":""}`:"Enemy pick preview · predict their strongest response"):"Review both compositions";
+  $("recTitle").textContent=step?.type==="ban"?"Top priority bans":step?.type==="pick"?(step.side==="allies"?"Top picks for your team":"Likely enemy picks / threats"):"Draft logged";
+  $("recHint").textContent=step?.type==="pick"&&step.side==="enemies"?"Prediction based on your logged heroes":"Heuristic points (not %)";
   $("recList").replaceChildren();
   recommendations.slice(0,3).forEach((item,i)=>{
     const h=item.hero,card=document.createElement("div");card.className="rec-card";
-    card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div><div class="rec-main"><div class="rec-title"><strong>${i+1}. ${esc(h.name)}</strong><span class="rec-meta">${esc(h.role)} · ${esc(h.laneList.join("/")||"Unknown lane")}</span></div><div class="rec-reasons">${reasonHTML(item.reasons)}</div></div><div class="rec-action"><span class="rec-score">${Math.round(item.score)} pts</span><button type="button">Log ${step.type}</button></div>`;
+    const actionLabel=step.type==="pick"&&step.side==="enemies"?"Log enemy pick":`Log ${step.type}`;
+    card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div><div class="rec-main"><div class="rec-title"><strong>${i+1}. ${esc(h.name)}</strong><span class="rec-meta">${esc(h.role)} · ${esc(h.laneList.join("/")||"Unknown lane")}</span></div><div class="rec-reasons">${reasonHTML(item.reasons)}</div></div><div class="rec-action"><span class="rec-score">${Math.round(item.score)} pts</span><button type="button">${actionLabel}</button></div>`;
     card.querySelector("button").onclick=()=>handleHeroClick(h);$("recList").append(card);
   });
   if(!recommendations.length)$("recList").innerHTML=`<p class="empty-state">${loadState==="loading"?"Loading heroes…":step?.type==="ban"?"No supported priority bans left. Browse the hero catalogue to log a ban.":step?"No eligible candidates with known lane fit. Browse the catalogue below.":"All slots logged."}</p>`;
