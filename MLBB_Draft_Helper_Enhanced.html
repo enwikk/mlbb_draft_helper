@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MLBB Draft Helper | Draft Desk</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
   <script src="js/script.js" defer></script>
 </head>
 <body>
@@ -55,7 +56,7 @@
         <div class="screenshot-preview-wrap"><img id="screenshotPreview" alt="Draft screenshot preview"></div>
         <div class="screenshot-results" id="screenshotResults"></div>
       </div>
-      <div class="screenshot-actions"><button id="applyScreenshotBtn" value="default" type="submit" disabled>Apply detected heroes</button></div>
+      <div class="screenshot-actions"><button id="analyzeScreenshotBtn" type="button">Analyze portraits offline</button><button id="applyScreenshotBtn" value="default" type="submit" disabled>Apply reviewed heroes</button></div>
     </form>
   </dialog>
   <section class="draft-arena" aria-label="Draft board">

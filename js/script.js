@@ -174,6 +174,9 @@ const heroAt=id=>HERO_BY_ID.get(id);
 let screenshotMatches = [];
 let importedImage = null;
 let importedScreenshotHash = "", learnedImport = {};
+let offlineVisionSession = null, offlineVisionLabels = null;
+const OFFLINE_MODEL_URL = "https://huggingface.co/sansaks/mlbb-hero-vision/resolve/main/hero_student_int8.onnx";
+const OFFLINE_LABELS_URL = "https://huggingface.co/sansaks/mlbb-hero-vision/resolve/main/hero_student_labels.json";
 const IMPORT_CROPS = {
   allyBans: Array.from({length:5},(_,i)=>({x:.045+i*.055,y:.005,w:.045,h:.09})),
   enemyBans: Array.from({length:5},(_,i)=>({x:.75+i*.055,y:.005,w:.045,h:.09})),
@@ -188,6 +191,28 @@ function renderManualCrops(){
     const sx=Math.round(spec.x*importedImage.naturalWidth),sy=Math.round(spec.y*importedImage.naturalHeight),sw=Math.round(spec.w*importedImage.naturalWidth),sh=Math.round(spec.h*importedImage.naturalHeight);
     canvas.width=Math.max(1,sw);canvas.height=Math.max(1,sh);ctx.clearRect(0,0,sw,sh);ctx.drawImage(importedImage,sx,sy,sw,sh,0,0,sw,sh);img.src=canvas.toDataURL("image/jpeg",.8);
   });
+}
+function tensorForCrop(spec){
+  const source=document.createElement("canvas"),ctx=source.getContext("2d"),pixels=new Float32Array(1*3*224*224);
+  source.width=224;source.height=224;const sx=Math.round(spec.x*importedImage.naturalWidth),sy=Math.round(spec.y*importedImage.naturalHeight),sw=Math.round(spec.w*importedImage.naturalWidth),sh=Math.round(spec.h*importedImage.naturalHeight);
+  ctx.drawImage(importedImage,sx,sy,sw,sh,0,0,224,224);const data=ctx.getImageData(0,0,224,224).data;
+  for(let i=0;i<224*224;i++){pixels[i]=(data[i*4]/255-.485)/.229;pixels[224*224+i]=(data[i*4+1]/255-.456)/.224;pixels[2*224*224+i]=(data[i*4+2]/255-.406)/.225;}
+  return new ort.Tensor("float32",pixels,[1,3,224,224]);
+}
+async function loadOfflineVision(){
+  if(offlineVisionSession)return;
+  if(!window.ort)throw new Error("Offline model runtime did not load");
+  offlineVisionSession=await ort.InferenceSession.create(OFFLINE_MODEL_URL,{executionProviders:["wasm"]});
+  offlineVisionLabels=await fetch(OFFLINE_LABELS_URL).then(r=>r.json());
+}
+async function analyzeOfflineScreenshot(){
+  const status=$("screenshotStatus"),button=$("analyzeScreenshotBtn");if(!importedImage?.naturalWidth)return;
+  button.disabled=true;status.textContent="Loading offline recognition model (first use is about 47 MB)…";
+  try{await loadOfflineVision();const selects=[...document.querySelectorAll("[data-manual-side]")];let done=0;
+    for(const select of selects){const spec=IMPORT_CROPS[select.dataset.manualSide]?.[Number(select.dataset.manualIndex)];if(!spec)continue;const result=await offlineVisionSession.run({pixel_values:tensorForCrop(spec)});const logits=result.logits.data;let best=0;for(let i=1;i<logits.length;i++)if(logits[i]>logits[best])best=i;const label=offlineVisionLabels[best];const hero=HEROES.find(h=>normName(h.name)===normName(label));if(hero&&label!=="EMPTY_OR_UNKNOWN")select.value=hero.id;done++;}
+    status.textContent=`Offline analysis completed for ${done} portrait slots. Review the selections before applying.`;
+  }catch(error){console.error(error);status.textContent=`Offline analysis failed: ${error.message}. Use the manual selections.`;}
+  button.disabled=false;
 }
 async function screenshotHash(file){
   try{const bytes=await file.arrayBuffer(),digest=await crypto.subtle.digest("SHA-256",bytes);return [...new Uint8Array(digest)].map(v=>v.toString(16).padStart(2,"0")).join("");}catch{return "";}
@@ -241,6 +266,7 @@ async function pasteScreenshotFromClipboard(){
 }
 $("importScreenshotBtn").onclick=()=>$("screenshotInput").click();
 $("pasteScreenshotBtn").onclick=async()=>{if(!(await pasteScreenshotFromClipboard()))showToast("No image found in the clipboard. Use Upload image instead.");};
+$("analyzeScreenshotBtn").onclick=analyzeOfflineScreenshot;
 $("screenshotInput").onchange=e=>{importScreenshot(e.target.files?.[0]);e.target.value="";};
 document.addEventListener("paste",e=>{
   const item=[...(e.clipboardData?.items||[])].find(entry=>entry.type.startsWith("image/"));
