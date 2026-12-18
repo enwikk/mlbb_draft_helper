@@ -86,6 +86,7 @@ async function fetchMlbbdexCatalogue() {
   return catalogue
 }
 
+/* Skin image manifest generation removed with the screenshot importer.
 async function fetchMlbbdexSkins(catalogue) {
   const skins = []
   const entries = Object.entries(catalogue).filter(([, h]) => h?.slug)
@@ -113,6 +114,7 @@ async function fetchMlbbdexSkins(catalogue) {
   }
   return skins
 }
+*/
 
 async function updateMeta() {
   console.log('Fetching hero rankings from mlbb-sdk...')
@@ -126,7 +128,6 @@ async function updateMeta() {
 
   // 2. Hero catalogue from MLBBDex
   const catalogue = await fetchMlbbdexCatalogue()
-  const skins = await fetchMlbbdexSkins(catalogue)
 
   if (!records.length && !Object.keys(catalogue).length) {
     throw new Error('No data from either Rone Arena or MLBBDex')
@@ -177,14 +178,7 @@ async function updateMeta() {
   }
 
   fs.writeFileSync('js/meta.json', JSON.stringify(meta, null, 2))
-  fs.writeFileSync('js/skin-index.json', JSON.stringify({
-    updated: meta.updated,
-    source: 'MLBBDex API; hero and skin text data sourced from Mobile Legends Wiki (CC BY-SA)',
-    attribution: 'Skin artwork © Moonton and respective collaboration rights holders; images are referenced, not bundled.',
-    skins
-  }, null, 2))
   console.log(`Saved meta.json for ${Object.keys(meta.heroes).length} heroes.`)
-  console.log(`Saved skin-index.json for ${skins.length} skins.`)
 }
 
 updateMeta().catch(err => {
