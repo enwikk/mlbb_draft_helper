@@ -298,6 +298,23 @@ h3 {
     padding:9px 10px 9px 12px;
     font-size:10px;
   }
+
+  .hero-mini[data-tooltip]::after,
+  .ban-slot[data-tooltip]::after {
+    left:0;
+    width:min(235px,calc(100vw - 24px));
+    transform:translate(0,7px) scale(.97);
+    transform-origin:bottom left;
+  }
+
+  .hero-mini[data-tooltip]:hover::after,
+  .hero-mini[data-tooltip]:focus-visible::after,
+  .hero-mini[data-tooltip].tooltip-open::after,
+  .ban-slot[data-tooltip]:hover::after,
+  .ban-slot[data-tooltip]:focus-visible::after,
+  .ban-slot[data-tooltip].tooltip-open::after {
+    transform:translate(0,0) scale(1);
+  }
 }
 
 .enemies-ban-wing .ban-slot {

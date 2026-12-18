@@ -606,7 +606,7 @@ function renderCatalogue(){
     card.disabled=!!reason||!step;
     card.title=heroTooltipText(h);
     card.innerHTML=`<div class="avatar-wrap">${avatarHtml(h)}</div>${reason?`<span class="unavailable-label">${esc(reason)}</span>`:""}<div class="mini-name">${esc(h.name)}</div><div class="mini-role">${esc(h.role)} · ${esc(h.laneList.join("/")||"?")}</div><div class="mini-badges">${rec?`<span class="mini-badge recommended">#${rec}</span>`:""}${patchBadge(h)}${alreadyBanned&&!reason?'<span class="mini-badge ban">Logged ban</span>':""}${h.stats?.tier?`<span class="mini-badge tier">${esc(h.stats.tier)}</span>`:""}${h.stats?.winRate!=null?`<span class="mini-badge">WR ${h.stats.winRate.toFixed(1)}%</span>`:""}${step?.type==="ban"&&h.stats?.banRate!=null?`<span class="mini-badge ban">BAN ${h.stats.banRate.toFixed(0)}%</span>`:""}</div>`;
-    card.querySelectorAll(".mini-badge").forEach(b=>{b.textContent=b.textContent.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)/,(_,label,value)=>`${label} ${formatRate(value)}%`);});
+    card.querySelectorAll(".mini-badge").forEach(b=>{b.textContent=b.textContent.replace(/(WR|BAN)\s+(\d+(?:\.\d+)?)%?/,(_,label,value)=>`${label} ${formatRate(value)}%`);});
     card.onclick=()=>handleHeroClick(h);$("grid").append(card);
   });
   if(!visible.length)$("grid").innerHTML='<p class="empty-state">'+(loadState==="loading"?"Loading heroes…":"No heroes match the current filters.")+"</p>";
