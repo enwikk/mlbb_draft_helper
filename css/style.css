@@ -1376,6 +1376,35 @@ footer {
   .hero-mini { min-height:126px; padding:5px; }
   .hero-mini .avatar-wrap { width:42px; height:42px; }
   .post-draft-summary { padding:10px; }
+  .hero-selection-section {
+    max-height:min(720px,calc(100dvh - 150px));
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    scrollbar-gutter:stable;
+  }
+  .hero-selection-header,
+  .pool-bar {
+    position:sticky;
+    z-index:4;
+    background:var(--panel);
+  }
+  .hero-selection-header { top:-10px; padding-top:10px; }
+  .pool-bar { top:48px; padding-top:5px; padding-bottom:6px; }
+  .draft-center .advisor-header {
+    position:sticky;
+    top:0;
+    z-index:5;
+    padding-top:6px;
+    padding-bottom:6px;
+    background:#101a29;
+  }
+  .draft-center { overflow:visible; }
+  .draft-center .advisor-tabs {
+    position:sticky;
+    top:55px;
+    z-index:5;
+    background:#101a29;
+  }
 }
 
 /* Screenshot importer styles removed. */
