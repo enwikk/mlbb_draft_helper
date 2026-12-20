@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:58:26.010Z",
+  "updated": "2026-12-20T08:15:43.459Z",
   "source": "Rone Arena (mlbb-sdk) + MLBBDex API",
   "scopeLabel": "Global Ranked",
   "scopeNote": "Global Mythic ranked data over the last 7 days; not Philippines-only data.",
@@ -8,9 +8,9 @@
   "days": 7,
   "heroes": {
     "Argus": {
-      "winRate": 57.8561,
-      "pickRate": 0.6244999999999999,
-      "banRate": 1.8295,
+      "winRate": 57.632600000000004,
+      "pickRate": 0.6323,
+      "banRate": 1.992,
       "role": null,
       "lane": null,
       "slug": "argus",
@@ -22,10 +22,18 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
+    "Marcel": {
+      "winRate": 56.848,
+      "pickRate": 0.16390000000000002,
+      "banRate": 16.4914,
+      "role": null,
+      "lane": null,
+      "slug": "marcel"
+    },
     "Masha": {
-      "winRate": 57.468300000000006,
-      "pickRate": 0.193,
-      "banRate": 7.0767,
+      "winRate": 56.766099999999994,
+      "pickRate": 0.20500000000000002,
+      "banRate": 7.9889,
       "role": null,
       "lane": null,
       "slug": "masha",
@@ -37,26 +45,18 @@
         "summary": "Reduced Masha's mobility and crowd control while improving her laning strength and wave clear."
       }
     },
-    "Marcel": {
-      "winRate": 56.9393,
-      "pickRate": 0.1535,
-      "banRate": 13.061800000000002,
-      "role": null,
-      "lane": null,
-      "slug": "marcel"
-    },
     "Lolita": {
-      "winRate": 56.3145,
-      "pickRate": 0.0688,
-      "banRate": 0.2584,
+      "winRate": 56.4464,
+      "pickRate": 0.0692,
+      "banRate": 0.2561,
       "role": null,
       "lane": null,
       "slug": "lolita"
     },
     "Sun": {
-      "winRate": 55.553200000000004,
-      "pickRate": 1.9057000000000002,
-      "banRate": 48.2379,
+      "winRate": 55.3422,
+      "pickRate": 1.8418,
+      "banRate": 47.194399999999995,
       "role": null,
       "lane": null,
       "slug": "sun",
@@ -69,9 +69,9 @@
       }
     },
     "Khufra": {
-      "winRate": 55.09739999999999,
-      "pickRate": 0.1666,
-      "banRate": 0.741,
+      "winRate": 55.09230000000001,
+      "pickRate": 0.2151,
+      "banRate": 1.2745,
       "role": null,
       "lane": null,
       "slug": "khufra",
@@ -84,73 +84,65 @@
       }
     },
     "Minotaur": {
-      "winRate": 55.062900000000006,
-      "pickRate": 0.5602,
-      "banRate": 9.9014,
+      "winRate": 54.797700000000006,
+      "pickRate": 0.6126,
+      "banRate": 10.3837,
       "role": null,
       "lane": null,
       "slug": "minotaur"
     },
     "Rafaela": {
-      "winRate": 54.8341,
-      "pickRate": 0.6477,
-      "banRate": 9.6628,
+      "winRate": 54.71470000000001,
+      "pickRate": 0.6695000000000001,
+      "banRate": 9.4345,
       "role": null,
       "lane": null,
       "slug": "rafaela"
     },
-    "Gloo": {
-      "winRate": 54.7293,
-      "pickRate": 0.5368999999999999,
-      "banRate": 41.5109,
-      "role": null,
-      "lane": null,
-      "slug": "gloo"
-    },
     "Hanabi": {
-      "winRate": 54.475300000000004,
-      "pickRate": 3.4042000000000003,
-      "banRate": 8.1944,
+      "winRate": 54.4448,
+      "pickRate": 3.2708,
+      "banRate": 7.8484,
       "role": null,
       "lane": null,
       "slug": "hanabi"
     },
+    "Gloo": {
+      "winRate": 54.4032,
+      "pickRate": 0.5349999999999999,
+      "banRate": 39.7264,
+      "role": null,
+      "lane": null,
+      "slug": "gloo"
+    },
     "Belerick": {
-      "winRate": 54.413500000000006,
-      "pickRate": 1.3727,
-      "banRate": 59.274300000000004,
+      "winRate": 54.062,
+      "pickRate": 1.3847999999999998,
+      "banRate": 58.186099999999996,
       "role": null,
       "lane": null,
       "slug": "belerick"
     },
-    "Carmilla": {
-      "winRate": 54.0208,
-      "pickRate": 0.8619999999999999,
-      "banRate": 8.4749,
-      "role": null,
-      "lane": null,
-      "slug": "carmilla"
-    },
     "Valir": {
-      "winRate": 54.0161,
-      "pickRate": 1.3715,
-      "banRate": 8.5748,
+      "winRate": 53.9406,
+      "pickRate": 1.3613,
+      "banRate": 8.4642,
       "role": null,
       "lane": null,
       "slug": "valir"
     },
     "Hilda": {
-      "winRate": 53.93599999999999,
-      "pickRate": 0.7293,
-      "banRate": 38.711600000000004,
+      "winRate": 53.9349,
+      "pickRate": 0.6998,
+      "banRate": 37.006499999999996,
       "role": null,
       "lane": null,
       "slug": "hilda"
     },
     "Edith": {
-      "winRate": 53.9151,
-      "pickRate": 0.2535,
-      "banRate": 0.1872,
+      "winRate": 53.8848,
+      "pickRate": 0.2532,
+      "banRate": 0.1864,
       "role": null,
       "lane": null,
       "slug": "edith",
@@ -163,25 +155,41 @@
       }
     },
     "Floryn": {
-      "winRate": 53.7875,
-      "pickRate": 0.6728,
-      "banRate": 17.6922,
+      "winRate": 53.701,
+      "pickRate": 0.7348,
+      "banRate": 18.7112,
       "role": null,
       "lane": null,
       "slug": "floryn"
     },
+    "Carmilla": {
+      "winRate": 53.63869999999999,
+      "pickRate": 0.8991000000000001,
+      "banRate": 10.041,
+      "role": null,
+      "lane": null,
+      "slug": "carmilla"
+    },
+    "Bruno": {
+      "winRate": 53.588,
+      "pickRate": 0.6129,
+      "banRate": 1.0682,
+      "role": null,
+      "lane": null,
+      "slug": "bruno"
+    },
     "Zhask": {
-      "winRate": 53.6102,
-      "pickRate": 0.43420000000000003,
-      "banRate": 0.8606,
+      "winRate": 53.540200000000006,
+      "pickRate": 0.42189999999999994,
+      "banRate": 0.8345,
       "role": null,
       "lane": null,
       "slug": "zhask"
     },
     "Aldous": {
-      "winRate": 53.483599999999996,
-      "pickRate": 0.7991,
-      "banRate": 1.543,
+      "winRate": 53.5112,
+      "pickRate": 0.779,
+      "banRate": 1.4826000000000001,
       "role": null,
       "lane": null,
       "slug": "aldous",
@@ -194,17 +202,17 @@
       }
     },
     "Estes": {
-      "winRate": 53.3725,
-      "pickRate": 0.5078,
-      "banRate": 69.7292,
+      "winRate": 53.2005,
+      "pickRate": 0.5185000000000001,
+      "banRate": 68.0177,
       "role": null,
       "lane": null,
       "slug": "estes"
     },
     "Minsitthar": {
-      "winRate": 53.3463,
-      "pickRate": 0.5994,
-      "banRate": 3.859,
+      "winRate": 53.15299999999999,
+      "pickRate": 0.5952,
+      "banRate": 3.7516000000000003,
       "role": null,
       "lane": null,
       "slug": "minsitthar",
@@ -216,33 +224,18 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Obsidia": {
-      "winRate": 53.333299999999994,
-      "pickRate": 1.5282,
-      "banRate": 47.9202,
-      "role": null,
-      "lane": null,
-      "slug": "obsidia",
-      "patch": {
-        "hero": "Obsidia",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "Obsidia is a late-game Marksman, but her early-game performance was slightly above expectations."
-      }
-    },
     "Irithel": {
-      "winRate": 53.2951,
-      "pickRate": 0.3868,
-      "banRate": 0.5602,
+      "winRate": 53.0802,
+      "pickRate": 0.38639999999999997,
+      "banRate": 0.5399,
       "role": null,
       "lane": null,
       "slug": "irithel"
     },
     "Silvanna": {
-      "winRate": 53.02869999999999,
-      "pickRate": 1.5586,
-      "banRate": 5.9044,
+      "winRate": 52.985899999999994,
+      "pickRate": 1.4994,
+      "banRate": 5.663,
       "role": null,
       "lane": null,
       "slug": "silvanna",
@@ -255,105 +248,112 @@
       }
     },
     "Popol and Kupa": {
-      "winRate": 52.97389999999999,
-      "pickRate": 0.40930000000000005,
-      "banRate": 0.7555000000000001,
+      "winRate": 52.955,
+      "pickRate": 0.4043,
+      "banRate": 0.726,
       "role": null,
       "lane": null,
       "slug": "popol-and-kupa"
     },
-    "Cyclops": {
-      "winRate": 52.7523,
-      "pickRate": 0.8951,
-      "banRate": 1.1601,
+    "Obsidia": {
+      "winRate": 52.846199999999996,
+      "pickRate": 1.5336,
+      "banRate": 46.8707,
       "role": null,
       "lane": null,
-      "slug": "cyclops"
+      "slug": "obsidia",
+      "patch": {
+        "hero": "Obsidia",
+        "type": "nerf",
+        "impact": -3,
+        "patch": "2.2.38",
+        "summary": "Obsidia is a late-game Marksman, but her early-game performance was slightly above expectations."
+      }
+    },
+    "Diggie": {
+      "winRate": 52.6942,
+      "pickRate": 0.16670000000000001,
+      "banRate": 4.3475,
+      "role": null,
+      "lane": null,
+      "slug": "diggie"
+    },
+    "Aulus": {
+      "winRate": 52.6749,
+      "pickRate": 0.3052,
+      "banRate": 3.044,
+      "role": null,
+      "lane": null,
+      "slug": "aulus"
     },
     "Gord": {
-      "winRate": 52.7321,
-      "pickRate": 0.7337,
-      "banRate": 1.1249,
+      "winRate": 52.6721,
+      "pickRate": 0.7166,
+      "banRate": 1.091,
       "role": null,
       "lane": null,
       "slug": "gord"
     },
-    "Khaleed": {
-      "winRate": 52.727999999999994,
-      "pickRate": 0.0973,
-      "banRate": 0.1431,
+    "Cyclops": {
+      "winRate": 52.61749999999999,
+      "pickRate": 0.8681,
+      "banRate": 1.1103,
       "role": null,
       "lane": null,
-      "slug": "khaleed"
+      "slug": "cyclops"
     },
     "Atlas": {
-      "winRate": 52.7177,
-      "pickRate": 0.5198,
-      "banRate": 6.5175,
+      "winRate": 52.5755,
+      "pickRate": 0.5322,
+      "banRate": 6.4973,
       "role": null,
       "lane": null,
       "slug": "atlas"
     },
     "Ling": {
-      "winRate": 52.6812,
-      "pickRate": 0.45120000000000005,
-      "banRate": 0.7031,
+      "winRate": 52.4575,
+      "pickRate": 0.4675,
+      "banRate": 0.7012,
       "role": null,
       "lane": null,
       "slug": "ling"
     },
-    "Bruno": {
-      "winRate": 52.6479,
-      "pickRate": 0.4991,
-      "banRate": 0.5660000000000001,
-      "role": null,
-      "lane": null,
-      "slug": "bruno"
-    },
-    "Aulus": {
-      "winRate": 52.452799999999996,
-      "pickRate": 0.2803,
-      "banRate": 2.9685,
-      "role": null,
-      "lane": null,
-      "slug": "aulus"
-    },
     "Bane": {
-      "winRate": 52.2694,
-      "pickRate": 0.4411,
-      "banRate": 0.6118,
+      "winRate": 52.2643,
+      "pickRate": 0.4331,
+      "banRate": 0.5968,
       "role": null,
       "lane": null,
       "slug": "bane"
     },
+    "Khaleed": {
+      "winRate": 52.244800000000005,
+      "pickRate": 0.098,
+      "banRate": 0.1384,
+      "role": null,
+      "lane": null,
+      "slug": "khaleed"
+    },
     "Natalia": {
-      "winRate": 52.1362,
-      "pickRate": 0.43920000000000003,
-      "banRate": 4.8071,
+      "winRate": 52.221700000000006,
+      "pickRate": 0.4299,
+      "banRate": 4.6414,
       "role": null,
       "lane": null,
       "slug": "natalia"
     },
-    "Diggie": {
-      "winRate": 51.9944,
-      "pickRate": 0.14400000000000002,
-      "banRate": 2.6572,
+    "Lunox": {
+      "winRate": 51.830299999999994,
+      "pickRate": 0.3681,
+      "banRate": 1.9611,
       "role": null,
       "lane": null,
-      "slug": "diggie"
-    },
-    "Zetian": {
-      "winRate": 51.9891,
-      "pickRate": 1.2026000000000001,
-      "banRate": 7.449400000000001,
-      "role": null,
-      "lane": null,
-      "slug": "zetian"
+      "slug": "lunox"
     },
     "Barats": {
-      "winRate": 51.936899999999994,
-      "pickRate": 0.3986,
-      "banRate": 1.3891,
+      "winRate": 51.7191,
+      "pickRate": 0.402,
+      "banRate": 1.3448,
       "role": null,
       "lane": null,
       "slug": "barats",
@@ -365,25 +365,10 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Terizla": {
-      "winRate": 51.7725,
-      "pickRate": 0.3251,
-      "banRate": 0.3253,
-      "role": null,
-      "lane": null,
-      "slug": "terizla",
-      "patch": {
-        "hero": "Terizla",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      }
-    },
     "Benedetta": {
-      "winRate": 51.7633,
-      "pickRate": 0.3263,
-      "banRate": 0.6653,
+      "winRate": 51.6455,
+      "pickRate": 0.3449,
+      "banRate": 0.6672,
       "role": null,
       "lane": null,
       "slug": "benedetta",
@@ -395,42 +380,49 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Lunox": {
-      "winRate": 51.5754,
-      "pickRate": 0.3099,
-      "banRate": 1.8870999999999998,
+    "Zetian": {
+      "winRate": 51.6345,
+      "pickRate": 1.1998,
+      "banRate": 7.1472999999999995,
       "role": null,
       "lane": null,
-      "slug": "lunox"
+      "slug": "zetian"
     },
-    "Akai": {
-      "winRate": 51.4709,
-      "pickRate": 0.34459999999999996,
-      "banRate": 1.601,
+    "Terizla": {
+      "winRate": 51.556400000000004,
+      "pickRate": 0.321,
+      "banRate": 0.312,
       "role": null,
       "lane": null,
-      "slug": "akai"
+      "slug": "terizla",
+      "patch": {
+        "hero": "Terizla",
+        "type": "buff",
+        "impact": 3,
+        "patch": "2.2.38",
+        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+      }
     },
     "Johnson": {
-      "winRate": 51.446400000000004,
-      "pickRate": 1.0736,
-      "banRate": 3.8476999999999997,
+      "winRate": 51.482499999999995,
+      "pickRate": 1.0413999999999999,
+      "banRate": 3.7765,
       "role": null,
       "lane": null,
       "slug": "johnson"
     },
-    "Kagura": {
-      "winRate": 51.1911,
-      "pickRate": 0.46699999999999997,
-      "banRate": 1.4087,
+    "Akai": {
+      "winRate": 51.373400000000004,
+      "pickRate": 0.3366,
+      "banRate": 1.5350000000000001,
       "role": null,
       "lane": null,
-      "slug": "kagura"
+      "slug": "akai"
     },
     "Uranus": {
-      "winRate": 51.184,
-      "pickRate": 0.2683,
-      "banRate": 0.5721999999999999,
+      "winRate": 51.300900000000006,
+      "pickRate": 0.2797,
+      "banRate": 0.5672,
       "role": null,
       "lane": null,
       "slug": "uranus",
@@ -442,34 +434,50 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Eudora": {
-      "winRate": 51.166599999999995,
-      "pickRate": 1.7832000000000001,
-      "banRate": 48.1454,
+    "Kagura": {
+      "winRate": 51.275099999999995,
+      "pickRate": 0.5067,
+      "banRate": 1.425,
       "role": null,
       "lane": null,
-      "slug": "eudora"
-    },
-    "Vale": {
-      "winRate": 51.06699999999999,
-      "pickRate": 0.7159000000000001,
-      "banRate": 0.3852,
-      "role": null,
-      "lane": null,
-      "slug": "vale"
+      "slug": "kagura"
     },
     "Saber": {
-      "winRate": 50.982499999999995,
-      "pickRate": 1.2981,
-      "banRate": 49.0124,
+      "winRate": 51.131499999999996,
+      "pickRate": 1.2858,
+      "banRate": 47.3511,
       "role": null,
       "lane": null,
       "slug": "saber"
     },
+    "Eudora": {
+      "winRate": 51.1255,
+      "pickRate": 1.7422,
+      "banRate": 46.1865,
+      "role": null,
+      "lane": null,
+      "slug": "eudora"
+    },
+    "Yve": {
+      "winRate": 51.1212,
+      "pickRate": 0.030699999999999998,
+      "banRate": 0.0589,
+      "role": null,
+      "lane": null,
+      "slug": "yve"
+    },
+    "Vale": {
+      "winRate": 51.017100000000006,
+      "pickRate": 0.6909000000000001,
+      "banRate": 0.3683,
+      "role": null,
+      "lane": null,
+      "slug": "vale"
+    },
     "X.Borg": {
-      "winRate": 50.936899999999994,
-      "pickRate": 0.5705,
-      "banRate": 3.833,
+      "winRate": 50.8843,
+      "pickRate": 0.5598,
+      "banRate": 3.7157999999999998,
       "role": null,
       "lane": null,
       "slug": "x-borg",
@@ -481,126 +489,10 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Hylos": {
-      "winRate": 50.909499999999994,
-      "pickRate": 0.2922,
-      "banRate": 0.4169,
-      "role": null,
-      "lane": null,
-      "slug": "hylos"
-    },
-    "Guinevere": {
-      "winRate": 50.74999999999999,
-      "pickRate": 0.7375999999999999,
-      "banRate": 2.8379000000000003,
-      "role": null,
-      "lane": null,
-      "slug": "guinevere",
-      "patch": {
-        "hero": "Guinevere",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      }
-    },
-    "Dori": {
-      "winRate": 50.7115,
-      "pickRate": 0.0176,
-      "banRate": 0.4963,
-      "role": null,
-      "lane": null,
-      "slug": "dori"
-    },
-    "Yve": {
-      "winRate": 50.6864,
-      "pickRate": 0.0241,
-      "banRate": 0.06130000000000001,
-      "role": null,
-      "lane": null,
-      "slug": "yve"
-    },
-    "Natan": {
-      "winRate": 50.47580000000001,
-      "pickRate": 0.2319,
-      "banRate": 0.2091,
-      "role": null,
-      "lane": null,
-      "slug": "natan",
-      "patch": {
-        "hero": "Natan",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "Slightly improved Natan's combat performance in situations without minion waves."
-      }
-    },
-    "Angela": {
-      "winRate": 50.3285,
-      "pickRate": 1.503,
-      "banRate": 19.4157,
-      "role": null,
-      "lane": null,
-      "slug": "angela",
-      "patch": {
-        "hero": "Angela",
-        "type": "adjustment",
-        "impact": 0,
-        "patch": "2.2.38",
-        "summary": "We've improved the minimap display when Angela attaches to an ally with her Ultimate."
-      }
-    },
-    "Badang": {
-      "winRate": 50.327299999999994,
-      "pickRate": 1.1983000000000001,
-      "banRate": 2.4795000000000003,
-      "role": null,
-      "lane": null,
-      "slug": "badang"
-    },
-    "Hanzo": {
-      "winRate": 50.320699999999995,
-      "pickRate": 0.3558,
-      "banRate": 6.343,
-      "role": null,
-      "lane": null,
-      "slug": "hanzo"
-    },
-    "Layla": {
-      "winRate": 50.3142,
-      "pickRate": 2.1704,
-      "banRate": 2.8848,
-      "role": null,
-      "lane": null,
-      "slug": "layla"
-    },
-    "Yin": {
-      "winRate": 50.2585,
-      "pickRate": 0.8579,
-      "banRate": 3.3452,
-      "role": null,
-      "lane": null,
-      "slug": "yin"
-    },
-    "Lukas": {
-      "winRate": 50.1065,
-      "pickRate": 0.40220000000000006,
-      "banRate": 7.714899999999999,
-      "role": null,
-      "lane": null,
-      "slug": "lukas",
-      "patch": {
-        "hero": "Lukas",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "As part of the Exp Lane hero adjustments, we've instead increased Lukas's early-game damage because his laning was relatively weak."
-      }
-    },
     "Kalea": {
-      "winRate": 50.08669999999999,
-      "pickRate": 0.439,
-      "banRate": 2.1689,
+      "winRate": 50.8776,
+      "pickRate": 0.47400000000000003,
+      "banRate": 4.0395,
       "role": null,
       "lane": null,
       "slug": "kalea",
@@ -612,42 +504,49 @@
         "summary": "Kalea was a little too strong, so we've reduced her early-game combat power."
       }
     },
-    "Miya": {
-      "winRate": 49.9899,
-      "pickRate": 2.7699000000000003,
-      "banRate": 6.2386,
+    "Guinevere": {
+      "winRate": 50.844699999999996,
+      "pickRate": 0.7915,
+      "banRate": 2.9926999999999997,
       "role": null,
       "lane": null,
-      "slug": "miya"
+      "slug": "guinevere",
+      "patch": {
+        "hero": "Guinevere",
+        "type": "buff",
+        "impact": 3,
+        "patch": "2.2.38",
+        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+      }
     },
-    "Julian": {
-      "winRate": 49.9358,
-      "pickRate": 0.8499,
-      "banRate": 1.5471000000000001,
+    "Hylos": {
+      "winRate": 50.8304,
+      "pickRate": 0.2856,
+      "banRate": 0.4018,
       "role": null,
       "lane": null,
-      "slug": "julian"
+      "slug": "hylos"
     },
-    "Odette": {
-      "winRate": 49.918099999999995,
-      "pickRate": 0.6486999999999999,
-      "banRate": 0.4333,
+    "Layla": {
+      "winRate": 50.31529999999999,
+      "pickRate": 2.0842,
+      "banRate": 2.7754999999999996,
       "role": null,
       "lane": null,
-      "slug": "odette"
+      "slug": "layla"
     },
-    "Hirara": {
-      "winRate": 49.9108,
-      "pickRate": 0.4445,
-      "banRate": 46.7601,
+    "Yin": {
+      "winRate": 50.2688,
+      "pickRate": 0.8465,
+      "banRate": 3.2552,
       "role": null,
       "lane": null,
-      "slug": "hirara"
+      "slug": "yin"
     },
     "Fredrinn": {
-      "winRate": 49.9023,
-      "pickRate": 0.3792,
-      "banRate": 2.715,
+      "winRate": 50.2653,
+      "pickRate": 0.4091,
+      "banRate": 2.7351,
       "role": null,
       "lane": null,
       "slug": "fredrinn",
@@ -659,104 +558,49 @@
         "summary": "Role: Fighter / Tank >> Tank / Fighter [Angela] (~) We've improved the minimap display when Angela attaches to an ally with her Ultimate."
       }
     },
-    "Lylia": {
-      "winRate": 49.896499999999996,
-      "pickRate": 0.4792,
-      "banRate": 0.8836,
+    "Badang": {
+      "winRate": 50.219800000000006,
+      "pickRate": 1.1868999999999998,
+      "banRate": 2.6206,
       "role": null,
       "lane": null,
-      "slug": "lylia"
+      "slug": "badang"
     },
-    "Brody": {
-      "winRate": 49.8183,
-      "pickRate": 0.5308,
-      "banRate": 1.8346,
+    "Lukas": {
+      "winRate": 50.219,
+      "pickRate": 0.4496,
+      "banRate": 8.7127,
       "role": null,
       "lane": null,
-      "slug": "brody"
-    },
-    "Ixia": {
-      "winRate": 49.8162,
-      "pickRate": 0.9435000000000001,
-      "banRate": 1.9627999999999999,
-      "role": null,
-      "lane": null,
-      "slug": "ixia",
+      "slug": "lukas",
       "patch": {
-        "hero": "Ixia",
+        "hero": "Lukas",
         "type": "buff",
         "impact": 3,
         "patch": "2.2.38",
-        "summary": "[Skill 2] (↑) Cooldown: 11-9s >> 9-7s Hero Skill Description Improvements (Full Mode)"
-      }
-    },
-    "Karina": {
-      "winRate": 49.7993,
-      "pickRate": 1.1906999999999999,
-      "banRate": 12.2644,
-      "role": null,
-      "lane": null,
-      "slug": "karina"
-    },
-    "Vexana": {
-      "winRate": 49.7085,
-      "pickRate": 1.7205000000000001,
-      "banRate": 1.9719,
-      "role": null,
-      "lane": null,
-      "slug": "vexana"
-    },
-    "Cici": {
-      "winRate": 49.703599999999994,
-      "pickRate": 0.5256000000000001,
-      "banRate": 2.3573,
-      "role": null,
-      "lane": null,
-      "slug": "cici",
-      "patch": {
-        "hero": "Cici",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+        "summary": "As part of the Exp Lane hero adjustments, we've instead increased Lukas's early-game damage because his laning was relatively weak."
       }
     },
     "Xavier": {
-      "winRate": 49.6614,
-      "pickRate": 1.1181999999999999,
-      "banRate": 1.2897,
+      "winRate": 50.1469,
+      "pickRate": 1.2362,
+      "banRate": 1.5216,
       "role": null,
       "lane": null,
       "slug": "xavier"
     },
-    "Cecilion": {
-      "winRate": 49.6601,
-      "pickRate": 0.5783,
-      "banRate": 0.2815,
+    "Hanzo": {
+      "winRate": 50.1128,
+      "pickRate": 0.35209999999999997,
+      "banRate": 6.088,
       "role": null,
       "lane": null,
-      "slug": "cecilion"
-    },
-    "Roger": {
-      "winRate": 49.6439,
-      "pickRate": 0.2582,
-      "banRate": 0.15410000000000001,
-      "role": null,
-      "lane": null,
-      "slug": "roger"
-    },
-    "Kadita": {
-      "winRate": 49.6075,
-      "pickRate": 0.6898,
-      "banRate": 4.2889,
-      "role": null,
-      "lane": null,
-      "slug": "kadita"
+      "slug": "hanzo"
     },
     "Freya": {
-      "winRate": 49.600899999999996,
-      "pickRate": 1.0337,
-      "banRate": 13.9855,
+      "winRate": 50.060300000000005,
+      "pickRate": 1.0572,
+      "banRate": 15.6617,
       "role": null,
       "lane": null,
       "slug": "freya",
@@ -768,10 +612,143 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
+    "Odette": {
+      "winRate": 50.045899999999996,
+      "pickRate": 0.6415,
+      "banRate": 0.4275,
+      "role": null,
+      "lane": null,
+      "slug": "odette"
+    },
+    "Natan": {
+      "winRate": 50.0452,
+      "pickRate": 0.2672,
+      "banRate": 0.2345,
+      "role": null,
+      "lane": null,
+      "slug": "natan",
+      "patch": {
+        "hero": "Natan",
+        "type": "buff",
+        "impact": 3,
+        "patch": "2.2.38",
+        "summary": "Slightly improved Natan's combat performance in situations without minion waves."
+      }
+    },
+    "Zhuxin": {
+      "winRate": 50.0128,
+      "pickRate": 0.10690000000000001,
+      "banRate": 0.39690000000000003,
+      "role": null,
+      "lane": null,
+      "slug": "zhuxin"
+    },
+    "Ixia": {
+      "winRate": 49.9314,
+      "pickRate": 0.9445,
+      "banRate": 1.9545,
+      "role": null,
+      "lane": null,
+      "slug": "ixia",
+      "patch": {
+        "hero": "Ixia",
+        "type": "buff",
+        "impact": 3,
+        "patch": "2.2.38",
+        "summary": "[Skill 2] (↑) Cooldown: 11-9s >> 9-7s Hero Skill Description Improvements (Full Mode)"
+      }
+    },
+    "Angela": {
+      "winRate": 49.9307,
+      "pickRate": 1.5419,
+      "banRate": 19.267699999999998,
+      "role": null,
+      "lane": null,
+      "slug": "angela",
+      "patch": {
+        "hero": "Angela",
+        "type": "adjustment",
+        "impact": 0,
+        "patch": "2.2.38",
+        "summary": "We've improved the minimap display when Angela attaches to an ally with her Ultimate."
+      }
+    },
+    "Miya": {
+      "winRate": 49.9273,
+      "pickRate": 2.669,
+      "banRate": 5.9723,
+      "role": null,
+      "lane": null,
+      "slug": "miya"
+    },
+    "Chip": {
+      "winRate": 49.878099999999996,
+      "pickRate": 0.0357,
+      "banRate": 0.3336,
+      "role": null,
+      "lane": null,
+      "slug": "chip"
+    },
+    "Julian": {
+      "winRate": 49.8558,
+      "pickRate": 0.8184,
+      "banRate": 1.4874,
+      "role": null,
+      "lane": null,
+      "slug": "julian"
+    },
+    "Kadita": {
+      "winRate": 49.770199999999996,
+      "pickRate": 0.7022999999999999,
+      "banRate": 4.1626,
+      "role": null,
+      "lane": null,
+      "slug": "kadita"
+    },
+    "Brody": {
+      "winRate": 49.7324,
+      "pickRate": 0.5445,
+      "banRate": 1.7588,
+      "role": null,
+      "lane": null,
+      "slug": "brody"
+    },
+    "Hirara": {
+      "winRate": 49.731500000000004,
+      "pickRate": 0.47930000000000006,
+      "banRate": 47.9431,
+      "role": null,
+      "lane": null,
+      "slug": "hirara"
+    },
+    "Dori": {
+      "winRate": 49.6601,
+      "pickRate": 0.0937,
+      "banRate": 2.7913,
+      "role": null,
+      "lane": null,
+      "slug": "dori"
+    },
+    "Vexana": {
+      "winRate": 49.656099999999995,
+      "pickRate": 1.6584,
+      "banRate": 1.8967,
+      "role": null,
+      "lane": null,
+      "slug": "vexana"
+    },
+    "Karina": {
+      "winRate": 49.6498,
+      "pickRate": 1.1601,
+      "banRate": 11.9215,
+      "role": null,
+      "lane": null,
+      "slug": "karina"
+    },
     "Alice": {
-      "winRate": 49.5755,
-      "pickRate": 0.5799000000000001,
-      "banRate": 23.6352,
+      "winRate": 49.6221,
+      "pickRate": 0.6078,
+      "banRate": 22.8364,
       "role": null,
       "lane": null,
       "slug": "alice",
@@ -783,119 +760,65 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Thamuz": {
-      "winRate": 49.5433,
-      "pickRate": 1.095,
-      "banRate": 3.299,
+    "Lylia": {
+      "winRate": 49.5927,
+      "pickRate": 0.4769,
+      "banRate": 0.8465,
       "role": null,
       "lane": null,
-      "slug": "thamuz",
-      "patch": {
-        "hero": "Thamuz",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      }
+      "slug": "lylia"
     },
     "Aamon": {
-      "winRate": 49.525000000000006,
-      "pickRate": 1.0424,
-      "banRate": 7.1377,
+      "winRate": 49.5842,
+      "pickRate": 1.012,
+      "banRate": 6.8790000000000004,
       "role": null,
       "lane": null,
       "slug": "aamon"
     },
     "Alucard": {
-      "winRate": 49.4763,
-      "pickRate": 0.5218,
-      "banRate": 0.47419999999999995,
+      "winRate": 49.557,
+      "pickRate": 0.5115999999999999,
+      "banRate": 0.4535,
       "role": null,
       "lane": null,
       "slug": "alucard"
     },
-    "Aurora": {
-      "winRate": 49.4682,
-      "pickRate": 0.8267,
-      "banRate": 0.7779999999999999,
+    "Cici": {
+      "winRate": 49.5553,
+      "pickRate": 0.5192,
+      "banRate": 2.2617000000000003,
       "role": null,
       "lane": null,
-      "slug": "aurora"
-    },
-    "Chang'e": {
-      "winRate": 49.446400000000004,
-      "pickRate": 0.7905000000000001,
-      "banRate": 0.5974,
-      "role": null,
-      "lane": null,
-      "slug": "chang-e"
-    },
-    "Leomord": {
-      "winRate": 49.406099999999995,
-      "pickRate": 0.1636,
-      "banRate": 1.2633999999999999,
-      "role": null,
-      "lane": null,
-      "slug": "leomord"
-    },
-    "Suyou": {
-      "winRate": 49.2885,
-      "pickRate": 1.2905,
-      "banRate": 3.3269,
-      "role": null,
-      "lane": null,
-      "slug": "suyou"
-    },
-    "Kaja": {
-      "winRate": 49.1624,
-      "pickRate": 0.3169,
-      "banRate": 6.0906,
-      "role": null,
-      "lane": null,
-      "slug": "kaja"
-    },
-    "Ruby": {
-      "winRate": 49.0988,
-      "pickRate": 0.2578,
-      "banRate": 0.8437,
-      "role": null,
-      "lane": null,
-      "slug": "ruby",
+      "slug": "cici",
       "patch": {
-        "hero": "Ruby",
-        "type": "buff",
-        "impact": 3,
+        "hero": "Cici",
+        "type": "nerf",
+        "impact": -3,
         "patch": "2.2.38",
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Novaria": {
-      "winRate": 48.9768,
-      "pickRate": 1.3537000000000001,
-      "banRate": 8.145299999999999,
+    "Roger": {
+      "winRate": 49.5396,
+      "pickRate": 0.2514,
+      "banRate": 0.15,
       "role": null,
       "lane": null,
-      "slug": "novaria"
+      "slug": "roger"
     },
-    "Sora": {
-      "winRate": 48.9686,
-      "pickRate": 0.48900000000000005,
-      "banRate": 8.7532,
+    "Cecilion": {
+      "winRate": 49.4908,
+      "pickRate": 0.5801,
+      "banRate": 0.2727,
       "role": null,
       "lane": null,
-      "slug": "sora",
-      "patch": {
-        "hero": "Sora",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      }
+      "slug": "cecilion"
     },
     "Melissa": {
-      "winRate": 48.897200000000005,
-      "pickRate": 0.392,
-      "banRate": 1.3119,
+      "winRate": 49.4869,
+      "pickRate": 0.40449999999999997,
+      "banRate": 1.2903,
       "role": null,
       "lane": null,
       "slug": "melissa",
@@ -907,18 +830,95 @@
         "summary": "Melissa's laning performance still had room for improvement."
       }
     },
-    "Karrie": {
-      "winRate": 48.859399999999994,
-      "pickRate": 0.5752,
-      "banRate": 1.4243999999999999,
+    "Chang'e": {
+      "winRate": 49.4671,
+      "pickRate": 0.7611,
+      "banRate": 0.5740999999999999,
       "role": null,
       "lane": null,
-      "slug": "karrie"
+      "slug": "chang-e"
+    },
+    "Thamuz": {
+      "winRate": 49.434,
+      "pickRate": 1.0599,
+      "banRate": 3.1682,
+      "role": null,
+      "lane": null,
+      "slug": "thamuz",
+      "patch": {
+        "hero": "Thamuz",
+        "type": "buff",
+        "impact": 3,
+        "patch": "2.2.38",
+        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+      }
+    },
+    "Suyou": {
+      "winRate": 49.3866,
+      "pickRate": 1.3261,
+      "banRate": 3.3411000000000004,
+      "role": null,
+      "lane": null,
+      "slug": "suyou"
+    },
+    "Aurora": {
+      "winRate": 49.3758,
+      "pickRate": 0.8054,
+      "banRate": 0.7492000000000001,
+      "role": null,
+      "lane": null,
+      "slug": "aurora"
+    },
+    "Leomord": {
+      "winRate": 49.2911,
+      "pickRate": 0.1712,
+      "banRate": 1.213,
+      "role": null,
+      "lane": null,
+      "slug": "leomord"
+    },
+    "Beatrix": {
+      "winRate": 49.0583,
+      "pickRate": 0.5237999999999999,
+      "banRate": 0.823,
+      "role": null,
+      "lane": null,
+      "slug": "beatrix"
+    },
+    "Sora": {
+      "winRate": 49.0272,
+      "pickRate": 0.5307000000000001,
+      "banRate": 8.5293,
+      "role": null,
+      "lane": null,
+      "slug": "sora",
+      "patch": {
+        "hero": "Sora",
+        "type": "buff",
+        "impact": 3,
+        "patch": "2.2.38",
+        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+      }
+    },
+    "Ruby": {
+      "winRate": 49.0226,
+      "pickRate": 0.2797,
+      "banRate": 0.8281999999999999,
+      "role": null,
+      "lane": null,
+      "slug": "ruby",
+      "patch": {
+        "hero": "Ruby",
+        "type": "buff",
+        "impact": 3,
+        "patch": "2.2.38",
+        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+      }
     },
     "Paquito": {
-      "winRate": 48.84,
-      "pickRate": 0.9029,
-      "banRate": 9.5039,
+      "winRate": 48.9823,
+      "pickRate": 0.914,
+      "banRate": 9.2383,
       "role": null,
       "lane": null,
       "slug": "paquito",
@@ -930,88 +930,42 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Chip": {
-      "winRate": 48.8351,
-      "pickRate": 0.030400000000000003,
-      "banRate": 0.2735,
+    "Novaria": {
+      "winRate": 48.9351,
+      "pickRate": 1.3195999999999999,
+      "banRate": 7.785400000000001,
       "role": null,
       "lane": null,
-      "slug": "chip"
-    },
-    "Alpha": {
-      "winRate": 48.7613,
-      "pickRate": 1.6611,
-      "banRate": 1.2271,
-      "role": null,
-      "lane": null,
-      "slug": "alpha"
-    },
-    "Jawhead": {
-      "winRate": 48.754799999999996,
-      "pickRate": 0.5295,
-      "banRate": 0.8937999999999999,
-      "role": null,
-      "lane": null,
-      "slug": "jawhead",
-      "patch": {
-        "hero": "Jawhead",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      }
-    },
-    "Beatrix": {
-      "winRate": 48.753600000000006,
-      "pickRate": 0.48310000000000003,
-      "banRate": 0.6569,
-      "role": null,
-      "lane": null,
-      "slug": "beatrix"
-    },
-    "Nolan": {
-      "winRate": 48.7524,
-      "pickRate": 1.4437,
-      "banRate": 29.360000000000003,
-      "role": null,
-      "lane": null,
-      "slug": "nolan",
-      "patch": {
-        "hero": "Nolan",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "Slightly reduced his early-to-mid-game damage output."
-      }
-    },
-    "Faramis": {
-      "winRate": 48.702,
-      "pickRate": 0.0462,
-      "banRate": 0.3117,
-      "role": null,
-      "lane": null,
-      "slug": "faramis"
+      "slug": "novaria"
     },
     "Selena": {
-      "winRate": 48.6883,
-      "pickRate": 1.0041,
-      "banRate": 4.4139,
+      "winRate": 48.876799999999996,
+      "pickRate": 1.0158,
+      "banRate": 4.2782,
       "role": null,
       "lane": null,
       "slug": "selena"
     },
-    "Helcurt": {
-      "winRate": 48.687799999999996,
-      "pickRate": 0.9521,
-      "banRate": 9.227,
+    "Kaja": {
+      "winRate": 48.8215,
+      "pickRate": 0.3418,
+      "banRate": 6.8698999999999995,
       "role": null,
       "lane": null,
-      "slug": "helcurt"
+      "slug": "kaja"
+    },
+    "Alpha": {
+      "winRate": 48.8013,
+      "pickRate": 1.5982,
+      "banRate": 1.1836,
+      "role": null,
+      "lane": null,
+      "slug": "alpha"
     },
     "Lapu-Lapu": {
-      "winRate": 48.67,
-      "pickRate": 0.2919,
-      "banRate": 0.6276,
+      "winRate": 48.7742,
+      "pickRate": 0.32130000000000003,
+      "banRate": 0.6196,
       "role": null,
       "lane": null,
       "slug": "lapu-lapu",
@@ -1023,56 +977,64 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Zhuxin": {
-      "winRate": 48.6686,
-      "pickRate": 0.0728,
-      "banRate": 0.3326,
+    "Helcurt": {
+      "winRate": 48.7521,
+      "pickRate": 0.9206000000000001,
+      "banRate": 8.8683,
       "role": null,
       "lane": null,
-      "slug": "zhuxin"
+      "slug": "helcurt"
     },
-    "Clint": {
-      "winRate": 48.621700000000004,
-      "pickRate": 0.5567,
-      "banRate": 1.0405,
+    "Jawhead": {
+      "winRate": 48.721399999999996,
+      "pickRate": 0.5176000000000001,
+      "banRate": 0.8614,
       "role": null,
       "lane": null,
-      "slug": "clint"
-    },
-    "Esmeralda": {
-      "winRate": 48.3684,
-      "pickRate": 0.6930999999999999,
-      "banRate": 3.8330999999999995,
-      "role": null,
-      "lane": null,
-      "slug": "esmeralda",
+      "slug": "jawhead",
       "patch": {
-        "hero": "Esmeralda",
+        "hero": "Jawhead",
         "type": "buff",
         "impact": 3,
         "patch": "2.2.38",
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Dyrroth": {
-      "winRate": 48.3157,
-      "pickRate": 1.8987,
-      "banRate": 2.4107,
+    "Karrie": {
+      "winRate": 48.707,
+      "pickRate": 0.5657,
+      "banRate": 1.3894,
       "role": null,
       "lane": null,
-      "slug": "dyrroth",
+      "slug": "karrie"
+    },
+    "Clint": {
+      "winRate": 48.6825,
+      "pickRate": 0.5804,
+      "banRate": 1.0172,
+      "role": null,
+      "lane": null,
+      "slug": "clint"
+    },
+    "Nolan": {
+      "winRate": 48.6593,
+      "pickRate": 1.4298,
+      "banRate": 29.124299999999998,
+      "role": null,
+      "lane": null,
+      "slug": "nolan",
       "patch": {
-        "hero": "Dyrroth",
-        "type": "adjustment",
-        "impact": 0,
+        "hero": "Nolan",
+        "type": "nerf",
+        "impact": -3,
         "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+        "summary": "Slightly reduced his early-to-mid-game damage output."
       }
     },
     "Phoveus": {
-      "winRate": 48.1699,
-      "pickRate": 0.2268,
-      "banRate": 2.3774,
+      "winRate": 48.4268,
+      "pickRate": 0.2402,
+      "banRate": 2.3343,
       "role": null,
       "lane": null,
       "slug": "phoveus",
@@ -1084,18 +1046,64 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Claude": {
-      "winRate": 48.1391,
-      "pickRate": 0.573,
-      "banRate": 0.3959,
+    "Dyrroth": {
+      "winRate": 48.3237,
+      "pickRate": 1.8375,
+      "banRate": 2.3295,
       "role": null,
       "lane": null,
-      "slug": "claude"
+      "slug": "dyrroth",
+      "patch": {
+        "hero": "Dyrroth",
+        "type": "adjustment",
+        "impact": 0,
+        "patch": "2.2.38",
+        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+      }
+    },
+    "Faramis": {
+      "winRate": 48.3007,
+      "pickRate": 0.049600000000000005,
+      "banRate": 0.3005,
+      "role": null,
+      "lane": null,
+      "slug": "faramis"
+    },
+    "Yi Sun-shin": {
+      "winRate": 48.2778,
+      "pickRate": 0.7727,
+      "banRate": 2.4781,
+      "role": null,
+      "lane": null,
+      "slug": "yi-sun-shin"
+    },
+    "Esmeralda": {
+      "winRate": 48.240300000000005,
+      "pickRate": 0.7040000000000001,
+      "banRate": 3.7327,
+      "role": null,
+      "lane": null,
+      "slug": "esmeralda",
+      "patch": {
+        "hero": "Esmeralda",
+        "type": "buff",
+        "impact": 3,
+        "patch": "2.2.38",
+        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
+      }
+    },
+    "Gusion": {
+      "winRate": 48.1657,
+      "pickRate": 1.4001,
+      "banRate": 4.75,
+      "role": null,
+      "lane": null,
+      "slug": "gusion"
     },
     "Yu Zhong": {
-      "winRate": 48.1303,
-      "pickRate": 0.5353,
-      "banRate": 1.4915,
+      "winRate": 48.1628,
+      "pickRate": 0.5694,
+      "banRate": 1.4888000000000001,
       "role": null,
       "lane": null,
       "slug": "yu-zhong",
@@ -1107,90 +1115,82 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Yi Sun-shin": {
-      "winRate": 48.1299,
-      "pickRate": 0.7303,
-      "banRate": 2.4967,
+    "Joy": {
+      "winRate": 48.0751,
+      "pickRate": 0.15510000000000002,
+      "banRate": 0.5741999999999999,
       "role": null,
       "lane": null,
-      "slug": "yi-sun-shin"
+      "slug": "joy"
     },
-    "Gusion": {
-      "winRate": 48.0959,
-      "pickRate": 1.43,
-      "banRate": 4.9167000000000005,
+    "Claude": {
+      "winRate": 48.0356,
+      "pickRate": 0.5708000000000001,
+      "banRate": 0.38370000000000004,
       "role": null,
       "lane": null,
-      "slug": "gusion"
+      "slug": "claude"
     },
     "Nana": {
-      "winRate": 47.998000000000005,
-      "pickRate": 2.1644,
-      "banRate": 6.1343000000000005,
+      "winRate": 47.957300000000004,
+      "pickRate": 2.0791,
+      "banRate": 5.8876,
       "role": null,
       "lane": null,
       "slug": "nana"
     },
+    "Moskov": {
+      "winRate": 47.876200000000004,
+      "pickRate": 0.7056,
+      "banRate": 0.3865,
+      "role": null,
+      "lane": null,
+      "slug": "moskov"
+    },
     "Harley": {
-      "winRate": 47.875499999999995,
-      "pickRate": 1.0857999999999999,
-      "banRate": 5.5958,
+      "winRate": 47.8489,
+      "pickRate": 1.0519,
+      "banRate": 5.3896,
       "role": null,
       "lane": null,
       "slug": "harley"
     },
     "Lesley": {
-      "winRate": 47.7733,
-      "pickRate": 2.2309,
-      "banRate": 19.8684,
+      "winRate": 47.7558,
+      "pickRate": 2.1834,
+      "banRate": 19.230900000000002,
       "role": null,
       "lane": null,
       "slug": "lesley"
     },
     "Grock": {
-      "winRate": 47.7713,
-      "pickRate": 0.4052,
-      "banRate": 1.1932,
+      "winRate": 47.6963,
+      "pickRate": 0.3964,
+      "banRate": 1.1473,
       "role": null,
       "lane": null,
       "slug": "grock"
     },
-    "Moskov": {
-      "winRate": 47.705,
-      "pickRate": 0.6969000000000001,
-      "banRate": 0.39890000000000003,
-      "role": null,
-      "lane": null,
-      "slug": "moskov"
-    },
     "Balmond": {
-      "winRate": 47.670899999999996,
-      "pickRate": 0.8628,
-      "banRate": 0.6142,
+      "winRate": 47.6413,
+      "pickRate": 0.8314999999999999,
+      "banRate": 0.5935,
       "role": null,
       "lane": null,
       "slug": "balmond"
     },
     "Hayabusa": {
-      "winRate": 47.4318,
-      "pickRate": 0.7443,
-      "banRate": 2.3927,
+      "winRate": 47.4107,
+      "pickRate": 0.7251,
+      "banRate": 2.3144,
       "role": null,
       "lane": null,
       "slug": "hayabusa"
     },
-    "Martis": {
-      "winRate": 47.216,
-      "pickRate": 0.6125,
-      "banRate": 0.6658,
-      "role": null,
-      "lane": null,
-      "slug": "martis"
-    },
     "Zilong": {
-      "winRate": 47.185300000000005,
-      "pickRate": 1.1351,
-      "banRate": 0.7806,
+      "winRate": 47.1725,
+      "pickRate": 1.1016,
+      "banRate": 0.7612,
       "role": null,
       "lane": null,
       "slug": "zilong",
@@ -1202,34 +1202,58 @@
         "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
       }
     },
-    "Joy": {
-      "winRate": 47.159800000000004,
-      "pickRate": 0.1312,
-      "banRate": 0.5113000000000001,
+    "Martis": {
+      "winRate": 47.1501,
+      "pickRate": 0.6015,
+      "banRate": 0.6413,
       "role": null,
       "lane": null,
-      "slug": "joy"
+      "slug": "martis"
     },
     "Pharsa": {
-      "winRate": 47.0534,
-      "pickRate": 0.3417,
-      "banRate": 0.2952,
+      "winRate": 47.058,
+      "pickRate": 0.3353,
+      "banRate": 0.2852,
       "role": null,
       "lane": null,
       "slug": "pharsa"
     },
     "Luo Yi": {
-      "winRate": 46.9497,
-      "pickRate": 0.14859999999999998,
-      "banRate": 0.1211,
+      "winRate": 47.0485,
+      "pickRate": 0.1459,
+      "banRate": 0.11670000000000001,
       "role": null,
       "lane": null,
       "slug": "luo-yi"
     },
+    "Baxia": {
+      "winRate": 47.002,
+      "pickRate": 0.0473,
+      "banRate": 0.1203,
+      "role": null,
+      "lane": null,
+      "slug": "baxia"
+    },
+    "Kimmy": {
+      "winRate": 46.9579,
+      "pickRate": 0.6743,
+      "banRate": 0.8453,
+      "role": null,
+      "lane": null,
+      "slug": "kimmy"
+    },
+    "Harith": {
+      "winRate": 46.935,
+      "pickRate": 0.1116,
+      "banRate": 0.0838,
+      "role": null,
+      "lane": null,
+      "slug": "harith"
+    },
     "Wanwan": {
-      "winRate": 46.9463,
-      "pickRate": 0.1262,
-      "banRate": 0.2721,
+      "winRate": 46.902300000000004,
+      "pickRate": 0.1333,
+      "banRate": 0.2866,
       "role": null,
       "lane": null,
       "slug": "wanwan",
@@ -1241,26 +1265,10 @@
         "summary": "Increased Wanwan's damage in the mid-to-late game."
       }
     },
-    "Kimmy": {
-      "winRate": 46.9272,
-      "pickRate": 0.6709999999999999,
-      "banRate": 0.8671,
-      "role": null,
-      "lane": null,
-      "slug": "kimmy"
-    },
-    "Baxia": {
-      "winRate": 46.9018,
-      "pickRate": 0.0442,
-      "banRate": 0.1213,
-      "role": null,
-      "lane": null,
-      "slug": "baxia"
-    },
     "Arlott": {
-      "winRate": 46.214499999999994,
-      "pickRate": 0.41729999999999995,
-      "banRate": 0.9825,
+      "winRate": 46.6409,
+      "pickRate": 0.44,
+      "banRate": 0.9811000000000001,
       "role": null,
       "lane": null,
       "slug": "arlott",
@@ -1273,41 +1281,33 @@
       }
     },
     "Mathilda": {
-      "winRate": 45.8082,
-      "pickRate": 0.1382,
-      "banRate": 0.5388999999999999,
+      "winRate": 46.1009,
+      "pickRate": 0.15510000000000002,
+      "banRate": 0.6446999999999999,
       "role": null,
       "lane": null,
       "slug": "mathilda"
     },
-    "Harith": {
-      "winRate": 45.7872,
-      "pickRate": 0.09870000000000001,
-      "banRate": 0.0814,
-      "role": null,
-      "lane": null,
-      "slug": "harith"
-    },
     "Gatotkaca": {
-      "winRate": 45.501000000000005,
-      "pickRate": 0.7889999999999999,
-      "banRate": 0.5744,
+      "winRate": 45.5461,
+      "pickRate": 0.7616,
+      "banRate": 0.5509,
       "role": null,
       "lane": null,
       "slug": "gatotkaca"
     },
     "Tigreal": {
-      "winRate": 45.3664,
-      "pickRate": 2.442,
-      "banRate": 13.916,
+      "winRate": 45.3342,
+      "pickRate": 2.3470999999999997,
+      "banRate": 13.3114,
       "role": null,
       "lane": null,
       "slug": "tigreal"
     },
     "Chou": {
-      "winRate": 44.7015,
-      "pickRate": 1.2071,
-      "banRate": 4.4847,
+      "winRate": 44.7054,
+      "pickRate": 1.1833,
+      "banRate": 4.2193000000000005,
       "role": null,
       "lane": null,
       "slug": "chou",
@@ -1320,17 +1320,17 @@
       }
     },
     "Franco": {
-      "winRate": 43.9974,
-      "pickRate": 1.5332000000000001,
-      "banRate": 5.5755,
+      "winRate": 43.9151,
+      "pickRate": 1.4784,
+      "banRate": 5.3631,
       "role": null,
       "lane": null,
       "slug": "franco"
     },
     "Lancelot": {
-      "winRate": 43.2537,
-      "pickRate": 0.4743,
-      "banRate": 0.7294,
+      "winRate": 43.4686,
+      "pickRate": 0.49779999999999996,
+      "banRate": 0.8604,
       "role": null,
       "lane": null,
       "slug": "lancelot",
@@ -1343,25 +1343,25 @@
       }
     },
     "Valentina": {
-      "winRate": 42.0109,
-      "pickRate": 0.059000000000000004,
-      "banRate": 0.0974,
+      "winRate": 43.4057,
+      "pickRate": 0.0765,
+      "banRate": 0.10529999999999999,
       "role": null,
       "lane": null,
       "slug": "valentina"
     },
     "Fanny": {
-      "winRate": 41.7762,
-      "pickRate": 0.6,
-      "banRate": 2.6404,
+      "winRate": 42.4269,
+      "pickRate": 0.6163,
+      "banRate": 2.7927,
       "role": null,
       "lane": null,
       "slug": "fanny"
     },
     "Granger": {
-      "winRate": 41.2041,
-      "pickRate": 1.3623,
-      "banRate": 3.6003,
+      "winRate": 41.8686,
+      "pickRate": 1.4121,
+      "banRate": 3.8895,
       "role": null,
       "lane": null,
       "slug": "granger"
