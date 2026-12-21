@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:15:46.097Z",
+  "updated": "2026-12-21T08:59:37.261Z",
   "source": "Rone Arena Philippines professional league statistics",
   "scopeLabel": "Philippines Pro",
   "scopeNote": "PH professional-league season data; not Philippine ranked-server data.",
@@ -36,13 +36,6 @@
       "picks": 25,
       "bans": 24,
       "wins": 10,
-      "patch": {
-        "hero": "Alice",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "alice"
@@ -164,13 +157,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Zilong",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "zilong"
@@ -237,13 +223,6 @@
       "picks": 24,
       "bans": 148,
       "wins": 18,
-      "patch": {
-        "hero": "Freya",
-        "type": "adjustment",
-        "impact": 0,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "freya"
@@ -288,13 +267,6 @@
       "picks": 15,
       "bans": 9,
       "wins": 6,
-      "patch": {
-        "hero": "Chou",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "chou"
@@ -306,13 +278,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Sun",
-        "type": "adjustment",
-        "impact": 0,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "sun"
@@ -335,13 +300,6 @@
       "picks": 12,
       "bans": 11,
       "wins": 7,
-      "patch": {
-        "hero": "Ruby",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "ruby"
@@ -430,13 +388,6 @@
       "picks": 3,
       "bans": 0,
       "wins": 2,
-      "patch": {
-        "hero": "Lapu-Lapu",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "lapu-lapu"
@@ -525,13 +476,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Argus",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "argus"
@@ -554,13 +498,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Lancelot",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "Reduced the hero's mobility skill cooldowns and increased mid-game damage output."
-      },
       "role": null,
       "lane": null,
       "slug": "lancelot"
@@ -638,13 +575,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Jawhead",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "jawhead"
@@ -656,13 +586,6 @@
       "picks": 10,
       "bans": 10,
       "wins": 4,
-      "patch": {
-        "hero": "Angela",
-        "type": "adjustment",
-        "impact": 0,
-        "patch": "2.2.38",
-        "summary": "We've improved the minimap display when Angela attaches to an ally with her Ultimate."
-      },
       "role": null,
       "lane": null,
       "slug": "angela"
@@ -707,13 +630,6 @@
       "picks": 42,
       "bans": 72,
       "wins": 21,
-      "patch": {
-        "hero": "Uranus",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "uranus"
@@ -769,13 +685,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Aldous",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "aldous"
@@ -864,13 +773,6 @@
       "picks": 1,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Thamuz",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "thamuz"
@@ -893,13 +795,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Minsitthar",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "minsitthar"
@@ -944,13 +839,6 @@
       "picks": 4,
       "bans": 1,
       "wins": 3,
-      "patch": {
-        "hero": "Khufra",
-        "type": "adjustment",
-        "impact": 0,
-        "patch": "2.2.38",
-        "summary": "Changed the enhanced Basic Attack to be consumed immediately upon use instead of after dealing damage."
-      },
       "role": null,
       "lane": null,
       "slug": "khufra"
@@ -973,13 +861,6 @@
       "picks": 1,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Guinevere",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "guinevere"
@@ -991,13 +872,6 @@
       "picks": 28,
       "bans": 56,
       "wins": 11,
-      "patch": {
-        "hero": "Esmeralda",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "esmeralda"
@@ -1009,13 +883,6 @@
       "picks": 0,
       "bans": 1,
       "wins": 0,
-      "patch": {
-        "hero": "Terizla",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "terizla"
@@ -1027,13 +894,6 @@
       "picks": 0,
       "bans": 1,
       "wins": 0,
-      "patch": {
-        "hero": "X.Borg",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "x-borg"
@@ -1056,13 +916,6 @@
       "picks": 6,
       "bans": 9,
       "wins": 3,
-      "patch": {
-        "hero": "Dyrroth",
-        "type": "adjustment",
-        "impact": 0,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "dyrroth"
@@ -1096,13 +949,6 @@
       "picks": 13,
       "bans": 74,
       "wins": 9,
-      "patch": {
-        "hero": "Masha",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "Reduced Masha's mobility and crowd control while improving her laning strength and wave clear."
-      },
       "role": null,
       "lane": null,
       "slug": "masha"
@@ -1114,13 +960,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Wanwan",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "Increased Wanwan's damage in the mid-to-late game."
-      },
       "role": null,
       "lane": null,
       "slug": "wanwan"
@@ -1132,13 +971,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Silvanna",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "silvanna"
@@ -1194,13 +1026,6 @@
       "picks": 3,
       "bans": 2,
       "wins": 2,
-      "patch": {
-        "hero": "Yu Zhong",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "yu-zhong"
@@ -1223,13 +1048,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Benedetta",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "benedetta"
@@ -1252,13 +1070,6 @@
       "picks": 54,
       "bans": 62,
       "wins": 31,
-      "patch": {
-        "hero": "Barats",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "barats"
@@ -1303,13 +1114,6 @@
       "picks": 71,
       "bans": 81,
       "wins": 42,
-      "patch": {
-        "hero": "Paquito",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "paquito"
@@ -1343,13 +1147,6 @@
       "picks": 10,
       "bans": 3,
       "wins": 3,
-      "patch": {
-        "hero": "Phoveus",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "phoveus"
@@ -1361,13 +1158,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Natan",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "Slightly improved Natan's combat performance in situations without minion waves."
-      },
       "role": null,
       "lane": null,
       "slug": "natan"
@@ -1445,13 +1235,6 @@
       "picks": 1,
       "bans": 0,
       "wins": 1,
-      "patch": {
-        "hero": "Edith",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "edith"
@@ -1474,13 +1257,6 @@
       "picks": 23,
       "bans": 52,
       "wins": 10,
-      "patch": {
-        "hero": "Melissa",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "Melissa's laning performance still had room for improvement."
-      },
       "role": null,
       "lane": null,
       "slug": "melissa"
@@ -1514,13 +1290,6 @@
       "picks": 1,
       "bans": 1,
       "wins": 0,
-      "patch": {
-        "hero": "Fredrinn",
-        "type": "adjustment",
-        "impact": 0,
-        "patch": "2.2.38",
-        "summary": "Role: Fighter / Tank >> Tank / Fighter [Angela] (~) We've improved the minimap display when Angela attaches to an ally with her Ultimate."
-      },
       "role": null,
       "lane": null,
       "slug": "fredrinn"
@@ -1543,13 +1312,6 @@
       "picks": 5,
       "bans": 5,
       "wins": 3,
-      "patch": {
-        "hero": "Arlott",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "arlott"
@@ -1561,13 +1323,6 @@
       "picks": 0,
       "bans": 0,
       "wins": 0,
-      "patch": {
-        "hero": "Ixia",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "[Skill 2] (↑) Cooldown: 11-9s >> 9-7s Hero Skill Description Improvements (Full Mode)"
-      },
       "role": null,
       "lane": null,
       "slug": "ixia"
@@ -1590,13 +1345,6 @@
       "picks": 63,
       "bans": 36,
       "wins": 36,
-      "patch": {
-        "hero": "Nolan",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "Slightly reduced his early-to-mid-game damage output."
-      },
       "role": null,
       "lane": null,
       "slug": "nolan"
@@ -1608,13 +1356,6 @@
       "picks": 32,
       "bans": 15,
       "wins": 13,
-      "patch": {
-        "hero": "Cici",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "cici"
@@ -1659,13 +1400,6 @@
       "picks": 11,
       "bans": 10,
       "wins": 5,
-      "patch": {
-        "hero": "Lukas",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "As part of the Exp Lane hero adjustments, we've instead increased Lukas's early-game damage because his laning was relatively weak."
-      },
       "role": null,
       "lane": null,
       "slug": "lukas"
@@ -1677,13 +1411,6 @@
       "picks": 29,
       "bans": 21,
       "wins": 11,
-      "patch": {
-        "hero": "Kalea",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "Kalea was a little too strong, so we've reduced her early-game combat power."
-      },
       "role": null,
       "lane": null,
       "slug": "kalea"
@@ -1706,13 +1433,6 @@
       "picks": 37,
       "bans": 25,
       "wins": 19,
-      "patch": {
-        "hero": "Obsidia",
-        "type": "nerf",
-        "impact": -3,
-        "patch": "2.2.38",
-        "summary": "Obsidia is a late-game Marksman, but her early-game performance was slightly above expectations."
-      },
       "role": null,
       "lane": null,
       "slug": "obsidia"
@@ -1724,13 +1444,6 @@
       "picks": 7,
       "bans": 4,
       "wins": 3,
-      "patch": {
-        "hero": "Sora",
-        "type": "buff",
-        "impact": 3,
-        "patch": "2.2.38",
-        "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-      },
       "role": null,
       "lane": null,
       "slug": "sora"
@@ -1763,1186 +1476,5 @@
       "slug": "dori"
     }
   },
-  "patches": [
-    {
-      "version": "2.2.38",
-      "title": "2.2.38 PATCH NOTES",
-      "date": "2026-12-16T08:00:00.000Z",
-      "source": "https://arena.fastapicloud.dev/api/news/3774759",
-      "heroes": [
-        {
-          "hero": "Aldous",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Alice",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Angela",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.38",
-          "summary": "We've improved the minimap display when Angela attaches to an ally with her Ultimate."
-        },
-        {
-          "hero": "Argus",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Arlott",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Barats",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Benedetta",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Chou",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Cici",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Dyrroth",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Edith",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Esmeralda",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Fredrinn",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.38",
-          "summary": "Role: Fighter / Tank >> Tank / Fighter [Angela] (~) We've improved the minimap display when Angela attaches to an ally with her Ultimate."
-        },
-        {
-          "hero": "Freya",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Guinevere",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Ixia",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "[Skill 2] (↑) Cooldown: 11-9s >> 9-7s Hero Skill Description Improvements (Full Mode)"
-        },
-        {
-          "hero": "Jawhead",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Kalea",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.38",
-          "summary": "Kalea was a little too strong, so we've reduced her early-game combat power."
-        },
-        {
-          "hero": "Khufra",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.38",
-          "summary": "Changed the enhanced Basic Attack to be consumed immediately upon use instead of after dealing damage."
-        },
-        {
-          "hero": "Lancelot",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "Reduced the hero's mobility skill cooldowns and increased mid-game damage output."
-        },
-        {
-          "hero": "Lapu-Lapu",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Lukas",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "As part of the Exp Lane hero adjustments, we've instead increased Lukas's early-game damage because his laning was relatively weak."
-        },
-        {
-          "hero": "Masha",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.38",
-          "summary": "Reduced Masha's mobility and crowd control while improving her laning strength and wave clear."
-        },
-        {
-          "hero": "Melissa",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "Melissa's laning performance still had room for improvement."
-        },
-        {
-          "hero": "Minsitthar",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Natan",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "Slightly improved Natan's combat performance in situations without minion waves."
-        },
-        {
-          "hero": "Nolan",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.38",
-          "summary": "Slightly reduced his early-to-mid-game damage output."
-        },
-        {
-          "hero": "Obsidia",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.38",
-          "summary": "Obsidia is a late-game Marksman, but her early-game performance was slightly above expectations."
-        },
-        {
-          "hero": "Paquito",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Phoveus",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Ruby",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Silvanna",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Sora",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Sun",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Terizla",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Thamuz",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Uranus",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Wanwan",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "Increased Wanwan's damage in the mid-to-late game."
-        },
-        {
-          "hero": "X.Borg",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Yu Zhong",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        },
-        {
-          "hero": "Zilong",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.38",
-          "summary": "We've increased the benefits of raising skill levels as part of the Exp Lane hero adjustments."
-        }
-      ]
-    },
-    {
-      "version": "2.2.16",
-      "title": "2.2.16 PATCH NOTES",
-      "date": "2026-09-16T08:00:00.000Z",
-      "source": "https://arena.fastapicloud.dev/api/news/3503357",
-      "heroes": [
-        {
-          "hero": "Aldous",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Exp Lane heroes need to serve as a primary force in early-game skirmishes."
-        },
-        {
-          "hero": "Alpha",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Alpha's early-game laning was relatively weak, so we've adjusted his Passive to scale with Total Physical Attack, improving his early- to mid-game performance."
-        },
-        {
-          "hero": "Argus",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Based on your feedback, we've decided to make another round of balance adjustments and gameplay improvements to Argus."
-        },
-        {
-          "hero": "Aulus",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Aulus takes too long to ramp up, struggles to finish off enemies, and lacks survivability in extended fights."
-        },
-        {
-          "hero": "Barats",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Sora] (↓): DMG Taken +6% >> +12% [Hanabi] (↓): DMG Taken +18% >> +20% [Martis] (↓): (New) DMG Taken +6%"
-        },
-        {
-          "hero": "Beatrix",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Aldous] (↓): DMG Taken -16% >> -12% [Minotaur] (↓): DMG Taken +4% >> +8% [Miya] (↓): (New) DMG Taken +4%"
-        },
-        {
-          "hero": "Chip",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Granger] (↑): DMG -4% >> -2%, DMG Taken -8% >> -10% [X.Borg] (↑): (New) DMG Taken -4% [Pharsa] (↑): DMG -6% >> -2%"
-        },
-        {
-          "hero": "Cici",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Slightly increased the hero's early-to-mid-game damage against high-HP units, the speed of killing the EXP Crab in the early game, and sustainability in team fights."
-        },
-        {
-          "hero": "Dyrroth",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Barats] (↓): DMG Taken +2% >> +10% [Sora] (↓): DMG Taken +6% >> +12% [Hanabi] (↓): DMG Taken +18% >> +20%"
-        },
-        {
-          "hero": "Edith",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Slightly increased Edith's initiative and flexibility."
-        },
-        {
-          "hero": "Esmeralda",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Grock] (↓): DMG Taken -20% >> -16% [Karrie] (↓): (New) DMG -4% [Chip] (↑): DMG +4% >> +6%"
-        },
-        {
-          "hero": "Franco",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Bug Fixes] Fixed an issue that caused abnormal camera behavior for enemies hit when Yin cast or recast his Ultimate."
-        },
-        {
-          "hero": "Granger",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[X.Borg] (↑): (New) DMG Taken -4% [Pharsa] (↑): DMG -6% >> -2% [Kaja] (↑): DMG +10% >> +12%, DMG Taken -10% >> -12%"
-        },
-        {
-          "hero": "Grock",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Karrie] (↓): (New) DMG -4% [Chip] (↑): DMG +4% >> +6% [Granger] (↑): DMG -4% >> -2%, DMG Taken -8% >> -10%"
-        },
-        {
-          "hero": "Guinevere",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Beatrix] (↓): (New) DMG -6% [Aldous] (↓): DMG Taken -16% >> -12% [Minotaur] (↓): DMG Taken +4% >> +8%"
-        },
-        {
-          "hero": "Hanabi",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "Hanabi dealt excessive damage to a single target through consecutive Petal Blade bounces in small-scale team fights."
-        },
-        {
-          "hero": "Harley",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Uranus] (↑): DMG Taken +20% >> +10% [Kalea] (↑): DMG +14% >> +18%, DMG Taken -8% >> -12% [Hirara] (↑): DMG Taken -6% >> -14%"
-        },
-        {
-          "hero": "Hirara",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Valentina] (↑): (New) DMG Taken -10% [Zhuxin] (↑): DMG +10% >> +16%, DMG Taken -12% >> -16% [Franco] (↑): Greatly reduced skill cooldowns."
-        },
-        {
-          "hero": "Hylos",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.16",
-          "summary": "Hylos's previous passive effects were underwhelming, so we've adjusted them to make his growth attributes more consistent."
-        },
-        {
-          "hero": "Irithel",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Esmeralda] (↓): (New) DMG -4% [Grock] (↓): DMG Taken -20% >> -16% [Karrie] (↓): (New) DMG -4%"
-        },
-        {
-          "hero": "Joy",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Nolan] (↑): DMG Taken -16% >> -20% [Harley] (↑): DMG Taken -6% >> -14% [Uranus] (↑): DMG Taken +20% >> +10%"
-        },
-        {
-          "hero": "Kadita",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.16",
-          "summary": "Increased Kadita's Movement Speed when roaming to the side lane in the early-to-mid game."
-        },
-        {
-          "hero": "Kagura",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Improved the feel of controlling the Seimei Umbrella when Kagura repositions in battle."
-        },
-        {
-          "hero": "Kaja",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Slightly increased Kaja's HP Regen."
-        },
-        {
-          "hero": "Kalea",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Kalea's damage and survivability as a Fighter-Support have both fallen short this patch, making her one of the weakest supports right now."
-        },
-        {
-          "hero": "Karina",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "We aim to increase Karina's Skill 1 usage frequency and improve the effectiveness of her Enhanced Basic Attack."
-        },
-        {
-          "hero": "Karrie",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Chip] (↑): DMG +4% >> +6% [Granger] (↑): DMG -4% >> -2%, DMG Taken -8% >> -10% [X.Borg] (↑): (New) DMG Taken -4%"
-        },
-        {
-          "hero": "Lukas",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "Lukas was slightly weak in the Exp Lane but too strong as a jungler."
-        },
-        {
-          "hero": "Marcel",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.16",
-          "summary": "Improved Marcel's skill synergy with other heroes, allowing him to work better with a wider range of heroes."
-        },
-        {
-          "hero": "Martis",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Guinevere] (↓): DMG Taken -20% >> -14% [Beatrix] (↓): (New) DMG -6% [Aldous] (↓): DMG Taken -16% >> -12%"
-        },
-        {
-          "hero": "Melissa",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "Melissa's Skill 1 provided too much Attack Speed for too long, while Muddles summoned by Skill 2 dealt excessive Basic Attack damage."
-        },
-        {
-          "hero": "Minotaur",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Miya] (↓): (New) DMG Taken +4% [Marcel] (↓): (New) DMG Taken +4% [Edith] (↓): DMG Taken +2% >> +4%"
-        },
-        {
-          "hero": "Miya",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "Miya's team fight damage and farming speed in the current patch exceeded expectations."
-        },
-        {
-          "hero": "Nolan",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Harley] (↑): DMG Taken -6% >> -14% [Uranus] (↑): DMG Taken +20% >> +10% [Kalea] (↑): DMG +14% >> +18%, DMG Taken -8% >> -12%"
-        },
-        {
-          "hero": "Odette",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.16",
-          "summary": "To make Odette feel more like a graceful dancer, she can now move freely at a slightly reduced speed while casting her Ultimate."
-        },
-        {
-          "hero": "Paquito",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "To prevent Paquito from snowballing too quickly and zoning enemies out of lane, we've slightly reduced his early-to-mid-game burst damage."
-        },
-        {
-          "hero": "Pharsa",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Kaja] (↑): DMG +10% >> +12%, DMG Taken -10% >> -12% [Joy] (↑): DMG +8% >> +10%, DMG Taken -8% >> -12% [Nolan] (↑): DMG Taken -16% >> -20%"
-        },
-        {
-          "hero": "Sora",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "[Hanabi] (↓): DMG Taken +18% >> +20% [Martis] (↓): (New) DMG Taken +6% [Guinevere] (↓): DMG Taken -20% >> -14%"
-        },
-        {
-          "hero": "Sun",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.2.16",
-          "summary": "We've noticed that roaming Sun takes too many resources away from his teammates, negatively affecting their experience."
-        },
-        {
-          "hero": "Tigreal",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Skill 2] (↑) Cooldown: 16-13s >> 13-10s Map Changes Update"
-        },
-        {
-          "hero": "Uranus",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Kalea] (↑): DMG +14% >> +18%, DMG Taken -8% >> -12% [Hirara] (↑): DMG Taken -6% >> -14% [Valentina] (↑): (New) DMG Taken -10%"
-        },
-        {
-          "hero": "Valentina",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Zhuxin] (↑): DMG +10% >> +16%, DMG Taken -12% >> -16% [Franco] (↑): Greatly reduced skill cooldowns."
-        },
-        {
-          "hero": "X.Borg",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Pharsa] (↑): DMG -6% >> -2% [Kaja] (↑): DMG +10% >> +12%, DMG Taken -10% >> -12% [Joy] (↑): DMG +8% >> +10%, DMG Taken -8% >> -12%"
-        },
-        {
-          "hero": "Yi Sun-shin",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.2.16",
-          "summary": "Yi Sun-shin's overall mobility was too high, so we've increased Skill 1's cooldown to limit his dash frequency."
-        },
-        {
-          "hero": "Zhuxin",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.2.16",
-          "summary": "[Franco] (↑): Greatly reduced skill cooldowns."
-        }
-      ]
-    },
-    {
-      "version": "2.1.88",
-      "title": "2.1.88 PATCH NOTES",
-      "date": "2026-06-17T08:00:10.000Z",
-      "source": "https://arena.fastapicloud.dev/api/news/3314600",
-      "heroes": [
-        {
-          "hero": "Akai",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Slightly increased Akai's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments."
-        },
-        {
-          "hero": "Alice",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "New: Damage Dealt -6% [X.Borg] (↑) New: Damage Dealt +4%"
-        },
-        {
-          "hero": "Alpha",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "[Ultimate] (↑) Cooldown: 20-16s >> 16-12s [Edith] (↑)"
-        },
-        {
-          "hero": "Angela",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Optimized the Mana Cost of her skills."
-        },
-        {
-          "hero": "Argus",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment."
-        },
-        {
-          "hero": "Atlas",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Increased Atlas's survivability to adapt to the Roaming hero attribute adjustments."
-        },
-        {
-          "hero": "Aulus",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Adjusted Aulus's damage composition, making him more threatening to low-HP targets while improving his pursuit capabilities."
-        },
-        {
-          "hero": "Aurora",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Slightly reduced the skill cooldowns in the early-to-mid game."
-        },
-        {
-          "hero": "Balmond",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Moved Skill 1's physical defense reduction effect to Skill 2 to make it easier to trigger."
-        },
-        {
-          "hero": "Carmilla",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Greatly increased Carmilla's threat when closing in on enemies in the early game and optimized the growth curve of her Passive."
-        },
-        {
-          "hero": "Cecilion",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "[Passive] (↑) Max Mana Increase and Mana Regen Upon Skill Hit: 10 >> 12 [Bush Vision Optimizations]"
-        },
-        {
-          "hero": "Chip",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Increased the hero's survivability to adapt to the Roaming hero attribute adjustments."
-        },
-        {
-          "hero": "Cici",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Slightly improved the handling of Cici's Passive."
-        },
-        {
-          "hero": "Claude",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Compared to other Marksmen, Claude hits his power spike a bit too early."
-        },
-        {
-          "hero": "Diggie",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.1.88",
-          "summary": "Adjusted the hero to align with Roaming hero attribute changes, and adjusted skill Mana costs."
-        },
-        {
-          "hero": "Dyrroth",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "[Skill 2] (↑) Abyss Enhanced reduces the target's Physical Defense by: 60% >> 75% [Melissa] (↑)"
-        },
-        {
-          "hero": "Edith",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Slightly increased the hero's mid-to-late game mobility."
-        },
-        {
-          "hero": "Estes",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Adjusted the hero to align with Roaming hero attribute changes."
-        },
-        {
-          "hero": "Eudora",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "We've adjusted Eudora's Skill 1 to make triggering lightning chains easier."
-        },
-        {
-          "hero": "Floryn",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Optimized the Mana Cost of her skills."
-        },
-        {
-          "hero": "Franco",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Removed: Damage Dealt +8%."
-        },
-        {
-          "hero": "Freya",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Reduced the duration and effectiveness of Freya's ranged attacks."
-        },
-        {
-          "hero": "Gatotkaca",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Slightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments."
-        },
-        {
-          "hero": "Gloo",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Gloo has been sitting high on the win rate and ban rate leaderboards for too long."
-        },
-        {
-          "hero": "Granger",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Damage Taken: -4% >> -8% [Franco] (↑) Removed: Damage Dealt +8%."
-        },
-        {
-          "hero": "Grock",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.1.88",
-          "summary": "Slightly reduced the hero's early-to-mid game survivability but increased mid-to-late game survivability to adapt to the Roaming hero attribute adjustments."
-        },
-        {
-          "hero": "Hanzo",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment."
-        },
-        {
-          "hero": "Harley",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Slightly reduced Skill 2's mobility."
-        },
-        {
-          "hero": "Hilda",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Reduced the hero's early-to-mid game burst capability, and increased her mid-to-late game durability to improve overall balance."
-        },
-        {
-          "hero": "Hylos",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Increased Hylos's survivability to adapt to the Roaming hero attribute adjustments."
-        },
-        {
-          "hero": "Johnson",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Slightly increased the hero's early-to-mid game survivability to adapt to the Roaming hero attribute adjustments."
-        },
-        {
-          "hero": "Kalea",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Slightly reduced the cast frequency of her control and mobility skills, and adjusted her damage curve to reduce early-game damage and increase late-game damage."
-        },
-        {
-          "hero": "Khaleed",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.1.88",
-          "summary": "Reduced the hero's early to mid game burst capability, and increased his durability to improve overall balance."
-        },
-        {
-          "hero": "Khufra",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Slightly increased Khufra's early-to-mid game damage."
-        },
-        {
-          "hero": "Lapu-Lapu",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "New: Damage Dealt -6% [Leomord] (↓) Damage Taken: -4% >> +2%"
-        },
-        {
-          "hero": "Leomord",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Slightly reduced the hero's early game farming speed and mid-to-late game durability during the Ultimate."
-        },
-        {
-          "hero": "Ling",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Slightly improved the hero's early-to-mid game jungling clear speed and damage."
-        },
-        {
-          "hero": "Marcel",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment."
-        },
-        {
-          "hero": "Mathilda",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Boosted the hero's mid-to-late game damage and optimized skill mana costs."
-        },
-        {
-          "hero": "Melissa",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "[Skill 1] (↑) Cooldown: 5-3.5s >> 4.5-3s [Cecilion] (↑)"
-        },
-        {
-          "hero": "Minotaur",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Increased Minotaur's damage."
-        },
-        {
-          "hero": "Paquito",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "We're happy to see Paquito back in action, but he's currently a bit too strong."
-        },
-        {
-          "hero": "Phoveus",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Slightly reduced the hero's laning ability in the early game."
-        },
-        {
-          "hero": "Rafaela",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "Reduced the cooldown of the respawn skill in the early game, boosted early-game damage, and optimized skill mana costs."
-        },
-        {
-          "hero": "Ruby",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment."
-        },
-        {
-          "hero": "Saber",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment."
-        },
-        {
-          "hero": "Sun",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Damage Taken: -6% >> +2% [Gloo] (↓) Damage Taken: -10% >> -2%"
-        },
-        {
-          "hero": "Suyou",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "Reduced the hero's early-to-mid-game damage output."
-        },
-        {
-          "hero": "Tigreal",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.1.88",
-          "summary": "Slightly increased the hero's early-to-mid game survivability but reduced mid-to-late game survivability to adapt to the Roaming hero attribute adjustments."
-        },
-        {
-          "hero": "X.Borg",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "New: Damage Dealt +4% [Granger] (↑) Damage Taken: -4% >> -8%"
-        },
-        {
-          "hero": "Yin",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.88",
-          "summary": "The following uses (↑) (↓) (~) to indicate Buff, Nerf, and Adjustment."
-        },
-        {
-          "hero": "Zhuxin",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.88",
-          "summary": "We've noticed that Zhuxin was incredibly powerful in both high-rank matches and in the professional matches."
-        }
-      ]
-    },
-    {
-      "version": "2.1.40",
-      "title": "2.1.40 PATCH NOTES",
-      "date": "2025-12-25T16:00:00.000Z",
-      "source": "https://arena.fastapicloud.dev/api/news/3250621",
-      "heroes": [
-        {
-          "hero": "Angela",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.1.40",
-          "summary": "Increased the duration of Angela's Ultimate when attached to allies and the cast frequency of Skill 1."
-        },
-        {
-          "hero": "Atlas",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Increased the stability of Atlas's Skill 1 damage."
-        },
-        {
-          "hero": "Aurora",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Aurora was slightly underperforming among Mages."
-        },
-        {
-          "hero": "Barats",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "The payoff for landing Barats' Ultimate was low, while missing it was too punishing."
-        },
-        {
-          "hero": "Estes",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Enhanced Estes's sustained healing and the ability to protect fragile heroes."
-        },
-        {
-          "hero": "Freya",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Freya's combat effectiveness was relatively weak without her Ultimate."
-        },
-        {
-          "hero": "Gatotkaca",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.40",
-          "summary": "Compared to other Tank heroes, the control duration of Gatotkaca's Skill 2 was too long and easy to cast."
-        },
-        {
-          "hero": "Granger",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.40",
-          "summary": "Granger has been crowding out other Marksmen in the Gold Lane."
-        },
-        {
-          "hero": "Grock",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.40",
-          "summary": "Grock boasted incredible durability and could gain Control Immunity from his Passive."
-        },
-        {
-          "hero": "Harith",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.40",
-          "summary": "Harith has been crowding out other Marksmen in the Gold Lane."
-        },
-        {
-          "hero": "Hayabusa",
-          "type": "nerf",
-          "impact": -3,
-          "patch": "2.1.40",
-          "summary": "Hayabusa's Skill 2 allowed him to reach the backline too easily."
-        },
-        {
-          "hero": "Johnson",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Adjusted Johnson's Damage Bonus."
-        },
-        {
-          "hero": "Khufra",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Improved Khufra's poke capability in the early to mid game."
-        },
-        {
-          "hero": "Leomord",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Leomord's Passive relied on enemies being at low health to be effective, which didn't align with our design expectations."
-        },
-        {
-          "hero": "Lolita",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Increased the frequency of Lolita's shield in the mid and late game, and increased the damage and slow effect of her Ultimate."
-        },
-        {
-          "hero": "Lukas",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "To improve Sacred Beast's viability in the current meta, we've increased his sustained damage capability."
-        },
-        {
-          "hero": "Lylia",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Due to Lylia's Skill 2 short casting range and Gloom's small area of effect after devouring Shadow Energy, she has struggled in the current meta."
-        },
-        {
-          "hero": "Miya",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Increased her early to mid game mobility and mid to late game damage."
-        },
-        {
-          "hero": "Nana",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.1.40",
-          "summary": "Adjusted Nana's skill damage distribution by increasing Skill 1 (damage skill) and decreasing Skill 2 (control skill)."
-        },
-        {
-          "hero": "Paquito",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "To let this skill‑based Fighter unleash combos more frequently, we've made adjustments."
-        },
-        {
-          "hero": "Rafaela",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Increased Rafaela's healing and speed-up effects as a Support."
-        },
-        {
-          "hero": "Tigreal",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Slightly increased the hero's ability to secure kills and Ultimate damage."
-        },
-        {
-          "hero": "Zetian",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Adjusted Zetian's damage curve and Mana Cost to improve her late-game damage output."
-        },
-        {
-          "hero": "Zhuxin",
-          "type": "adjustment",
-          "impact": 0,
-          "patch": "2.1.40",
-          "summary": "Reduced Zhuxin's excessive sustained control capabilities, but increased her damage."
-        },
-        {
-          "hero": "Zilong",
-          "type": "buff",
-          "impact": 3,
-          "patch": "2.1.40",
-          "summary": "Improved Zilong's early and mid game combat ability."
-        }
-      ]
-    },
-    {
-      "version": "Revamped Freya Design Concept",
-      "title": "Revamped Freya Design Concept",
-      "date": "2025-10-27T08:00:00.000Z",
-      "source": "https://arena.fastapicloud.dev/api/news/3206468",
-      "heroes": []
-    }
-  ]
+  "patches": []
 }
