@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:23:44.773Z",
+  "updated": "2026-12-31T09:29:41.994Z",
   "source": "Rone Arena (mlbb-sdk) + MLBBDex API",
   "scopeLabel": "Global Ranked",
   "scopeNote": "Global Mythic ranked data over the last 7 days; not Philippines-only data.",
@@ -7,1077 +7,1211 @@
   "rank": "mythic",
   "days": 7,
   "heroes": {
-    "Argus": {
-      "winRate": 58.3213,
-      "pickRate": 0.9495999999999999,
-      "banRate": 8.4812,
+    "Hirara": {
+      "winRate": 52.33,
+      "pickRate": 68,
+      "banRate": 63.54,
+      "tier": "S+",
       "role": null,
       "lane": null,
-      "slug": "argus"
+      "slug": "hirara"
     },
-    "Diggie": {
-      "winRate": 57.01819999999999,
-      "pickRate": 0.2923,
-      "banRate": 12.5659,
+    "Belerick": {
+      "winRate": 51.93,
+      "pickRate": 1.58,
+      "banRate": 50.14,
+      "tier": "S+",
       "role": null,
       "lane": null,
-      "slug": "diggie"
+      "slug": "belerick"
     },
-    "Khufra": {
-      "winRate": 56.956399999999995,
-      "pickRate": 0.8381,
-      "banRate": 8.0277,
+    "Estes": {
+      "winRate": 52.17,
+      "pickRate": 59,
+      "banRate": 46.22,
+      "tier": "S+",
       "role": null,
       "lane": null,
-      "slug": "khufra"
+      "slug": "estes"
     },
-    "Bruno": {
-      "winRate": 56.819399999999995,
-      "pickRate": 1.6382,
-      "banRate": 6.3033,
+    "Sun": {
+      "winRate": 52.01,
+      "pickRate": 1.51,
+      "banRate": 44.71,
+      "tier": "S+",
       "role": null,
       "lane": null,
-      "slug": "bruno"
+      "slug": "sun"
     },
-    "Marcel": {
-      "winRate": 56.245900000000006,
-      "pickRate": 0.3065,
-      "banRate": 79.2824,
+    "Obsidia": {
+      "winRate": 50.76,
+      "pickRate": 1.7,
+      "banRate": 37.62,
+      "tier": "S+",
       "role": null,
       "lane": null,
-      "slug": "marcel"
+      "slug": "obsidia"
+    },
+    "Saber": {
+      "winRate": 50.66,
+      "pickRate": 1.26,
+      "banRate": 35.75,
+      "tier": "S+",
+      "role": null,
+      "lane": null,
+      "slug": "saber"
     },
     "Floryn": {
-      "winRate": 55.4844,
-      "pickRate": 1.3457999999999999,
-      "banRate": 26.4302,
+      "winRate": 55.77,
+      "pickRate": 100,
+      "banRate": 17.92,
+      "tier": "S+",
       "role": null,
       "lane": null,
       "slug": "floryn"
     },
-    "Popol and Kupa": {
-      "winRate": 55.420899999999996,
-      "pickRate": 0.3966,
-      "banRate": 0.4433,
+    "Carmilla": {
+      "winRate": 52.79,
+      "pickRate": 1.2,
+      "banRate": 20.31,
+      "tier": "S+",
       "role": null,
       "lane": null,
-      "slug": "popol-and-kupa"
+      "slug": "carmilla"
     },
-    "Lolita": {
-      "winRate": 55.0426,
-      "pickRate": 0.0807,
-      "banRate": 0.15839999999999999,
+    "Gloo": {
+      "winRate": 51.53,
+      "pickRate": 55.00000000000001,
+      "banRate": 21.88,
+      "tier": "S+",
       "role": null,
       "lane": null,
-      "slug": "lolita"
+      "slug": "gloo"
     },
-    "Rafaela": {
-      "winRate": 54.6095,
-      "pickRate": 0.6758,
-      "banRate": 5.515,
+    "Eudora": {
+      "winRate": 49.96,
+      "pickRate": 1.66,
+      "banRate": 25.1,
+      "tier": "S+",
       "role": null,
       "lane": null,
-      "slug": "rafaela"
+      "slug": "eudora"
     },
     "Minotaur": {
-      "winRate": 54.6041,
-      "pickRate": 1.2605,
-      "banRate": 11.7978,
+      "winRate": 55.31,
+      "pickRate": 88,
+      "banRate": 8.24,
+      "tier": "S+",
       "role": null,
       "lane": null,
       "slug": "minotaur"
     },
+    "Kaja": {
+      "winRate": 51.76,
+      "pickRate": 72,
+      "banRate": 17.98,
+      "tier": "S+",
+      "role": null,
+      "lane": null,
+      "slug": "kaja"
+    },
+    "Bruno": {
+      "winRate": 55.99,
+      "pickRate": 95,
+      "banRate": 3.06,
+      "tier": "S+",
+      "role": null,
+      "lane": null,
+      "slug": "bruno"
+    },
+    "Rafaela": {
+      "winRate": 55.24,
+      "pickRate": 71,
+      "banRate": 5.77,
+      "tier": "S+",
+      "role": null,
+      "lane": null,
+      "slug": "rafaela"
+    },
+    "Marcel": {
+      "winRate": 55.56,
+      "pickRate": 23,
+      "banRate": 40.88,
+      "tier": "S+",
+      "role": null,
+      "lane": null,
+      "slug": "marcel"
+    },
+    "Argus": {
+      "winRate": 58.28,
+      "pickRate": 86,
+      "banRate": 6.71,
+      "tier": "S+",
+      "role": null,
+      "lane": null,
+      "slug": "argus"
+    },
+    "Khufra": {
+      "winRate": 56.32,
+      "pickRate": 51,
+      "banRate": 4.72,
+      "tier": "S+",
+      "role": null,
+      "lane": null,
+      "slug": "khufra"
+    },
+    "Diggie": {
+      "winRate": 55.74,
+      "pickRate": 20,
+      "banRate": 6.74,
+      "tier": "S+",
+      "role": null,
+      "lane": null,
+      "slug": "diggie"
+    },
+    "Dori": {
+      "winRate": 48.67,
+      "pickRate": 65,
+      "banRate": 26.93,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "dori"
+    },
+    "Lukas": {
+      "winRate": 51.98,
+      "pickRate": 77,
+      "banRate": 15.11,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "lukas"
+    },
+    "Valir": {
+      "winRate": 53.43,
+      "pickRate": 1.19,
+      "banRate": 5.12,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "valir"
+    },
+    "Guinevere": {
+      "winRate": 52.81,
+      "pickRate": 1.42,
+      "banRate": 6.66,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "guinevere"
+    },
+    "Alice": {
+      "winRate": 51.05,
+      "pickRate": 73,
+      "banRate": 12.33,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "alice"
+    },
+    "Angela": {
+      "winRate": 49.97,
+      "pickRate": 1.79,
+      "banRate": 14.2,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "angela"
+    },
+    "Minsitthar": {
+      "winRate": 53.73,
+      "pickRate": 67,
+      "banRate": 3.5,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "minsitthar"
+    },
+    "Xavier": {
+      "winRate": 52.23,
+      "pickRate": 1.99,
+      "banRate": 4.03,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "xavier"
+    },
+    "Ling": {
+      "winRate": 53.3,
+      "pickRate": 74,
+      "banRate": 81,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "ling"
+    },
+    "Silvanna": {
+      "winRate": 52.65,
+      "pickRate": 90,
+      "banRate": 1.56,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "silvanna"
+    },
+    "Aldous": {
+      "winRate": 53.07,
+      "pickRate": 61,
+      "banRate": 96,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "aldous"
+    },
+    "Aulus": {
+      "winRate": 53.1,
+      "pickRate": 36,
+      "banRate": 2.16,
+      "tier": "S",
+      "role": null,
+      "lane": null,
+      "slug": "aulus"
+    },
     "Melissa": {
-      "winRate": 54.3995,
-      "pickRate": 0.5048,
-      "banRate": 0.6104,
+      "winRate": 53.07,
+      "pickRate": 52,
+      "banRate": 79,
+      "tier": "S",
       "role": null,
       "lane": null,
       "slug": "melissa"
     },
     "Bane": {
-      "winRate": 53.926399999999994,
-      "pickRate": 0.362,
-      "banRate": 0.1106,
+      "winRate": 53.56,
+      "pickRate": 34,
+      "banRate": 26,
+      "tier": "S",
       "role": null,
       "lane": null,
       "slug": "bane"
     },
-    "Aulus": {
-      "winRate": 53.7833,
-      "pickRate": 0.5052,
-      "banRate": 3.4675,
-      "role": null,
-      "lane": null,
-      "slug": "aulus"
-    },
-    "Masha": {
-      "winRate": 53.47539999999999,
-      "pickRate": 0.3071,
-      "banRate": 12.0866,
-      "role": null,
-      "lane": null,
-      "slug": "masha"
-    },
-    "Saber": {
-      "winRate": 53.4555,
-      "pickRate": 0.8477999999999999,
-      "banRate": 28.9086,
-      "role": null,
-      "lane": null,
-      "slug": "saber"
-    },
-    "Xavier": {
-      "winRate": 53.3114,
-      "pickRate": 3.0448,
-      "banRate": 7.5234,
-      "role": null,
-      "lane": null,
-      "slug": "xavier"
-    },
     "Irithel": {
-      "winRate": 53.0361,
-      "pickRate": 0.45199999999999996,
-      "banRate": 0.1021,
+      "winRate": 52.98,
+      "pickRate": 40,
+      "banRate": 23,
+      "tier": "S",
       "role": null,
       "lane": null,
       "slug": "irithel"
     },
-    "Guinevere": {
-      "winRate": 52.99549999999999,
-      "pickRate": 2.0143,
-      "banRate": 10.548499999999999,
+    "Popol and Kupa": {
+      "winRate": 55.65,
+      "pickRate": 46,
+      "banRate": 54,
+      "tier": "S",
       "role": null,
       "lane": null,
-      "slug": "guinevere"
+      "slug": "popol-and-kupa"
     },
-    "Ling": {
-      "winRate": 52.9864,
-      "pickRate": 1.0736,
-      "banRate": 1.118,
+    "Masha": {
+      "winRate": 53.84,
+      "pickRate": 16,
+      "banRate": 4.2,
+      "tier": "S",
       "role": null,
       "lane": null,
-      "slug": "ling"
-    },
-    "Valir": {
-      "winRate": 52.9589,
-      "pickRate": 1.176,
-      "banRate": 6.3812,
-      "role": null,
-      "lane": null,
-      "slug": "valir"
-    },
-    "Minsitthar": {
-      "winRate": 52.7838,
-      "pickRate": 0.697,
-      "banRate": 4.1640999999999995,
-      "role": null,
-      "lane": null,
-      "slug": "minsitthar"
-    },
-    "Gord": {
-      "winRate": 52.43299999999999,
-      "pickRate": 0.3458,
-      "banRate": 0.0869,
-      "role": null,
-      "lane": null,
-      "slug": "gord"
-    },
-    "Fredrinn": {
-      "winRate": 52.289300000000004,
-      "pickRate": 0.6877,
-      "banRate": 1.8331,
-      "role": null,
-      "lane": null,
-      "slug": "fredrinn"
-    },
-    "Lukas": {
-      "winRate": 52.2613,
-      "pickRate": 0.991,
-      "banRate": 25.2882,
-      "role": null,
-      "lane": null,
-      "slug": "lukas"
-    },
-    "Aldous": {
-      "winRate": 52.2435,
-      "pickRate": 0.46169999999999994,
-      "banRate": 0.5786,
-      "role": null,
-      "lane": null,
-      "slug": "aldous"
+      "slug": "masha"
     },
     "Edith": {
-      "winRate": 52.212599999999995,
-      "pickRate": 0.26380000000000003,
-      "banRate": 0.1609,
+      "winRate": 53.52,
+      "pickRate": 25,
+      "banRate": 14.000000000000002,
+      "tier": "S",
       "role": null,
       "lane": null,
       "slug": "edith"
     },
-    "Moskov": {
-      "winRate": 52.1748,
-      "pickRate": 1.018,
-      "banRate": 0.14959999999999998,
+    "Lolita": {
+      "winRate": 55.86,
+      "pickRate": 7.000000000000001,
+      "banRate": 18,
+      "tier": "S",
       "role": null,
       "lane": null,
-      "slug": "moskov"
+      "slug": "lolita"
     },
-    "Lunox": {
-      "winRate": 52.1088,
-      "pickRate": 1.093,
-      "banRate": 2.9562999999999997,
+    "Nolan": {
+      "winRate": 46.61,
+      "pickRate": 1.2,
+      "banRate": 22.93,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "lunox"
+      "slug": "nolan"
     },
-    "Yve": {
-      "winRate": 51.971199999999996,
-      "pickRate": 0.0746,
-      "banRate": 0.0279,
+    "Hilda": {
+      "winRate": 50.12,
+      "pickRate": 57.99999999999999,
+      "banRate": 10.51,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "yve"
-    },
-    "Freya": {
-      "winRate": 51.9487,
-      "pickRate": 0.9004,
-      "banRate": 15.628400000000001,
-      "role": null,
-      "lane": null,
-      "slug": "freya"
-    },
-    "Kaja": {
-      "winRate": 51.9421,
-      "pickRate": 1.046,
-      "banRate": 32.7092,
-      "role": null,
-      "lane": null,
-      "slug": "kaja"
-    },
-    "Natan": {
-      "winRate": 51.9115,
-      "pickRate": 0.8189,
-      "banRate": 0.6237,
-      "role": null,
-      "lane": null,
-      "slug": "natan"
-    },
-    "Kadita": {
-      "winRate": 51.7329,
-      "pickRate": 1.073,
-      "banRate": 1.6228,
-      "role": null,
-      "lane": null,
-      "slug": "kadita"
-    },
-    "Joy": {
-      "winRate": 51.6529,
-      "pickRate": 0.4384,
-      "banRate": 1.6848999999999998,
-      "role": null,
-      "lane": null,
-      "slug": "joy"
-    },
-    "Estes": {
-      "winRate": 51.6139,
-      "pickRate": 0.5191,
-      "banRate": 34.4737,
-      "role": null,
-      "lane": null,
-      "slug": "estes"
-    },
-    "Natalia": {
-      "winRate": 51.5942,
-      "pickRate": 0.21419999999999997,
-      "banRate": 1.4043,
-      "role": null,
-      "lane": null,
-      "slug": "natalia"
-    },
-    "Kalea": {
-      "winRate": 51.4395,
-      "pickRate": 0.7129,
-      "banRate": 18.7789,
-      "role": null,
-      "lane": null,
-      "slug": "kalea"
-    },
-    "Carmilla": {
-      "winRate": 51.3073,
-      "pickRate": 1.5985,
-      "banRate": 41.0719,
-      "role": null,
-      "lane": null,
-      "slug": "carmilla"
-    },
-    "Zhask": {
-      "winRate": 51.268899999999995,
-      "pickRate": 0.2043,
-      "banRate": 0.0909,
-      "role": null,
-      "lane": null,
-      "slug": "zhask"
-    },
-    "Hirara": {
-      "winRate": 51.243300000000005,
-      "pickRate": 0.8264,
-      "banRate": 85.4891,
-      "role": null,
-      "lane": null,
-      "slug": "hirara"
-    },
-    "Benedetta": {
-      "winRate": 51.1711,
-      "pickRate": 0.5652,
-      "banRate": 0.4838,
-      "role": null,
-      "lane": null,
-      "slug": "benedetta"
-    },
-    "Alice": {
-      "winRate": 50.9818,
-      "pickRate": 0.9386,
-      "banRate": 9.6258,
-      "role": null,
-      "lane": null,
-      "slug": "alice"
-    },
-    "Cyclops": {
-      "winRate": 50.9338,
-      "pickRate": 0.5066,
-      "banRate": 0.1631,
-      "role": null,
-      "lane": null,
-      "slug": "cyclops"
-    },
-    "Kagura": {
-      "winRate": 50.8609,
-      "pickRate": 0.8455,
-      "banRate": 0.962,
-      "role": null,
-      "lane": null,
-      "slug": "kagura"
-    },
-    "Clint": {
-      "winRate": 50.821099999999994,
-      "pickRate": 0.8879,
-      "banRate": 0.4029,
-      "role": null,
-      "lane": null,
-      "slug": "clint"
-    },
-    "Paquito": {
-      "winRate": 50.7815,
-      "pickRate": 1.2467000000000001,
-      "banRate": 5.2158999999999995,
-      "role": null,
-      "lane": null,
-      "slug": "paquito"
-    },
-    "Silvanna": {
-      "winRate": 50.765899999999995,
-      "pickRate": 0.5263,
-      "banRate": 0.5634,
-      "role": null,
-      "lane": null,
-      "slug": "silvanna"
-    },
-    "Suyou": {
-      "winRate": 50.64880000000001,
-      "pickRate": 2.0347,
-      "banRate": 5.6203,
-      "role": null,
-      "lane": null,
-      "slug": "suyou"
-    },
-    "Faramis": {
-      "winRate": 50.627100000000006,
-      "pickRate": 0.1044,
-      "banRate": 0.3718,
-      "role": null,
-      "lane": null,
-      "slug": "faramis"
-    },
-    "Odette": {
-      "winRate": 50.598200000000006,
-      "pickRate": 0.39370000000000005,
-      "banRate": 0.074,
-      "role": null,
-      "lane": null,
-      "slug": "odette"
-    },
-    "Ruby": {
-      "winRate": 50.558499999999995,
-      "pickRate": 0.5486000000000001,
-      "banRate": 0.3027,
-      "role": null,
-      "lane": null,
-      "slug": "ruby"
-    },
-    "Karrie": {
-      "winRate": 50.509,
-      "pickRate": 0.8169,
-      "banRate": 1.3831,
-      "role": null,
-      "lane": null,
-      "slug": "karrie"
-    },
-    "Phoveus": {
-      "winRate": 50.294700000000006,
-      "pickRate": 0.3915,
-      "banRate": 0.7321,
-      "role": null,
-      "lane": null,
-      "slug": "phoveus"
-    },
-    "Gloo": {
-      "winRate": 50.2036,
-      "pickRate": 0.6264,
-      "banRate": 21.4907,
-      "role": null,
-      "lane": null,
-      "slug": "gloo"
-    },
-    "Badang": {
-      "winRate": 50.1682,
-      "pickRate": 1.4661,
-      "banRate": 7.869800000000001,
-      "role": null,
-      "lane": null,
-      "slug": "badang"
-    },
-    "Harith": {
-      "winRate": 50.1211,
-      "pickRate": 0.2176,
-      "banRate": 0.06269999999999999,
-      "role": null,
-      "lane": null,
-      "slug": "harith"
-    },
-    "Barats": {
-      "winRate": 50.0798,
-      "pickRate": 0.36619999999999997,
-      "banRate": 0.6754,
-      "role": null,
-      "lane": null,
-      "slug": "barats"
-    },
-    "Yi Sun-shin": {
-      "winRate": 50.0683,
-      "pickRate": 1.5657999999999999,
-      "banRate": 2.1692,
-      "role": null,
-      "lane": null,
-      "slug": "yi-sun-shin"
-    },
-    "Zhuxin": {
-      "winRate": 50.0579,
-      "pickRate": 0.2496,
-      "banRate": 0.3145,
-      "role": null,
-      "lane": null,
-      "slug": "zhuxin"
-    },
-    "Uranus": {
-      "winRate": 50.0355,
-      "pickRate": 0.5467,
-      "banRate": 0.6232,
-      "role": null,
-      "lane": null,
-      "slug": "uranus"
-    },
-    "Leomord": {
-      "winRate": 50.0196,
-      "pickRate": 0.2883,
-      "banRate": 0.1736,
-      "role": null,
-      "lane": null,
-      "slug": "leomord"
-    },
-    "Beatrix": {
-      "winRate": 49.967099999999995,
-      "pickRate": 0.897,
-      "banRate": 0.5204,
-      "role": null,
-      "lane": null,
-      "slug": "beatrix"
-    },
-    "Terizla": {
-      "winRate": 49.8834,
-      "pickRate": 0.3879,
-      "banRate": 0.11789999999999999,
-      "role": null,
-      "lane": null,
-      "slug": "terizla"
-    },
-    "Brody": {
-      "winRate": 49.8822,
-      "pickRate": 0.9142000000000001,
-      "banRate": 0.7747,
-      "role": null,
-      "lane": null,
-      "slug": "brody"
-    },
-    "Jawhead": {
-      "winRate": 49.8716,
-      "pickRate": 0.3693,
-      "banRate": 0.38630000000000003,
-      "role": null,
-      "lane": null,
-      "slug": "jawhead"
-    },
-    "Selena": {
-      "winRate": 49.792500000000004,
-      "pickRate": 1.1591,
-      "banRate": 1.4991,
-      "role": null,
-      "lane": null,
-      "slug": "selena"
-    },
-    "Akai": {
-      "winRate": 49.7903,
-      "pickRate": 0.2853,
-      "banRate": 0.6043,
-      "role": null,
-      "lane": null,
-      "slug": "akai"
-    },
-    "Alucard": {
-      "winRate": 49.7734,
-      "pickRate": 0.35500000000000004,
-      "banRate": 0.1302,
-      "role": null,
-      "lane": null,
-      "slug": "alucard"
-    },
-    "Eudora": {
-      "winRate": 49.722,
-      "pickRate": 1.2737,
-      "banRate": 17.4905,
-      "role": null,
-      "lane": null,
-      "slug": "eudora"
-    },
-    "Sora": {
-      "winRate": 49.6961,
-      "pickRate": 1.1159999999999999,
-      "banRate": 4.4097,
-      "role": null,
-      "lane": null,
-      "slug": "sora"
+      "slug": "hilda"
     },
     "Hanabi": {
-      "winRate": 49.6415,
-      "pickRate": 1.1921,
-      "banRate": 0.9962000000000001,
+      "winRate": 52.22,
+      "pickRate": 2.41,
+      "banRate": 2.88,
+      "tier": "A",
       "role": null,
       "lane": null,
       "slug": "hanabi"
     },
-    "Khaleed": {
-      "winRate": 49.6242,
-      "pickRate": 0.13799999999999998,
-      "banRate": 0.091,
+    "Suyou": {
+      "winRate": 51.25,
+      "pickRate": 1.49,
+      "banRate": 4.44,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "khaleed"
+      "slug": "suyou"
     },
-    "Belerick": {
-      "winRate": 49.582300000000004,
-      "pickRate": 1.473,
-      "banRate": 57.948100000000004,
+    "Lunox": {
+      "winRate": 52.16,
+      "pickRate": 70,
+      "banRate": 1.98,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "belerick"
+      "slug": "lunox"
     },
-    "Ixia": {
-      "winRate": 49.5258,
-      "pickRate": 0.7079,
-      "banRate": 0.4268,
+    "Kalea": {
+      "winRate": 50.14,
+      "pickRate": 46,
+      "banRate": 7.09,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "ixia"
+      "slug": "kalea"
     },
-    "X.Borg": {
-      "winRate": 49.3197,
-      "pickRate": 0.48529999999999995,
-      "banRate": 0.7028000000000001,
+    "Natan": {
+      "winRate": 52.61,
+      "pickRate": 56.00000000000001,
+      "banRate": 45,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "x-borg"
+      "slug": "natan"
     },
-    "Miya": {
-      "winRate": 49.2967,
-      "pickRate": 1.0712,
-      "banRate": 0.9563999999999999,
+    "Freya": {
+      "winRate": 49.4,
+      "pickRate": 80,
+      "banRate": 8.43,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "miya"
+      "slug": "freya"
     },
-    "Hanzo": {
-      "winRate": 49.2131,
-      "pickRate": 0.33340000000000003,
-      "banRate": 2.2779000000000003,
+    "Karina": {
+      "winRate": 48.36,
+      "pickRate": 96,
+      "banRate": 11.27,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "hanzo"
+      "slug": "karina"
     },
-    "Lapu-Lapu": {
-      "winRate": 49.196,
-      "pickRate": 0.7161,
-      "banRate": 0.3251,
+    "Gord": {
+      "winRate": 52.29,
+      "pickRate": 51,
+      "banRate": 38,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "lapu-lapu"
+      "slug": "gord"
     },
-    "Novaria": {
-      "winRate": 49.1691,
-      "pickRate": 1.0574,
-      "banRate": 1.0909,
+    "Paquito": {
+      "winRate": 50.33,
+      "pickRate": 1.02,
+      "banRate": 5.06,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "novaria"
-    },
-    "Cecilion": {
-      "winRate": 49.1574,
-      "pickRate": 0.5253,
-      "banRate": 0.0723,
-      "role": null,
-      "lane": null,
-      "slug": "cecilion"
-    },
-    "Dori": {
-      "winRate": 49.0956,
-      "pickRate": 0.9709000000000001,
-      "banRate": 42.5612,
-      "role": null,
-      "lane": null,
-      "slug": "dori"
-    },
-    "Yu Zhong": {
-      "winRate": 49.058600000000006,
-      "pickRate": 0.8924,
-      "banRate": 0.6865,
-      "role": null,
-      "lane": null,
-      "slug": "yu-zhong"
-    },
-    "Aamon": {
-      "winRate": 48.9374,
-      "pickRate": 0.47109999999999996,
-      "banRate": 0.736,
-      "role": null,
-      "lane": null,
-      "slug": "aamon"
-    },
-    "Zetian": {
-      "winRate": 48.905100000000004,
-      "pickRate": 1.7892000000000001,
-      "banRate": 1.9908,
-      "role": null,
-      "lane": null,
-      "slug": "zetian"
-    },
-    "Vale": {
-      "winRate": 48.8072,
-      "pickRate": 0.2536,
-      "banRate": 0.046700000000000005,
-      "role": null,
-      "lane": null,
-      "slug": "vale"
-    },
-    "Wanwan": {
-      "winRate": 48.8048,
-      "pickRate": 0.3164,
-      "banRate": 0.45430000000000004,
-      "role": null,
-      "lane": null,
-      "slug": "wanwan"
-    },
-    "Lesley": {
-      "winRate": 48.7931,
-      "pickRate": 1.9476,
-      "banRate": 6.8109,
-      "role": null,
-      "lane": null,
-      "slug": "lesley"
-    },
-    "Arlott": {
-      "winRate": 48.7765,
-      "pickRate": 0.6808,
-      "banRate": 1.2147,
-      "role": null,
-      "lane": null,
-      "slug": "arlott"
+      "slug": "paquito"
     },
     "Atlas": {
-      "winRate": 48.7528,
-      "pickRate": 0.8370000000000001,
-      "banRate": 4.41,
+      "winRate": 50.79,
+      "pickRate": 63,
+      "banRate": 3.7,
+      "tier": "A",
       "role": null,
       "lane": null,
       "slug": "atlas"
     },
-    "Obsidia": {
-      "winRate": 48.7122,
-      "pickRate": 2.144,
-      "banRate": 44.5488,
+    "Zetian": {
+      "winRate": 50.85,
+      "pickRate": 1.49,
+      "banRate": 2.92,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "obsidia"
+      "slug": "zetian"
     },
-    "Aurora": {
-      "winRate": 48.6526,
-      "pickRate": 0.5376,
-      "banRate": 0.1295,
+    "Kadita": {
+      "winRate": 51.16,
+      "pickRate": 90,
+      "banRate": 2.04,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "aurora"
+      "slug": "kadita"
     },
-    "Angela": {
-      "winRate": 48.649100000000004,
-      "pickRate": 2.0909,
-      "banRate": 16.4162,
+    "Lesley": {
+      "winRate": 48.63,
+      "pickRate": 2.28,
+      "banRate": 10.25,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "angela"
+      "slug": "lesley"
     },
-    "Gusion": {
-      "winRate": 48.6177,
-      "pickRate": 1.0637,
-      "banRate": 1.5292,
+    "Benedetta": {
+      "winRate": 52.02,
+      "pickRate": 43,
+      "banRate": 49,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "gusion"
+      "slug": "benedetta"
     },
-    "Hayabusa": {
-      "winRate": 48.61,
-      "pickRate": 0.781,
-      "banRate": 0.5183,
+    "Zhask": {
+      "winRate": 52.36,
+      "pickRate": 32,
+      "banRate": 32,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "hayabusa"
+      "slug": "zhask"
     },
-    "Sun": {
-      "winRate": 48.5197,
-      "pickRate": 1.1557,
-      "banRate": 51.4828,
+    "Kagura": {
+      "winRate": 51.54,
+      "pickRate": 64,
+      "banRate": 97,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "sun"
+      "slug": "kagura"
     },
-    "Claude": {
-      "winRate": 48.4028,
-      "pickRate": 0.9201000000000001,
-      "banRate": 0.1144,
+    "Cyclops": {
+      "winRate": 51.72,
+      "pickRate": 63,
+      "banRate": 33,
+      "tier": "A",
       "role": null,
       "lane": null,
-      "slug": "claude"
+      "slug": "cyclops"
+    },
+    "Natalia": {
+      "winRate": 51.27,
+      "pickRate": 33,
+      "banRate": 2.14,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "natalia"
+    },
+    "Fredrinn": {
+      "winRate": 51.37,
+      "pickRate": 46,
+      "banRate": 1.46,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "fredrinn"
+    },
+    "Badang": {
+      "winRate": 50.06,
+      "pickRate": 1.28,
+      "banRate": 4.37,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "badang"
+    },
+    "Yi Sun-shin": {
+      "winRate": 50.61,
+      "pickRate": 1.12,
+      "banRate": 2.1,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "yi-sun-shin"
+    },
+    "Sora": {
+      "winRate": 49.65,
+      "pickRate": 74,
+      "banRate": 4.7,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "sora"
+    },
+    "Karrie": {
+      "winRate": 50.65,
+      "pickRate": 81,
+      "banRate": 1.32,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "karrie"
+    },
+    "X.Borg": {
+      "winRate": 50.52,
+      "pickRate": 50,
+      "banRate": 1.38,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "x-borg"
+    },
+    "Uranus": {
+      "winRate": 50.81,
+      "pickRate": 44,
+      "banRate": 72,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "uranus"
+    },
+    "Selena": {
+      "winRate": 50.21,
+      "pickRate": 1.02,
+      "banRate": 1.92,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "selena"
+    },
+    "Ruby": {
+      "winRate": 50.77,
+      "pickRate": 37,
+      "banRate": 40,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "ruby"
+    },
+    "Terizla": {
+      "winRate": 50.81,
+      "pickRate": 36,
+      "banRate": 20,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "terizla"
+    },
+    "Joy": {
+      "winRate": 50.6,
+      "pickRate": 26,
+      "banRate": 95,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "joy"
+    },
+    "Khaleed": {
+      "winRate": 50.9,
+      "pickRate": 11,
+      "banRate": 11,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "khaleed"
+    },
+    "Yve": {
+      "winRate": 51.39,
+      "pickRate": 4,
+      "banRate": 4,
+      "tier": "A",
+      "role": null,
+      "lane": null,
+      "slug": "yve"
+    },
+    "Hanzo": {
+      "winRate": 49.63,
+      "pickRate": 34,
+      "banRate": 3.1,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "hanzo"
+    },
+    "Brody": {
+      "winRate": 50.22,
+      "pickRate": 69,
+      "banRate": 94,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "brody"
+    },
+    "Phoveus": {
+      "winRate": 50.09,
+      "pickRate": 31,
+      "banRate": 1.05,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "phoveus"
+    },
+    "Clint": {
+      "winRate": 50.2,
+      "pickRate": 71,
+      "banRate": 56.99999999999999,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "clint"
+    },
+    "Novaria": {
+      "winRate": 49.48,
+      "pickRate": 1.2,
+      "banRate": 2.53,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "novaria"
+    },
+    "Moskov": {
+      "winRate": 50.1,
+      "pickRate": 80,
+      "banRate": 24,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "moskov"
+    },
+    "Barats": {
+      "winRate": 49.97,
+      "pickRate": 31,
+      "banRate": 59,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "barats"
+    },
+    "Vale": {
+      "winRate": 50.1,
+      "pickRate": 46,
+      "banRate": 15,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "vale"
+    },
+    "Beatrix": {
+      "winRate": 49.88,
+      "pickRate": 65,
+      "banRate": 51,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "beatrix"
+    },
+    "Lapu-Lapu": {
+      "winRate": 49.9,
+      "pickRate": 48,
+      "banRate": 41,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "lapu-lapu"
+    },
+    "Jawhead": {
+      "winRate": 49.79,
+      "pickRate": 54,
+      "banRate": 68,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "jawhead"
+    },
+    "Cecilion": {
+      "winRate": 50,
+      "pickRate": 53,
+      "banRate": 12,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "cecilion"
+    },
+    "Johnson": {
+      "winRate": 49.16,
+      "pickRate": 83,
+      "banRate": 1.92,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "johnson"
+    },
+    "Aamon": {
+      "winRate": 48.89,
+      "pickRate": 67,
+      "banRate": 2.22,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "aamon"
+    },
+    "Ixia": {
+      "winRate": 49.39,
+      "pickRate": 80,
+      "banRate": 70,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "ixia"
+    },
+    "Miya": {
+      "winRate": 48.96,
+      "pickRate": 2.1,
+      "banRate": 2.4,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "miya"
+    },
+    "Yu Zhong": {
+      "winRate": 49.14,
+      "pickRate": 68,
+      "banRate": 98,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "yu-zhong"
+    },
+    "Alucard": {
+      "winRate": 49.29,
+      "pickRate": 44,
+      "banRate": 25,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "alucard"
+    },
+    "Esmeralda": {
+      "winRate": 48.45,
+      "pickRate": 89,
+      "banRate": 2.88,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "esmeralda"
+    },
+    "Odette": {
+      "winRate": 49.17,
+      "pickRate": 56.00000000000001,
+      "banRate": 21,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "odette"
     },
     "Julian": {
-      "winRate": 48.2429,
-      "pickRate": 0.4792,
-      "banRate": 0.2151,
+      "winRate": 48.92,
+      "pickRate": 60,
+      "banRate": 57.99999999999999,
+      "tier": "B",
       "role": null,
       "lane": null,
       "slug": "julian"
     },
     "Yin": {
-      "winRate": 48.2359,
-      "pickRate": 0.44720000000000004,
-      "banRate": 0.7533,
+      "winRate": 48.41,
+      "pickRate": 81,
+      "banRate": 2.23,
+      "tier": "B",
       "role": null,
       "lane": null,
       "slug": "yin"
     },
-    "Harley": {
-      "winRate": 48.0633,
-      "pickRate": 0.4994,
-      "banRate": 0.5139,
-      "role": null,
-      "lane": null,
-      "slug": "harley"
-    },
-    "Roger": {
-      "winRate": 47.845,
-      "pickRate": 0.20110000000000003,
-      "banRate": 0.041100000000000005,
-      "role": null,
-      "lane": null,
-      "slug": "roger"
-    },
-    "Thamuz": {
-      "winRate": 47.6824,
-      "pickRate": 0.5121,
-      "banRate": 0.5927,
-      "role": null,
-      "lane": null,
-      "slug": "thamuz"
-    },
-    "Cici": {
-      "winRate": 47.617,
-      "pickRate": 0.39969999999999994,
-      "banRate": 0.3328,
-      "role": null,
-      "lane": null,
-      "slug": "cici"
-    },
-    "Dyrroth": {
-      "winRate": 47.5793,
-      "pickRate": 0.6577000000000001,
-      "banRate": 0.5555,
-      "role": null,
-      "lane": null,
-      "slug": "dyrroth"
-    },
-    "Karina": {
-      "winRate": 47.572199999999995,
-      "pickRate": 0.796,
-      "banRate": 9.192400000000001,
-      "role": null,
-      "lane": null,
-      "slug": "karina"
-    },
-    "Kimmy": {
-      "winRate": 47.5555,
-      "pickRate": 0.6017,
-      "banRate": 0.2726,
-      "role": null,
-      "lane": null,
-      "slug": "kimmy"
-    },
-    "Chip": {
-      "winRate": 47.5002,
-      "pickRate": 0.06620000000000001,
-      "banRate": 0.36579999999999996,
-      "role": null,
-      "lane": null,
-      "slug": "chip"
-    },
-    "Hylos": {
-      "winRate": 47.369299999999996,
-      "pickRate": 0.22729999999999997,
-      "banRate": 0.09759999999999999,
-      "role": null,
-      "lane": null,
-      "slug": "hylos"
-    },
-    "Esmeralda": {
-      "winRate": 47.357,
-      "pickRate": 1.0756999999999999,
-      "banRate": 2.576,
-      "role": null,
-      "lane": null,
-      "slug": "esmeralda"
-    },
     "Vexana": {
-      "winRate": 47.3245,
-      "pickRate": 0.7406,
-      "banRate": 0.2309,
+      "winRate": 48.98,
+      "pickRate": 1.23,
+      "banRate": 68,
+      "tier": "B",
       "role": null,
       "lane": null,
       "slug": "vexana"
     },
-    "Mathilda": {
-      "winRate": 47.0798,
-      "pickRate": 0.3021,
-      "banRate": 1.5675000000000001,
+    "Arlott": {
+      "winRate": 48.62,
+      "pickRate": 50,
+      "banRate": 84,
+      "tier": "B",
       "role": null,
       "lane": null,
-      "slug": "mathilda"
-    },
-    "Martis": {
-      "winRate": 47.0365,
-      "pickRate": 0.4855,
-      "banRate": 0.2585,
-      "role": null,
-      "lane": null,
-      "slug": "martis"
-    },
-    "Hilda": {
-      "winRate": 46.995599999999996,
-      "pickRate": 0.3205,
-      "banRate": 2.1349,
-      "role": null,
-      "lane": null,
-      "slug": "hilda"
-    },
-    "Layla": {
-      "winRate": 46.9452,
-      "pickRate": 0.5014000000000001,
-      "banRate": 0.3758,
-      "role": null,
-      "lane": null,
-      "slug": "layla"
-    },
-    "Nolan": {
-      "winRate": 46.768100000000004,
-      "pickRate": 1.4179000000000002,
-      "banRate": 30.883399999999998,
-      "role": null,
-      "lane": null,
-      "slug": "nolan"
-    },
-    "Pharsa": {
-      "winRate": 46.7204,
-      "pickRate": 0.20609999999999998,
-      "banRate": 0.0366,
-      "role": null,
-      "lane": null,
-      "slug": "pharsa"
+      "slug": "arlott"
     },
     "Lylia": {
-      "winRate": 46.7039,
-      "pickRate": 0.49750000000000005,
-      "banRate": 0.152,
+      "winRate": 48.77,
+      "pickRate": 49,
+      "banRate": 33,
+      "tier": "B",
       "role": null,
       "lane": null,
       "slug": "lylia"
     },
-    "Johnson": {
-      "winRate": 46.5621,
-      "pickRate": 0.5275,
-      "banRate": 0.7185,
+    "Hayabusa": {
+      "winRate": 48.54,
+      "pickRate": 75,
+      "banRate": 1.3,
+      "tier": "B",
       "role": null,
       "lane": null,
-      "slug": "johnson"
+      "slug": "hayabusa"
     },
-    "Luo Yi": {
-      "winRate": 46.291700000000006,
-      "pickRate": 0.10790000000000001,
-      "banRate": 0.0299,
+    "Layla": {
+      "winRate": 48.72,
+      "pickRate": 1.19,
+      "banRate": 93,
+      "tier": "B",
       "role": null,
       "lane": null,
-      "slug": "luo-yi"
+      "slug": "layla"
+    },
+    "Gusion": {
+      "winRate": 48.16,
+      "pickRate": 1.26,
+      "banRate": 2.79,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "gusion"
+    },
+    "Cici": {
+      "winRate": 48.31,
+      "pickRate": 42,
+      "banRate": 79,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "cici"
+    },
+    "Claude": {
+      "winRate": 48.64,
+      "pickRate": 70,
+      "banRate": 19,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "claude"
+    },
+    "Aurora": {
+      "winRate": 48.49,
+      "pickRate": 75,
+      "banRate": 37,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "aurora"
     },
     "Helcurt": {
-      "winRate": 46.2538,
-      "pickRate": 0.38,
-      "banRate": 2.1025,
+      "winRate": 47.05,
+      "pickRate": 65,
+      "banRate": 3.98,
+      "tier": "B",
       "role": null,
       "lane": null,
       "slug": "helcurt"
     },
-    "Grock": {
-      "winRate": 46.1078,
-      "pickRate": 0.3152,
-      "banRate": 0.4681,
+    "Thamuz": {
+      "winRate": 47.94,
+      "pickRate": 88,
+      "banRate": 1.75,
+      "tier": "B",
       "role": null,
       "lane": null,
-      "slug": "grock"
+      "slug": "thamuz"
+    },
+    "Harley": {
+      "winRate": 47.82,
+      "pickRate": 76,
+      "banRate": 1.83,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "harley"
     },
     "Zilong": {
-      "winRate": 45.8457,
-      "pickRate": 0.6891999999999999,
-      "banRate": 0.7571,
+      "winRate": 47.72,
+      "pickRate": 1.53,
+      "banRate": 1.57,
+      "tier": "B",
       "role": null,
       "lane": null,
       "slug": "zilong"
     },
-    "Baxia": {
-      "winRate": 45.5655,
-      "pickRate": 0.0832,
-      "banRate": 0.1495,
+    "Akai": {
+      "winRate": 50.04,
+      "pickRate": 28.999999999999996,
+      "banRate": 75,
+      "tier": "B",
       "role": null,
       "lane": null,
-      "slug": "baxia"
+      "slug": "akai"
     },
-    "Lancelot": {
-      "winRate": 45.3193,
-      "pickRate": 1.0323,
-      "banRate": 1.5332999999999999,
+    "Roger": {
+      "winRate": 50.16,
+      "pickRate": 23,
+      "banRate": 7.000000000000001,
+      "tier": "B",
       "role": null,
       "lane": null,
-      "slug": "lancelot"
+      "slug": "roger"
     },
-    "Alpha": {
-      "winRate": 45.1003,
-      "pickRate": 0.4894,
-      "banRate": 0.1106,
+    "Wanwan": {
+      "winRate": 49.93,
+      "pickRate": 25,
+      "banRate": 43,
+      "tier": "B",
       "role": null,
       "lane": null,
-      "slug": "alpha"
+      "slug": "wanwan"
     },
-    "Chou": {
-      "winRate": 44.9662,
-      "pickRate": 0.9400000000000001,
-      "banRate": 1.7862,
+    "Faramis": {
+      "winRate": 49.92,
+      "pickRate": 7.000000000000001,
+      "banRate": 28.000000000000004,
+      "tier": "B",
       "role": null,
       "lane": null,
-      "slug": "chou"
+      "slug": "faramis"
+    },
+    "Leomord": {
+      "winRate": 49.83,
+      "pickRate": 22,
+      "banRate": 40,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "leomord"
+    },
+    "Zhuxin": {
+      "winRate": 49.81,
+      "pickRate": 14.000000000000002,
+      "banRate": 23,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "zhuxin"
+    },
+    "Hylos": {
+      "winRate": 49.43,
+      "pickRate": 25,
+      "banRate": 18,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "hylos"
+    },
+    "Harith": {
+      "winRate": 48.95,
+      "pickRate": 15,
+      "banRate": 6,
+      "tier": "B",
+      "role": null,
+      "lane": null,
+      "slug": "harith"
     },
     "Chang'e": {
-      "winRate": 44.8406,
-      "pickRate": 0.31120000000000003,
-      "banRate": 0.0678,
+      "winRate": 47.73,
+      "pickRate": 54,
+      "banRate": 21,
+      "tier": "C",
       "role": null,
       "lane": null,
       "slug": "chang-e"
     },
-    "Granger": {
-      "winRate": 44.3399,
-      "pickRate": 1.5848999999999998,
-      "banRate": 1.5051,
+    "Grock": {
+      "winRate": 46.9,
+      "pickRate": 34,
+      "banRate": 62,
+      "tier": "C",
       "role": null,
       "lane": null,
-      "slug": "granger"
+      "slug": "grock"
     },
-    "Valentina": {
-      "winRate": 44.07,
-      "pickRate": 0.3024,
-      "banRate": 0.1743,
+    "Alpha": {
+      "winRate": 47.78,
+      "pickRate": 1.11,
+      "banRate": 54,
+      "tier": "C",
       "role": null,
       "lane": null,
-      "slug": "valentina"
+      "slug": "alpha"
     },
-    "Fanny": {
-      "winRate": 43.7554,
-      "pickRate": 0.7488,
-      "banRate": 2.27,
+    "Kimmy": {
+      "winRate": 47.39,
+      "pickRate": 61,
+      "banRate": 37,
+      "tier": "C",
       "role": null,
       "lane": null,
-      "slug": "fanny"
+      "slug": "kimmy"
+    },
+    "Martis": {
+      "winRate": 46.83,
+      "pickRate": 64,
+      "banRate": 48,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "martis"
     },
     "Nana": {
-      "winRate": 43.5138,
-      "pickRate": 0.6654,
-      "banRate": 0.6169,
+      "winRate": 46.81,
+      "pickRate": 1.42,
+      "banRate": 2.27,
+      "tier": "C",
       "role": null,
       "lane": null,
       "slug": "nana"
     },
-    "Franco": {
-      "winRate": 43.4634,
-      "pickRate": 0.8006,
-      "banRate": 2.6024,
+    "Dyrroth": {
+      "winRate": 46.84,
+      "pickRate": 1.53,
+      "banRate": 1.3,
+      "tier": "C",
       "role": null,
       "lane": null,
-      "slug": "franco"
+      "slug": "dyrroth"
     },
-    "Gatotkaca": {
-      "winRate": 43.2222,
-      "pickRate": 0.23470000000000002,
-      "banRate": 0.1011,
+    "Lancelot": {
+      "winRate": 46.08,
+      "pickRate": 91,
+      "banRate": 1.29,
+      "tier": "C",
       "role": null,
       "lane": null,
-      "slug": "gatotkaca"
+      "slug": "lancelot"
     },
     "Tigreal": {
-      "winRate": 43.0702,
-      "pickRate": 1.6303,
-      "banRate": 4.2295,
+      "winRate": 44.96,
+      "pickRate": 2.03,
+      "banRate": 6.17,
+      "tier": "C",
       "role": null,
       "lane": null,
       "slug": "tigreal"
     },
+    "Chou": {
+      "winRate": 45.04,
+      "pickRate": 1.02,
+      "banRate": 2.87,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "chou"
+    },
     "Balmond": {
-      "winRate": 42.594500000000004,
-      "pickRate": 0.2238,
-      "banRate": 0.1562,
+      "winRate": 44.61,
+      "pickRate": 54,
+      "banRate": 33,
+      "tier": "C",
       "role": null,
       "lane": null,
       "slug": "balmond"
+    },
+    "Franco": {
+      "winRate": 43.84,
+      "pickRate": 1.17,
+      "banRate": 3.45,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "franco"
+    },
+    "Granger": {
+      "winRate": 43.22,
+      "pickRate": 1.39,
+      "banRate": 1.89,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "granger"
+    },
+    "Chip": {
+      "winRate": 47.42,
+      "pickRate": 4,
+      "banRate": 28.999999999999996,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "chip"
+    },
+    "Baxia": {
+      "winRate": 47.38,
+      "pickRate": 8,
+      "banRate": 14.000000000000002,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "baxia"
+    },
+    "Mathilda": {
+      "winRate": 47.31,
+      "pickRate": 21,
+      "banRate": 92,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "mathilda"
+    },
+    "Luo Yi": {
+      "winRate": 47.04,
+      "pickRate": 13,
+      "banRate": 5,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "luo-yi"
+    },
+    "Pharsa": {
+      "winRate": 46.82,
+      "pickRate": 27,
+      "banRate": 12,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "pharsa"
+    },
+    "Valentina": {
+      "winRate": 43.97,
+      "pickRate": 16,
+      "banRate": 11,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "valentina"
+    },
+    "Gatotkaca": {
+      "winRate": 44.71,
+      "pickRate": 47,
+      "banRate": 26,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "gatotkaca"
+    },
+    "Fanny": {
+      "winRate": 43.24,
+      "pickRate": 62,
+      "banRate": 2.02,
+      "tier": "C",
+      "role": null,
+      "lane": null,
+      "slug": "fanny"
     }
   },
   "patches": []
